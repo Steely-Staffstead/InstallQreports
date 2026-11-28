@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-11-28T18:17:25.412Z",
+  "generatedUtc": "2026-11-28T20:34:03.074Z",
   "templates": [
     {
-      "id": "project-board",
-      "version": "1.0.0",
-      "name": "Project board",
-      "description": "Gantt plan and Kanban board on the same tasks, a report of projects and tasks per employee, and a Start here guide. Includes fictional example tasks.",
+      "id": "project-board-app",
+      "version": "1.0.1",
+      "name": "Project board (setup app)",
+      "description": "Gantt plan and Kanban board on the same tasks, a report per employee, and a Start here guide app that sets up the Gantt through qanvas.setup. Includes fictional example tasks; the guide removes them. Follows your theme.",
       "category": "Projects",
       "tags": [
         "gantt",
@@ -17,10 +17,10 @@
       ],
       "locale": "en",
       "minimumQvitrVersion": "2026.11.27.2",
-      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/project-board/1.0.0/template.qanvas",
-      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/project-board/1.0.0/preview.svg",
-      "sha256": "c241de73cd3d208432df8a413c5a612bd4aea5f6cdf89a4e7e4feaf1750a4a02",
-      "size": 51180,
+      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/project-board-app/1.0.1/template.qanvas",
+      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/project-board-app/1.0.1/preview.svg",
+      "sha256": "a95d7d4160458bb88bb6182e34bcca386892580d38ba74f810c640382491a1c2",
+      "size": 63858,
       "dataMode": "Embedded sample data",
       "featured": true,
       "startup": "auto"
@@ -106,52 +106,6 @@
       "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/budget-grid/1.0.0/preview.svg",
       "sha256": "1b8069e4a37d028b8ef17125209ede5191f544f55c57318efcec9186b2c1dcf1",
       "size": 42065,
-      "dataMode": "Embedded sample data",
-      "featured": false,
-      "startup": "auto"
-    },
-    {
-      "id": "project-board-empty",
-      "version": "1.0.0",
-      "name": "Project board (empty)",
-      "description": "The Project board template without example tasks or employees: Gantt plan, Kanban board, report per employee and a Start here guide.",
-      "category": "Projects",
-      "tags": [
-        "gantt",
-        "kanban",
-        "project",
-        "planning",
-        "employees"
-      ],
-      "locale": "en",
-      "minimumQvitrVersion": "2026.11.27.2",
-      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/project-board-empty/1.0.0/template.qanvas",
-      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/project-board-empty/1.0.0/preview.svg",
-      "sha256": "66f994fa1062d5cbb497f2095321c2e432f358bd3898e7b05eea25e4be324bfb",
-      "size": 42584,
-      "dataMode": "Empty, ready for your tasks",
-      "featured": false,
-      "startup": "auto"
-    },
-    {
-      "id": "project-board-app",
-      "version": "1.0.0",
-      "name": "Project board (setup app)",
-      "description": "The Project board template where the Start here guide is a Qanvas app that sets up the Gantt through qanvas.setup. A starting point for your own setup apps.",
-      "category": "Projects",
-      "tags": [
-        "gantt",
-        "kanban",
-        "project",
-        "planning",
-        "employees"
-      ],
-      "locale": "en",
-      "minimumQvitrVersion": "2026.11.27.2",
-      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/project-board-app/1.0.0/template.qanvas",
-      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/project-board-app/1.0.0/preview.svg",
-      "sha256": "5e97af1c3939e292e204b6401ecffee47aff13d04b6e5fa8eebb13d5537ddd67",
-      "size": 63131,
       "dataMode": "Embedded sample data",
       "featured": false,
       "startup": "auto"
