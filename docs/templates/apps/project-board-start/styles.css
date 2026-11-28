@@ -80,7 +80,11 @@ ol { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .chips button { width: 18px; height: 18px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: inherit; cursor: pointer; }
 
 .add { display: flex; gap: 6px; margin-bottom: 8px; }
-.add input { flex: 1; min-width: 0; height: 30px; padding: 0 9px; border: 1px solid var(--grid); border-radius: 7px; font: inherit; }
+.add input { flex: 1; min-width: 0; height: 30px; padding: 0 9px; border: 1px solid var(--grid); border-radius: 7px; background: var(--surface); color: var(--text); font: inherit; }
+.add input::placeholder { color: color-mix(in srgb, var(--text) 55%, transparent); }
+.add input:focus { outline: none; border-color: var(--accent); }
+
+.reset { min-height: 24px; margin-top: 4px; padding: 2px 10px; font-size: 12px; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 6px; }
 

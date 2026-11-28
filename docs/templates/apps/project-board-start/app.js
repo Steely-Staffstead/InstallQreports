@@ -121,6 +121,12 @@ list.addEventListener("click", event => {
   if (target.hasAttribute("data-remove-page")) run(() => qanvas.setup.removeOwnPage());
 });
 
+document.getElementById("reset").addEventListener("click", () => run(async () => {
+  state = { done: {}, open: "" };
+  await saveState();
+  await refresh();
+}));
+
 list.addEventListener("keydown", event => {
   const input = event.target.closest("[data-input]");
   if (input && event.key === "Enter") {

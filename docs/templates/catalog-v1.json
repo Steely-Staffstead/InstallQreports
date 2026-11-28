@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-11-28T21:12:10.545Z",
+  "generatedUtc": "2026-11-28T22:37:35.249Z",
   "templates": [
     {
       "id": "project-board-app",
@@ -19,8 +19,30 @@
       "minimumQvitrVersion": "2026.11.27.2",
       "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/project-board-app/1.0.2/template.qanvas",
       "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/project-board-app/1.0.2/preview.svg",
-      "sha256": "f620922540e56f9a50905df0b59dd8c1a840aaae272b75a370096110cca7ddac",
-      "size": 52423,
+      "sha256": "d2b28bf60748be01b8813e91ad7ff003eecf649e5bca36115c507b45a9f6e10f",
+      "size": 64451,
+      "dataMode": "Embedded sample data",
+      "featured": true,
+      "startup": "auto"
+    },
+    {
+      "id": "task-list",
+      "version": "1.0.1",
+      "name": "Task list",
+      "description": "A task board on its own data (not linked to a Gantt) with a setup app that sets statuses, priorities and board columns and removes the example tasks.",
+      "category": "Projects",
+      "tags": [
+        "tasks",
+        "kanban",
+        "list",
+        "setup app"
+      ],
+      "locale": "en",
+      "minimumQvitrVersion": "2026.11.27.2",
+      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/task-list/1.0.1/template.qanvas",
+      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/task-list/1.0.1/preview.svg",
+      "sha256": "b1881a878b56a24988f709a6433699233286e3d8634661448420fd097d95560b",
+      "size": 47888,
       "dataMode": "Embedded sample data",
       "featured": true,
       "startup": "auto"
@@ -107,49 +129,6 @@
       "sha256": "1b8069e4a37d028b8ef17125209ede5191f544f55c57318efcec9186b2c1dcf1",
       "size": 42065,
       "dataMode": "Embedded sample data",
-      "featured": false,
-      "startup": "auto"
-    },
-    {
-      "id": "task-list",
-      "version": "1.0.0",
-      "name": "Task list",
-      "description": "A task board on its own data (not linked to a Gantt) with a setup app that sets statuses, priorities and board columns and removes the example tasks.",
-      "category": "Projects",
-      "tags": [
-        "tasks",
-        "kanban",
-        "list",
-        "setup app"
-      ],
-      "locale": "en",
-      "minimumQvitrVersion": "2026.11.27.2",
-      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/task-list/1.0.0/template.qanvas",
-      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/task-list/1.0.0/preview.svg",
-      "sha256": "489bbcf4ceb9569b74c54386eab068be2c9da664ded81bbf6763c4f8e8dd4a73",
-      "size": 45497,
-      "dataMode": "Embedded sample data",
-      "featured": false,
-      "startup": "auto"
-    },
-    {
-      "id": "country-growth",
-      "version": "1.0.0",
-      "name": "Nordic Growth Explorer",
-      "description": "World Bank GDP growth example with cached Nordic country data.",
-      "category": "Public APIs",
-      "tags": [
-        "api",
-        "economy",
-        "world bank"
-      ],
-      "locale": "en",
-      "minimumQvitrVersion": "2026.11.15.0",
-      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/country-growth/1.0.0/template.qanvas",
-      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/country-growth/1.0.0/preview.svg",
-      "sha256": "be4ff578a93261f3f2c71b9232a82e7eb32291ab7793f1d2d882b23d77ab57d1",
-      "size": 6455,
-      "dataMode": "Cached public API sample",
       "featured": false,
       "startup": "auto"
     },
