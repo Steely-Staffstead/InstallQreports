@@ -3387,9 +3387,17 @@ field in App designer.</p>
 <pre><code class="language-javascript">const year = qanvas.parameters.get(&quot;Year&quot;);
 await qanvas.parameters.set(&quot;Scenario&quot;, &quot;Best case&quot;);
 await qanvas.parameters.setMany({ Year: 2027, Scenario: &quot;Best case&quot; });
-await qanvas.filters.get({ scope: &quot;page&quot; });
-await qanvas.filters.apply({ filterId: &quot;filter-123&quot;, values: [&quot;Arendal&quot;] });
+const filters = await qanvas.filters.list();        // id, column, mode, values, value, value2, canChange
+await qanvas.filters.set(&quot;Region&quot;, [&quot;Arendal&quot;, &quot;Bergen&quot;]);   // list filter: one value or an array
+await qanvas.filters.set(&quot;Date&quot;, { from: &quot;2026-01-01&quot;, to: &quot;2026-03-31&quot; }); // range and date range filters
+await qanvas.filters.clear(&quot;Region&quot;);
+await qanvas.filters.clearAll();                      // only the filters the app may change
+// Aliases: qanvas.filters.get() and qanvas.filters.apply({ filterId, values })
 </code></pre>
+<p>The app reads all page filters. It changes a filter only when the creator allows it under
+<strong>App tile › Page filter access</strong> (<code>permissions.filterAccess: [{ id, write: true }]</code>). Filters are found by id or
+column name. In presentation mode and exported webpages, filter changes only change the reader's view, like visual
+filters.</p>
 <p>Writes use normal Qanvas undo, dirty-state, dependency, and rerender behavior.
 An app cannot create hidden global filtering side effects. Source-filter changes
 require a separate permission and visible confirmation.</p>
@@ -3668,7 +3676,13 @@ signed organization apps, but signatures are not required for the MVP.</p>
 <li>application and canvas font families;</li>
 <li>color scheme and preferred contrast.</li>
 </ul>
-<p>The runtime exposes these as <code>--qanvas-*</code> CSS variables. Apps should not copy
+<p>The runtime exposes these as <code>--qanvas-*</code> CSS variables (for example
+<code>--qanvas-surface</code>, <code>--qanvas-on-accent</code>, <code>--qanvas-color1</code>) on the app document and
+raises a <code>qanvas-theme</code> event with the roles whenever they change. When the user
+changes the canvas theme, the runtime restarts the app document with the new theme,
+the same way switching pages does, so apps that read <code>payload.theme</code> only at
+<code>qanvas.init</code> still follow it; keep durable app state in setup state or tables.
+Apps should not copy
 resolved theme colors into permanent custom values unless the user explicitly
 chooses a custom color.</p>
 <p>Minimum accessibility requirements are:</p>
