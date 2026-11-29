@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-11-29T21:09:53.407Z",
+  "generatedUtc": "2026-11-29T21:48:51.212Z",
   "templates": [
     {
       "id": "project-board-app",
@@ -112,7 +112,7 @@
     },
     {
       "id": "budget-grid",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": "Budget",
       "description": "A budget in a Report Grid with totals per department and period, and a setup app that names the periods, adds departments and clears the example amounts.",
       "category": "Finance",
@@ -124,10 +124,10 @@
       ],
       "locale": "en",
       "minimumQvitrVersion": "2026.11.27.2",
-      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/budget-grid/1.0.1/template.qanvas",
-      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/budget-grid/1.0.1/preview.svg",
-      "sha256": "bebc2177bea541dcde0a36decfb073137f2787cd3a8ad45ff0b5554c118e6185",
-      "size": 45628,
+      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/budget-grid/1.0.2/template.qanvas",
+      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/budget-grid/1.0.2/preview.svg",
+      "sha256": "289f40c9727b137baf06bea1134910b9c2f6d0cdaac6b1bcaf6c0e9e2530691a",
+      "size": 111780,
       "dataMode": "Embedded sample data",
       "featured": false,
       "startup": "auto"
