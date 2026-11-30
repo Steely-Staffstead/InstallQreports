@@ -1126,6 +1126,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#bearer-token-workflow-without-a-separate-connection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bearer token workflow without a separate connection
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -1847,6 +1858,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#bearer-token-workflow-without-a-separate-connection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bearer token workflow without a separate connection
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -2101,7 +2123,15 @@ POST verify-login-code   { &quot;email&quot;: &quot;user@example.com&quot;, &quo
 </code></pre>
 <p><code>Path</code> is relative to <code>BaseUrl</code>; it can be empty if BaseUrl is the complete endpoint address. <code>BaseUrl</code> must be an absolute HTTP/HTTPS URL without embedded credentials, query parameters or fragments. Put query parameters in <code>Query</code>.</p>
 <p>With <code>BaseUrl</code>, no connection is created or saved, and no saved authentication or default headers are inherited. Supply required headers/body values in the JSON. If both <code>BaseUrl</code> and <code>Connection</code> are present, <strong>BaseUrl takes precedence</strong> and the saved connection is ignored, preventing its credentials from being forwarded to another host. Omit BaseUrl to retain the existing Connection behavior. Secret references in request text are resolved normally; keep actual API keys/passwords in Secrets, not literal JSON.</p>
-<p>In Authentication → Token workflow → API request JSON, paste this request into <strong>Token request JSON</strong> and set the token JSON path to the property returned by that API, such as <code>accessToken</code>. The main API connection remains separate from this standalone token request.</p>
+<h3 id="bearer-token-workflow-without-a-separate-connection">Bearer token workflow without a separate connection</h3>
+<p>Under <strong>Connection auth</strong>, choose <strong>Bearer token workflow</strong>. The workflow has three steps:</p>
+<ol>
+<li><strong>Get a token.</strong> Choose <strong>API request JSON</strong> and fill in the token request: method and the full address of the token endpoint, a JSON or form-field body, and headers. <strong>Start from</strong> offers common logins (username and password, client ID and secret, OAuth client credentials, refresh token, API key in a header). Each value can be text, a credential, or a named secret from <strong>Secrets</strong> (<code>{{secret:Name}}</code>). Client ID, client secret, username and password are entered under <strong>Credentials</strong> and stored as one protected value with the connection; the request refers to them as <code>{{workflow:clientId}}</code>, <code>{{workflow:clientSecret}}</code>, <code>{{workflow:username}}</code> and <code>{{workflow:password}}</code>. No separate connection is needed for the token endpoint.</li>
+<li><strong>Read the token.</strong> <strong>Test token workflow</strong> calls the endpoint, shows the response with token values hidden, and offers the fields that look like the token and its expiry. Click a field to use it. The expiry can be seconds until expiry (<code>expires_in</code>) or an absolute time (<code>expiresAt</code>, Unix seconds or milliseconds).</li>
+<li><strong>Send the token.</strong> Collapsed by default with a summary such as <code>Authorization: Bearer ‹token›</code>; change it when the API expects another header, a query parameter or Basic authentication.</li>
+</ol>
+<p>The generated request is shown under <strong>Advanced: token request JSON</strong> and can be edited there. A hand-written request that the builder cannot show, for example one that reuses a saved connection with <code>Connection</code>, is kept as written and the builder is paused.</p>
+<p>OAuth form fields remains available for standard OAuth token endpoints.</p>
 <p>Query parameters and Headers are separate, full-width collapsible groups under
 Parameters. Expand either group to edit its key/value rows.</p>
 <p>Right-click a Data cell, Raw response, Submitted request or JSON request to <strong>Copy

@@ -601,6 +601,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Pages, data sources, and parameters">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#page-groups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Page groups
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -765,6 +782,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Portable report saves">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#shared-files-when-someone-else-saved-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shared files: when someone else saved first
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1787,6 +1821,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Pages, data sources, and parameters">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#page-groups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Page groups
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1952,6 +2003,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Portable report saves">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#shared-files-when-someone-else-saved-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shared files: when someone else saved first
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -2086,6 +2154,9 @@
 <p>Use <strong>Insert &gt; Expressions &gt; Date countdown</strong> for a deadline or milestone that should update automatically without a measure. Select the target date and provide configurable text for <strong>Before the date</strong>, <strong>On the date</strong>, and <strong>After the date</strong>. <code>{days}</code> is replaced by the absolute day difference and <code>{date}</code> by the formatted target date. The dialog inserts a subtle wrapping code chip such as <code>datecountdown("2026-10-11", "Neste om {days}", "I dag", "Ferdig")</code>, making the complete function easy to edit, copy, and paste into another text object. Normal canvas rendering, Present mode, and webpage exports display only its recalculated result.</p>
 <h2 id="pages-data-sources-and-parameters">Pages, data sources, and parameters</h2>
 <p>Pages define layout, size, background, tiles, and graphics. Data sources are document-level, so the same loaded source can be reused on several pages. A new standalone canvas starts without a configured source. Add one when the report needs data, or let Qanvas ask for it when a data-dependent tile is inserted. Text, pictures, shapes, HTML and other optional-source content can be created without choosing a source.</p>
+<h3 id="page-groups">Page groups</h3>
+<p>Larger reports can group their pages, for example <strong>Analysis</strong>, <strong>Presentation</strong> and <strong>History</strong>. Right-click a page and choose <strong>Move to group…</strong> to put it in an existing group, start a <strong>New group…</strong>, or choose <strong>No group</strong>; with several pages selected, all of them move. Pages of a group are kept next to each other. The page list shows a heading for each group: click it to collapse or expand the group, double-click it to rename the group, or right-click it to rename the group or remove it while keeping the pages. You can also drag a page onto a group heading (even a collapsed one) to move it into that group, or drop it among the pages of another group to join that group at that place.</p>
+<p>In present mode and exported webpages, a group row appears before the page tabs when the report has at least two groups. Choosing a group opens its first page and shows only that group's pages; the arrow keys and swipes continue into the next group. Pages without a group are listed under <strong>Other</strong>. The page overview (▦ in the editor, <strong>T</strong> in present mode) shows the pages under the same group headings: in the editor with the page list's open and collapsed groups, in present mode with only the current group open. Thumbnails of a collapsed group are created when you open it. In <strong>Export</strong>, <strong>Print</strong> and export profiles, <strong>Selected pages</strong> has a button per group that selects or clears all of its pages. A report without groups looks exactly as before.</p>
 <p><img src="../assets/images/canvas/canvas-page-query.png" alt="Placeholder showing Canvas page query and output fields" style="max-width: 900px; width: 100%;"></p>
 <p>Each configured source owns its query and measures. A data-bound tile uses the source selected during setup, and its source can be changed independently—for example, several tiles can share one SQL source while other tiles use an embedded table. The <strong>Source Inspector</strong> is hidden while the document has no configured sources and appears automatically after a source is added.</p>
 <p><img src="../assets/images/canvas/canvas-global-sources.png" alt="Placeholder showing Main and global Canvas data sources with per-tile source selection" style="max-width: 900px; width: 100%;"></p>
@@ -2243,6 +2314,15 @@ standalone webpages cannot write back to the original document.</p>
 <p>In the formatted text editor, place the cursor or select text and choose <strong>Link…</strong>. Choose http (default), https or no prefix; enter display text and a screen tip. <strong>Place in this document</strong> links to another Canvas page. Links are underlined by default, with a no-underline option. Put the cursor inside an existing link and choose Link to edit it. In Edit mode, use Ctrl+click to follow a link; a normal click keeps the object selectable. Action objects additionally support <strong>Section on a page</strong>, which opens the chosen page and scrolls to its named section. Internal links also navigate exported report tabs. External links still require network access.</p>
 <h2 id="portable-report-saves">Portable report saves</h2>
 <p>Saving a <code>.qanvas</code> file packages referenced local sources and embedded pictures with the editable report, so it can be copied to a shared file area. SQL/API credentials and external infrastructure are not made portable by this save; test reopening on another computer before distribution.</p>
+<h3 id="shared-files-when-someone-else-saved-first">Shared files: when someone else saved first</h3>
+<p>When a report in a shared folder (Google Drive, OneDrive, a network share) was saved by someone else after you opened it, <strong>Save</strong> does not overwrite it silently. Qanvas compares three versions – the one you opened, yours and theirs – and offers:</p>
+<ul>
+<li><strong>Merge their changes with mine</strong> – takes over everything only they changed (pages, tiles, graphics, sources, page settings) and keeps everything only you changed. The summary shows how many changes each side made, and <strong>What they changed</strong> lists them. When you both changed the same field of the same object, you choose <strong>Mine</strong> or <strong>Theirs</strong> for each before saving. The merged report is saved, and <strong>Undo</strong> restores your version.</li>
+<li><strong>Keep my version (overwrite theirs)</strong> – saves your version and replaces theirs.</li>
+<li><strong>Save my version as a copy</strong> – keeps both files.</li>
+<li><strong>Open their version</strong> – discards your unsaved changes.</li>
+</ul>
+<p>Changes made by your own Qanvas AI session to the open file are not treated as someone else's change.</p>
 <h2 id="webpage-exports">Webpage exports</h2>
 <p>Choose <strong>Export webpage…</strong> and create a named export definition. Settings and last successful export date are stored in the Canvas document: save the Canvas file to persist them. <strong>Save settings</strong> does not export; <strong>Export / update</strong> writes the report.</p>
 <p>The export dialog follows the active application theme. SVG tiles are packaged with the SVG runtime in both folder and single-file exports.</p>
