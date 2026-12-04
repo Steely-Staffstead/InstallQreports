@@ -3440,7 +3440,20 @@ API, generated, linked read-only, and external database sources are not writable
 through this API. In the App tile properties, select an embedded source and
 grant only the operations the app needs. Read access follows the normal selected
 source permission; Add, Edit, Upsert, and Delete are separate grants.</p>
+<p><strong>Maximum rows</strong> on App and HTML tiles can be set up to 200 000 rows per source.
+<code>read</code> returns at most that many rows per call; pass <code>offset</code> to read the next
+part (<code>{ offset, totalRows, truncated, nextOffset }</code> tell the app where it is).
+For totals and other aggregates, prefer <code>qanvas.measures.evaluate</code> so the
+host computes them without sending every row to the app.</p>
 <pre><code class="language-javascript">const current = await qanvas.tables.read(&quot;tasks&quot;, { limit: 5000 });
+
+// Large tables: read in pages until nextOffset is null
+let offset = 0, all = [];
+do {
+  const page = await qanvas.tables.read(&quot;ledger&quot;, { offset, limit: 50000 });
+  all.push(...page.rows);
+  offset = page.nextOffset;
+} while (offset != null);
 
 await qanvas.tables.insert(&quot;tasks&quot;, {
   taskId: &quot;task-42&quot;,
@@ -3463,11 +3476,23 @@ await qanvas.tables.upsert(
 
 await qanvas.tables.delete(&quot;tasks&quot;, { taskId: &quot;task-42&quot; });
 </code></pre>
+<p>Bulk writes: <code>insert</code> and <code>upsert</code> also accept a list of rows (objects, or arrays
+in column order) and <code>delete</code> accepts a list of selectors. Use them for imports –
+one call per chunk (for example 2 000–10 000 rows) instead of one call per row.
+Upsert matches rows on the key through an index, so large tables stay fast.</p>
+<pre><code class="language-javascript">const result = await qanvas.tables.upsert(&quot;ledger&quot;, rows, { key: &quot;id&quot; });
+// { rowsAffected, inserted, updated, totalRows, revision }
+await qanvas.tables.insert(&quot;ledger&quot;, newRows);
+await qanvas.tables.delete(&quot;ledger&quot;, oldIds.map(id =&gt; ({ id })));
+</code></pre>
+<p>The host runs the expensive follow-up work (dirty state,
+rerender) once when writes pause, so even row-by-row apps no longer redraw the
+report after every row.</p>
 <p>The host validates source selection, storage type, operation permission, column
 names, scalar value types, and optional optimistic revision before changing a
-row. Successful mutations increment the table revision, synchronize the
-portable JSONL payload, mark the Qanvas document dirty, and rerender dependent
-objects. Changes work in edit and desktop presentation views and are persisted
+row. Successful mutations increment the table revision, mark the Qanvas
+document dirty, and rerender dependent objects (the rows are stored once, in the
+source). Changes work in edit and desktop presentation views and are persisted
 when the <code>.qanvas</code> document is saved. Standalone exported webpages remain
 read-only because they have no document host to save back to.</p>
 <h3 id="canvas-parameter-bridge">Canvas parameter bridge</h3>
