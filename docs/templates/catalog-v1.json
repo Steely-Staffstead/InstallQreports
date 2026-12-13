@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-13T21:53:28.033Z",
+  "generatedUtc": "2026-12-13T22:52:05.640Z",
   "templates": [
     {
       "id": "project-board-app",
@@ -44,6 +44,28 @@
       "sha256": "b1881a878b56a24988f709a6433699233286e3d8634661448420fd097d95560b",
       "size": 47888,
       "dataMode": "Embedded sample data",
+      "featured": true,
+      "startup": "auto"
+    },
+    {
+      "id": "weather-snapshot",
+      "version": "2.0.0",
+      "name": "Weather stations and forecast",
+      "description": "Follow your own weather stations with current weather, 48-hour and 7-day forecasts, wind, sun, UV and air quality from Open-Meteo",
+      "category": "Public APIs",
+      "tags": [
+        "weather",
+        "forecast",
+        "api",
+        "open-meteo"
+      ],
+      "locale": "en",
+      "minimumQvitrVersion": "2026.11.22.0",
+      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/weather-snapshot/2.0.0/template.qanvas",
+      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/weather-snapshot/2.0.0/preview.png",
+      "sha256": "3fe5d17d0ef132ede9b8bc6a7f863fd2bc613f8a0ab68220f2e0d5fc5901c9a3",
+      "size": 239403,
+      "dataMode": "Cached public API sample",
       "featured": true,
       "startup": "auto"
     },
@@ -151,27 +173,6 @@
       "sha256": "289f40c9727b137baf06bea1134910b9c2f6d0cdaac6b1bcaf6c0e9e2530691a",
       "size": 111780,
       "dataMode": "Embedded sample data",
-      "featured": false,
-      "startup": "auto"
-    },
-    {
-      "id": "weather-snapshot",
-      "version": "1.0.0",
-      "name": "Public Weather Snapshot",
-      "description": "Open-Meteo API example with cached values that render immediately.",
-      "category": "Public APIs",
-      "tags": [
-        "api",
-        "weather",
-        "demo"
-      ],
-      "locale": "en",
-      "minimumQvitrVersion": "2026.11.15.0",
-      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/weather-snapshot/1.0.0/template.qanvas",
-      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/weather-snapshot/1.0.0/preview.svg",
-      "sha256": "9322289375da7b4629960ea71375485b522f7936c4b14d8aa6d3b7ff03d64e08",
-      "size": 6082,
-      "dataMode": "Cached public API sample",
       "featured": false,
       "startup": "auto"
     }

@@ -1,0 +1,21 @@
+{
+  "id": "weather-snapshot",
+  "version": "2.0.0",
+  "name": "Weather stations and forecast",
+  "description": "Follow your own weather stations with current weather, 48-hour and 7-day forecasts, wind, sun, UV and air quality from Open-Meteo",
+  "category": "Public APIs",
+  "tags": [
+    "weather",
+    "forecast",
+    "api",
+    "open-meteo"
+  ],
+  "locale": "en",
+  "minimumQvitrVersion": "2026.11.22.0",
+  "templateFile": "template.qanvas",
+  "previewFile": "preview.png",
+  "dataMode": "Cached public API sample",
+  "featured": true,
+  "startup": "auto",
+  "listed": true
+}
