@@ -114,6 +114,47 @@ function Save-AuroraRingPng {
     finally { $bitmap.Dispose() }
 }
 
+function ConvertTo-IcoDibBytes {
+    # An uncompressed 32-bit icon image (BITMAPINFOHEADER, bottom-up BGRA, empty AND mask).
+    # Windows only promises PNG-compressed icon images at 256 px; the taskbar, Alt+Tab and
+    # some shell icon caches can show a blank icon when the small sizes are PNG.
+    param([Parameter(Mandatory)][System.Drawing.Bitmap]$Bitmap)
+    $width = $Bitmap.Width
+    $height = $Bitmap.Height
+    $rect = [System.Drawing.Rectangle]::new(0, 0, $width, $height)
+    $data = $Bitmap.LockBits($rect, [System.Drawing.Imaging.ImageLockMode]::ReadOnly, [System.Drawing.Imaging.PixelFormat]::Format32bppArgb)
+    try {
+        $pixels = [byte[]]::new($width * $height * 4)
+        for ($row = 0; $row -lt $height; $row++) {
+            [System.Runtime.InteropServices.Marshal]::Copy([IntPtr]($data.Scan0.ToInt64() + $row * $data.Stride), $pixels, ($height - 1 - $row) * $width * 4, $width * 4)
+        }
+    }
+    finally { $Bitmap.UnlockBits($data) }
+    $maskStride = [int]([Math]::Ceiling($width / 32.0) * 4)
+    $stream = [System.IO.MemoryStream]::new()
+    $writer = [System.IO.BinaryWriter]::new($stream)
+    try {
+        $writer.Write([uint32]40)
+        $writer.Write([int32]$width)
+        $writer.Write([int32]($height * 2))
+        $writer.Write([uint16]1)
+        $writer.Write([uint16]32)
+        $writer.Write([uint32]0)
+        $writer.Write([uint32]($pixels.Length + $maskStride * $height))
+        $writer.Write([int32]0)
+        $writer.Write([int32]0)
+        $writer.Write([uint32]0)
+        $writer.Write([uint32]0)
+        $writer.Write($pixels)
+        $writer.Write([byte[]]::new($maskStride * $height))
+        $writer.Flush()
+        return , $stream.ToArray()
+    }
+    finally {
+        $writer.Dispose()
+    }
+}
+
 function Save-AuroraRingIco {
     param([Parameter(Mandatory)][string]$OutputPath)
 
@@ -122,8 +163,15 @@ function Save-AuroraRingIco {
         $bitmap = New-AuroraRingBitmap -Size $size
         $stream = [System.IO.MemoryStream]::new()
         try {
-            $bitmap.Save($stream, [System.Drawing.Imaging.ImageFormat]::Png)
-            [pscustomobject]@{ Size = $size; Bytes = $stream.ToArray() }
+            # PNG only for the 256 px image; every smaller size is an uncompressed bitmap
+            if ($size -ge 256) {
+                $bitmap.Save($stream, [System.Drawing.Imaging.ImageFormat]::Png)
+                $bytes = $stream.ToArray()
+            }
+            else {
+                $bytes = ConvertTo-IcoDibBytes -Bitmap $bitmap
+            }
+            [pscustomobject]@{ Size = $size; Bytes = $bytes }
         }
         finally {
             $stream.Dispose()

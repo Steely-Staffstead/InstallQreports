@@ -1521,6 +1521,41 @@
 <li>Qvitris Experience now calls shared connections <strong>Sagas</strong> while Standard mode continues to use <strong>Connections</strong>.</li>
 <li>PDF and PowerPoint publishing can add a themed publication footer to every page or generate a dedicated publication cover page. PowerPoint details remain editable native objects.</li>
 </ul>
+<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>50</strong></div><div><p class="week-dates">7–13 December 2026 · everything since 12.0.36</p><h2>Local tables in SQLite, motion effects and AI that edits in place</h2></div></div>
+
+<ul>
+<li><strong>Local tables</strong>: local tables can be stored in SQLite (now the default), and views are live SQLite views. Choose where a table is kept: in the report file, next to the report, or on this machine. A new <strong>Local tables</strong> window lets you see, change and refresh them, with folders you can create, pick or drag tables onto. Query Workspace shows local tables in collapsible folders with MAN and VIEW badges, can edit a view or SQL table, and tells you whether a query ran in SQLite or MiniSQL. <strong>Edit import</strong> opens a movable, redesigned import window, and a table can be converted between embedded and local from the source menu.</li>
+<li><strong>Apps</strong> can write to Manual local tables stored on this machine.</li>
+<li><strong>Data profile</strong>: a data quality monitor for a source.</li>
+<li><strong>Calculated columns</strong> can use <code>RELATED(Table[column])</code>, are worked out once and reused when you change page, and are no longer saved or shared, only worked out again. The Measures workspace has right-click menus at the pointer and keeps its layout when you drag the pane dividers.</li>
+<li><strong>Filters</strong>: every filter has an on/off switch and can exclude the selected values; a searchable multi-select filters the list and keeps the selection, and exported and presented data respect a filter that is switched off.</li>
+<li><strong>Motion</strong>: hover and entrance effects for cards, visual filters, actions, lists, text tiles (line by line, word by word, mask reveal, count up, accent stripe, highlighted key words), charts (Cascade, Axis first, Grow and count, Wipe, Outline, Vs average, previous period, neighbours, running total), matrices and tables, and SVG graphics (Highlight each shape, Wipe, Draw the outlines, Shape by shape).</li>
+<li><strong>Matrix and table</strong> design presets – Modern (new default), Minimal, Banded, Heatmap, Data bars and Compact, with Classic keeping the original look – and level buttons in several styles.</li>
+<li><strong>Gauges</strong> get the styles Modern, Zones, Zone colour and Bullet, with zone colours from the theme by default.</li>
+<li><strong>Charts</strong>: line guides for change, peak and trough and moving average; small multiples follow the chart background and grid colour; waterfall colour overrides and Split groups are fixed.</li>
+<li><strong>SVG designer</strong>: a value can size or move a shape (Drive with data); the designer moves by its header, Code / AI floats or docks inside it with Inspect and Find in code, and the Data source pane can be collapsed. Paint written by AI is kept.</li>
+<li><strong>AI</strong>: HTML AI and SVG AI change an existing document or graphic with exact edits instead of rewriting it; App AI sees which sources the app can write to, the filters on its page and its row limit; Claude fixes validation errors itself, and Live activity can be copied.</li>
+<li><strong>Grid</strong>: the New grid dialog picks a starting size and what the grid shows, and toolbar colours use the standard colour picker.</li>
+<li><strong>Gantt</strong>: a Calendar events category with one colour per calendar type, and the yellow dependency dot is back inside the end of the bar, where the label and the (i) button no longer cover it.</li>
+<li><strong>Boards</strong>: Add card opens the new card straight in the card panel, and blocked cards show a larger no-entry sign.</li>
+<li><strong>Edit together</strong> is opt-in per report, and embedded tables get shared change logs while two or more people have the same Qanvas open.</li>
+<li><strong>Touch</strong>: two-finger pinch zooms the canvas, also over HTML and app tiles.</li>
+<li><strong>Exported webpages</strong>: the area around the canvas takes the page's canvas colour without a frame, and page links, matrix expand/collapse and level buttons respond again.</li>
+<li><strong>Present mode</strong>: the top line is pinned by default, and the bar buttons and page tabs take the presentation bar colours. Ctrl+mouse wheel over an HTML or app tile zooms again.</li>
+<li>The Properties pane keeps its collapse button and search at the top while it scrolls; undo and redo are larger; scrollbars in tiles and HTML follow the canvas theme; import and refresh dialogs follow the app theme; connections are grouped by type.</li>
+<li>Fixed: the Qanvas icon in the Windows taskbar could be blank.</li>
+</ul>
+<p><strong>New in 12.0.38</strong></p>
+<ul>
+<li><strong>Outlook in apps (test)</strong>: apps can read and sort email in classic Outlook, open new emails with attachments, save replies, set flag due dates, and use AI with their own permission. New examples: E-postpult, Innboksagent, Oslo Børs live prices and four project management apps (acquisitions, onboarding, improvement and competence).</li>
+<li><strong>Export to Excel</strong> for tables, matrices, Gantt, lists, sources and apps.</li>
+<li><strong>Presentation mode</strong>: open another file without leaving the presentation (Ctrl+O or the folder button), with Pinned, Recent and Back to the previous file; full screen now also covers the Windows taskbar; the filter pane shows only the open page's filters.</li>
+<li><strong>Presentation and export settings</strong>: a cleaner dialog with small colour swatches, a live preview, cards that show what is set, and profiles you rename in the list. Webpage exports can be made an installable app (test).</li>
+<li><strong>Share menu</strong> is regrouped so it fits without scrolling. The AI button shows when AI is working or finished, and a request you have not sent is kept when the AI pane is closed.</li>
+<li><strong>Data</strong>: search several fields at once in the data viewer, and sorting large data is faster. API token requests can send Authorization: Basic.</li>
+<li><strong>Matrix</strong> subtotals can be formatted per row level; board cards show the Gantt priority icon; Properties shows the selected object's type.</li>
+<li>Fixed: the + and Add row buttons in the list designer preview, and a new Gantt task that a filter would hide now shows with its task panel.</li>
+</ul>
 <div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>49</strong></div><div><p class="week-dates">30 November – 6 December 2026</p><h2>Page groups, merging shared files and guided API sign-in</h2></div></div>
 
 <ul>

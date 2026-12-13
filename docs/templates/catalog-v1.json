@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-04T08:38:20.546Z",
+  "generatedUtc": "2026-12-13T21:53:28.033Z",
   "templates": [
     {
       "id": "project-board-app",
@@ -106,6 +106,28 @@
       "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/management-kpi/1.0.0/preview.svg",
       "sha256": "b43ba70289c41643f6a6dfc309cbcbc2526f4d9894d5c63cffb6b282ac9e0d8b",
       "size": 6319,
+      "dataMode": "Embedded sample data",
+      "featured": true,
+      "startup": "auto"
+    },
+    {
+      "id": "markets-and-stock-simulator",
+      "version": "1.0.0",
+      "name": "Markets and stock simulator",
+      "description": "View live data, perform advanced technical analysis and simulate buying and selling stocks",
+      "category": "Reporting",
+      "tags": [
+        "stock",
+        "shares",
+        "simulation",
+        "finance"
+      ],
+      "locale": "en",
+      "minimumQvitrVersion": "2026.11.22.0",
+      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/markets-and-stock-simulator/1.0.0/template.qanvas",
+      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/markets-and-stock-simulator/1.0.0/preview.png",
+      "sha256": "64b12bb40a4564bf43d580801c69186f3bafe193237284c6123fc3d51782bf97",
+      "size": 517894,
       "dataMode": "Embedded sample data",
       "featured": true,
       "startup": "auto"

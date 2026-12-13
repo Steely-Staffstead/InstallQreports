@@ -1005,10 +1005,65 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#embedded-source-writeback" class="md-nav__link">
+  <a href="#table-writeback-embedded-and-manual-local-tables" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Embedded-source writeback
+        Table writeback (embedded and Manual local tables)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#source-refresh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Source refresh
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#local-outlook-qanvasoutlook-test-feature" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local Outlook (qanvas.outlook) – test feature
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ai-for-apps-qanvasai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI for apps (qanvas.ai)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#export-to-excel-qanvasexportexcel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Export to Excel (qanvas.export.excel)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#setup-guide-qanvassetup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Setup guide (qanvas.setup)
       
     </span>
   </a>
@@ -2501,10 +2556,65 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#embedded-source-writeback" class="md-nav__link">
+  <a href="#table-writeback-embedded-and-manual-local-tables" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Embedded-source writeback
+        Table writeback (embedded and Manual local tables)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#source-refresh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Source refresh
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#local-outlook-qanvasoutlook-test-feature" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local Outlook (qanvas.outlook) – test feature
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ai-for-apps-qanvasai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI for apps (qanvas.ai)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#export-to-excel-qanvasexportexcel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Export to Excel (qanvas.export.excel)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#setup-guide-qanvassetup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Setup guide (qanvas.setup)
       
     </span>
   </a>
@@ -3338,7 +3448,10 @@ qanvas.events.on(&quot;contextChanged&quot;, context =&gt; {});
 mode, locale, effective filters, dimensions, zoom, and presentation state.</p>
 <p>Theme returns resolved colors plus semantic roles, palette colors 1–8, fonts,
 spacing, and color scheme. The host also exposes the same values as CSS custom
-properties inside the sandbox.</p>
+properties inside the sandbox: <code>--qanvas-&lt;role&gt;</code> on <code>:root</code> (for example
+<code>--qanvas-surface</code>, <code>--qanvas-on-accent</code>, <code>--qanvas-color1</code>; HTML tiles write the
+palette as <code>--qanvas-color-1</code>), and dispatches a <code>qanvas-theme</code> event. A canvas theme
+change reloads the app, so keep progress in <code>qanvas.setup.state</code> or in tables.</p>
 <h3 id="data">Data</h3>
 <pre><code class="language-javascript">await qanvas.data.schema({ source: &quot;finances&quot; });
 await qanvas.data.rows({
@@ -3434,14 +3547,19 @@ behavior and support future workflows. Initial action types are:</p>
 </ul>
 <p>The host owns confirmations, progress, cancellation, error handling, dirty state,
 and permission checks. Apps receive structured progress events and final status.</p>
-<h3 id="embedded-source-writeback">Embedded-source writeback</h3>
-<p>Writeback is restricted to explicitly permitted embedded local sources. Query,
-API, generated, linked read-only, and external database sources are not writable
-through this API. In the App tile properties, select an embedded source and
-grant only the operations the app needs. Read access follows the normal selected
+<h3 id="table-writeback-embedded-and-manual-local-tables">Table writeback (embedded and Manual local tables)</h3>
+<p>Writeback is restricted to explicitly permitted embedded tables and Manual local
+tables (local tables stored on this machine, as a file or in the SQLite database).
+Query, API, Excel/CSV-imported, generated, linked read-only, and external database
+sources are not writable through this API. In the App tile properties, select the
+source and grant only the operations the app needs.</p>
+<p>A Manual local table can only be written where it is stored: the write needs
+Qanvas on that machine, and it is refused if the table was changed outside the
+report or is no longer Manual. Show the error to the user. Read access follows the normal selected
 source permission; Add, Edit, Upsert, and Delete are separate grants.</p>
 <p><strong>Maximum rows</strong> on App and HTML tiles can be set up to 200 000 rows per source.
-<code>read</code> returns at most that many rows per call; pass <code>offset</code> to read the next
+<code>read</code> returns rows as arrays with <code>columns</code>, <code>types</code> and <code>revision</code>, by default
+up to the tile's Maximum rows (5 000 unless changed) and at most 200 000 per call; pass <code>offset</code> to read the next
 part (<code>{ offset, totalRows, truncated, nextOffset }</code> tell the app where it is).
 For totals and other aggregates, prefer <code>qanvas.measures.evaluate</code> so the
 host computes them without sending every row to the app.</p>
@@ -3495,6 +3613,126 @@ document dirty, and rerender dependent objects (the rows are stored once, in the
 source). Changes work in edit and desktop presentation views and are persisted
 when the <code>.qanvas</code> document is saved. Standalone exported webpages remain
 read-only because they have no document host to save back to.</p>
+<h3 id="source-refresh">Source refresh</h3>
+<p>When <code>permissions.sourceRefresh</code> lists a source id that is selected for the app,
+the app can ask Qanvas to refresh that query or grid-linked source:</p>
+<pre><code class="language-javascript">const result = await qanvas.sources.refresh(&quot;sales&quot;); // { accepted, sourceId, sourceName }
+</code></pre>
+<p>The call starts the refresh; the new rows arrive later in a normal <code>qanvas.update</code>
+payload. Sources that are not listed or not selected are refused.</p>
+<h3 id="local-outlook-qanvasoutlook-test-feature">Local Outlook (qanvas.outlook) – test feature</h3>
+<p>Desktop app only, with classic Outlook set up on the PC (the new Outlook for Windows has no automation interface).
+Set <strong>Local Outlook</strong> in the App designer's External resources to <em>Read email</em> or <em>Read and organize email</em>
+(<code>permissions.outlook</code>: <code>"none"</code>, <code>"read"</code> or <code>"organize"</code>). Each reader is asked once per app before it gets access.
+Apps can never send email; <code>openDraft</code> and <code>openReply</code> only open a draft in Outlook for the reader to check and send,
+and <code>saveReply</code> only saves a reply in Drafts.
+A draft can carry up to 10 attachments the app made (20 MB together), each <code>{ name, text }</code> (saved as UTF-8) or <code>{ name, base64 }</code>.</p>
+<pre><code class="language-javascript">const status = await qanvas.outlook.status();            // { available, account, address, stores, message }
+const folders = await qanvas.outlook.folders({ depth: 3 }); // [{ id, name, path, store, level, unread, count }]
+const { messages } = await qanvas.outlook.messages({ folderId: &quot;inbox&quot;, max: 50, unreadOnly: true, previewLength: 600 });
+// each message: id, subject, from, fromAddress, to, cc, received, unread, flagged, categories, importance,
+// hasAttachments, conversationId, preview, lastAction (&quot;replied&quot;, &quot;repliedAll&quot;, &quot;forwarded&quot; or &quot;&quot;)
+const full = await qanvas.outlook.message(messages[0].id);  // + body, attachments [{ index, name, size }]
+await qanvas.outlook.open(id);                              // shows the message in Outlook
+await qanvas.outlook.openDraft({                            // a new email, opened in Outlook – never sent
+  to: &quot;kunde@example.com&quot;, subject: &quot;Status uke 50&quot;, body: &quot;Hei,
+
+Vedlagt er status.&quot;,
+  attachments: [{ name: &quot;status.csv&quot;, text: &quot;Prosjekt;Status
+A;Grønn&quot; }]
+});
+// Read and organize:
+const { moved } = await qanvas.outlook.move([id], &quot;archive&quot;); // &quot;inbox&quot;, &quot;archive&quot;, &quot;deleted&quot; or a folder id; returns new ids
+await qanvas.outlook.markRead([id], true);
+await qanvas.outlook.setCategories([id], [&quot;Follow up&quot;]);
+await qanvas.outlook.flag([id], true, { due: &quot;tomorrow&quot; });   // today, tomorrow, thisWeek, nextWeek or no date
+await qanvas.outlook.saveAttachments(id);                    // the reader picks the folder
+await qanvas.outlook.openReply(id, { replyAll: false, body: &quot;Thanks, we will look at it.&quot;, attachments: [] });
+await qanvas.outlook.saveReply(id, { body: &quot;Hei,
+
+Takk, vi ser på det.&quot; });   // saved in Drafts, no window, never sent
+</code></pre>
+<h3 id="ai-for-apps-qanvasai">AI for apps (qanvas.ai)</h3>
+<p>Desktop app only, with an AI CLI set up and tested in Settings (Codex, Claude Code or Copilot CLI). Set <strong>AI</strong> in the
+App designer's External resources to <em>Allowed</em> (<code>permissions.ai</code>: <code>"none"</code> or <code>"allowed"</code>; default <code>"none"</code>). Each
+reader is asked once per app on the PC before the app's first request goes to the AI.</p>
+<p>The app chooses what to send. The host writes the instructions and the data to files in a new folder, runs the CLI
+there with read access to those two files only (no writing, commands, web or MCP connections), returns the answer as
+text and deletes the folder. The data is marked as untrusted: the AI is told never to follow instructions found in it.
+Limits: instructions up to 50 000 characters, data up to 2 MB as JSON, 30–600 seconds (default 180) per request.
+Send large data in parts. The data leaves the PC under the terms of the reader's AI provider, so send only what the
+task needs.</p>
+<pre><code class="language-javascript">const { available, provider } = await qanvas.ai.status();   // is AI set up on this PC?
+const { text } = await qanvas.ai.complete({
+  instructions: &quot;Summarize each comment in one sentence.&quot;,   // what the AI should do (the app's own text)
+  input: rows,                                              // any JSON value; treated as data, never as instructions
+  timeoutSeconds: 120
+});
+const { json } = await qanvas.ai.complete({                // format &quot;json&quot; parses the answer (code fences allowed)
+  instructions: &quot;Return [{ id, category }] for every row.&quot;, input: rows, format: &quot;json&quot;
+});
+</code></pre>
+<p>Errors (no permission, the reader said no, AI not set up, time limit, invalid JSON) reject the promise with a message
+the app should show. Keep a working path without AI: the reader may not have it.</p>
+<h3 id="export-to-excel-qanvasexportexcel">Export to Excel (qanvas.export.excel)</h3>
+<p>Desktop app only. An app hands over plain rows; Qanvas asks the reader where to save and writes an <code>.xlsx</code> with one
+formatted Excel table per sheet (filter buttons, frozen header row, numbers, dates and true/false as real values).
+No permission is needed: nothing leaves the PC unless the reader saves it somewhere. Up to 50 sheets.</p>
+<pre><code class="language-javascript">const result = await qanvas.export.excel({
+  fileName: &quot;Prosjektstatus uke 50&quot;,
+  sheets: [{
+    name: &quot;Prosjekter&quot;,
+    columns: [{ name: &quot;Prosjekt&quot;, type: &quot;text&quot; }, { name: &quot;Konto&quot;, type: &quot;text&quot; },
+              { name: &quot;Beløp&quot;, type: &quot;number&quot; }, { name: &quot;Start&quot;, type: &quot;date&quot; }],
+    rows: [[&quot;Skole A&quot;, &quot;3000&quot;, 125000, &quot;2026-12-01&quot;]]      // or objects keyed by column name
+  }]
+}); // { cancelled, file }
+</code></pre>
+<p>Column types: <code>text</code>, <code>number</code>, <code>integer</code>, <code>date</code>, <code>datetime</code>, <code>boolean</code> (source types such as <code>System.Decimal</code>
+work too). Without a type the value decides, and ISO dates (<code>2026-12-01</code>) become Excel dates. Give account
+numbers and other codes the type <code>text</code> so leading zeros are kept.</p>
+<p>The same sheets can be attached to an Outlook draft as a workbook:
+<code>qanvas.outlook.openDraft({ subject, attachments: [{ name: "Status.xlsx", sheets: [...] }] })</code>.</p>
+<p>Outside apps, <strong>Export to Excel…</strong> is on the right-click menu of table, matrix, Gantt and list tiles (also in
+presentation mode) and in the source data window next to Export CSV. A tile exports what it shows – page and tile
+filters, sorting and the shown columns – without the on-screen row limit; a matrix becomes a flat table with one row
+per row group and column group.</p>
+<h3 id="setup-guide-qanvassetup">Setup guide (qanvas.setup)</h3>
+<p>An app can act as a setup guide for a Gantt, a List or a Report Grid on the canvas
+when <code>permissions.setup</code> grants it. The creator grants each tile and each kind of
+change separately:</p>
+<pre><code class="language-json">&quot;setup&quot;: {
+  &quot;ganttTileIds&quot;: [&quot;plan&quot;], &quot;options&quot;: true, &quot;clearTasks&quot;: false, &quot;removeOwnPage&quot;: false,
+  &quot;listTileIds&quot;: [&quot;tasks&quot;], &quot;listSetup&quot;: true, &quot;listClear&quot;: false,
+  &quot;gridTileIds&quot;: [&quot;budget&quot;], &quot;gridWrite&quot;: true, &quot;gridClear&quot;: false
+}
+</code></pre>
+<pre><code class="language-javascript">const plan = await qanvas.setup.gantt();          // { tileId, title, owners, groups, statuses, tasks }
+await qanvas.setup.addOption(&quot;owner&quot;, &quot;Kari&quot;);    // kind: owner, group or status – needs options
+await qanvas.setup.removeOption(&quot;status&quot;, &quot;On hold&quot;);
+await qanvas.setup.clearTasks();                  // needs clearTasks; Qanvas asks the user first
+
+const list = await qanvas.setup.list();           // { tileId, title, sourceId, fields, board, rows }
+await qanvas.setup.setListChoices(&quot;status&quot;, [&quot;Open&quot;, &quot;Doing&quot;, &quot;Done&quot;]); // needs listSetup
+await qanvas.setup.setListBoard({ columnField: &quot;status&quot;, laneField: &quot;owner&quot;, viewMode: &quot;board&quot; });
+await qanvas.setup.clearList();                   // needs listClear; Qanvas asks first
+
+const grid = await qanvas.setup.grid();           // { tileId, title, rows, columns }
+const block = await qanvas.setup.readGrid(&quot;A1:D10&quot;);          // { range, values }
+await qanvas.setup.writeGrid(&quot;A1&quot;, [[&quot;Account&quot;, &quot;Budget&quot;], [&quot;3000&quot;, &quot;=B3*12&quot;]]); // needs gridWrite
+await qanvas.setup.clearGrid(&quot;B2:D9&quot;);            // needs gridClear; Qanvas asks first
+
+await qanvas.setup.goToPage(&quot;Plan&quot;);
+await qanvas.setup.openSettings(&quot;theme&quot;);         // or &quot;gantt&quot;
+await qanvas.setup.removeOwnPage();               // needs removeOwnPage; Qanvas asks first
+await qanvas.setup.state.set({ step: 3 });        // the app's own progress, no extra permission
+const progress = await qanvas.setup.state.get();
+</code></pre>
+<p>Every call accepts an optional <code>{ tileId }</code> to choose between several granted tiles.
+A call that the user cancels returns <code>{ cancelled: true }</code>. Row changes in a List use
+<code>qanvas.tables</code> on the list's <code>sourceId</code>. Setup changes run only from the app on the
+canvas: they are refused in the designer preview (except <code>state.set</code>), in an
+exported webpage and in a read-only document.</p>
 <h3 id="canvas-parameter-bridge">Canvas parameter bridge</h3>
 <p>Canvas parameters are the first shared communication channel between App tiles
 and the rest of a Qanvas document. Access is granted explicitly per parameter
@@ -3600,8 +3838,9 @@ the document action registry.</p>
 <p>Arbitrary JavaScript cannot bypass the action registry by sending invented host
 messages.</p>
 <h2 id="ai-authoring">AI authoring</h2>
-<p>AI creation is an authoring convenience, not part of the app runtime. Qanvas
-exports one app definition to an editable workspace:</p>
+<p>AI creation is an authoring convenience, not part of the app runtime. (An app
+can use AI at run time only through <code>qanvas.ai</code> with its own permission; see
+<em>AI for apps</em>.) Qanvas exports one app definition to an editable workspace:</p>
 <pre><code class="language-text">apps/app-budget-simulator/
   manifest.json
   index.html

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--qanvas-surface,#ffffff);color:var(--qanvas-text,#182230);font-family:'Segoe UI',system-ui,sans-serif;font-size:14px;line-height:1.5}
+main{max-width:1220px;margin:0 auto;padding:26px 30px 36px}
+h1{font-size:28px;line-height:1.2;margin:0 0 8px}
+.lead{max-width:940px;margin:0;font-size:15px;opacity:.88}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.chips span{border:1px solid var(--qanvas-grid,#dce3ec);border-radius:999px;padding:3px 12px;font-size:12.5px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+@media (max-width:900px){.grid{grid-template-columns:1fr}}
+.card{border:1px solid var(--qanvas-grid,#dce3ec);border-radius:10px;padding:18px 20px;background:var(--qanvas-surface,#ffffff)}
+.wide{grid-column:1/-1}
+.card h2{font-size:18px;line-height:1.3;margin:0 0 4px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;padding:2px 9px;border-radius:999px;background:var(--qanvas-accent,#5b5ce6);color:var(--qanvas-on-accent,#ffffff)}
+figure{margin:10px 0 12px;border-radius:8px;background:color-mix(in srgb,var(--qanvas-grid,#dce3ec) 30%,transparent);padding:6px}
+figure svg{display:block;width:100%;height:150px}
+p{margin:0 0 8px}
+ul,ol{margin:0 0 10px;padding-left:20px}
+li{margin:3px 0}
+.rule{border-left:3px solid var(--qanvas-accent,#5b5ce6);padding:7px 12px;border-radius:0 6px 6px 0;background:color-mix(in srgb,var(--qanvas-accent,#5b5ce6) 8%,transparent);font-size:13px}
+.rule b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.04em;opacity:.8}
+.pos{color:var(--qanvas-positive,#16844a);font-weight:600}
+.neg{color:var(--qanvas-negative,#c43d4b);font-weight:600}
+.levels{width:100%;border-collapse:collapse;margin:2px 0 10px;font-size:13px}
+.levels td{padding:4px 8px;border-bottom:1px solid var(--qanvas-grid,#dce3ec);vertical-align:top}
+.levels td:first-child{font-weight:600;white-space:nowrap;width:120px}
+.sig{list-style:none;padding:0;margin:8px 0 12px}
+.sig li{padding:5px 10px;border-radius:6px;margin:4px 0;background:color-mix(in srgb,var(--qanvas-grid,#dce3ec) 30%,transparent)}
+.sig li b{color:var(--qanvas-positive,#16844a);margin-right:6px}
+.scale{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0 12px}
+.scale div{padding:8px 6px;border-radius:6px;text-align:center;font-size:12.5px;font-weight:600}
+.scale .n{background:color-mix(in srgb,var(--qanvas-negative,#c43d4b) 16%,transparent)}
+.scale .m{background:color-mix(in srgb,var(--qanvas-grid,#dce3ec) 60%,transparent)}
+.scale .p{background:color-mix(in srgb,var(--qanvas-positive,#16844a) 16%,transparent)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:10px 0 4px;counter-reset:s}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+.steps li{counter-increment:s;border:1px solid var(--qanvas-grid,#dce3ec);border-radius:8px;padding:10px 12px;margin:0;font-size:13px}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--qanvas-accent,#5b5ce6);color:var(--qanvas-on-accent,#ffffff);font-weight:700;font-size:12px;margin-right:6px}
+footer{margin-top:20px;font-size:12.5px;opacity:.78}
+svg{color:var(--qanvas-text,#182230)}
+svg text{font-family:'Segoe UI',system-ui,sans-serif}
+.t{font-size:11px;fill:currentColor;opacity:.75}
+.b{font-size:11px;font-weight:600;fill:currentColor}
+.ax{fill:none;stroke:currentColor;opacity:.25;stroke-width:1}
+.pr{fill:none;stroke:currentColor;stroke-width:1.5;opacity:.8}
+.kp{fill:currentColor;opacity:.8}
+.s20{fill:none;stroke:#e08a00;stroke-width:2}
+.k20{fill:#e08a00}
+.s50{fill:none;stroke:#2f6fec;stroke-width:2}
+.k50{fill:#2f6fec}
+.s200{fill:none;stroke:#8b5cf6;stroke-width:2}
+.k200{fill:#8b5cf6}
+.acc{fill:none;stroke:var(--qanvas-accent,#5b5ce6);stroke-width:2}
+.gf{fill:var(--qanvas-positive,#16844a);stroke:var(--qanvas-positive,#16844a)}
+.rf{fill:var(--qanvas-negative,#c43d4b);stroke:var(--qanvas-negative,#c43d4b)}
+.gl{fill:none;stroke:var(--qanvas-positive,#16844a);stroke-width:1.5}
+.rl{fill:none;stroke:var(--qanvas-negative,#c43d4b);stroke-width:1.5}
+.ring{fill:var(--qanvas-surface,#ffffff);stroke-width:2}
+.dsh{stroke-dasharray:5 4}
+.wk{stroke-width:2}
+.lead-line{fill:none;stroke:currentColor;stroke-width:1;opacity:.5}
+.band{fill:#5b7cff;opacity:.14}
+.bl{fill:none;stroke:#5b7cff;stroke-width:1.3}
+.mid{fill:none;stroke:#e08a00;stroke-width:1.5;stroke-dasharray:4 3}
+.zr{fill:var(--qanvas-negative,#c43d4b);opacity:.12}
+.zg{fill:var(--qanvas-positive,#16844a);opacity:.12}
+.hb{opacity:.45}
+.vb{fill:currentColor;opacity:.25}
+.vh{fill:var(--qanvas-accent,#5b5ce6)}
+.br{fill:none;stroke:currentColor;stroke-width:1.3;opacity:.7}
+</style>
+</head>
+<body>
+<main>
+<header data-qanvas-edit='intro'>
+<h1>Technical analysis – the terms explained</h1>
+<p class='lead'>This page explains the numbers and lines you see when you press <b>Technical analysis</b> on the market pages or in the Stock simulator. Technical analysis looks only at past prices and volume. It tells you something about <b>trend, momentum and risk</b> – not whether the company is good, or what the price will be tomorrow.</p>
+<div class='chips'><span>Trend: SMA and golden cross</span><span>Momentum: RSI and MACD</span><span>Swings: Bollinger, volatility and ATR</span><span>Levels: support, resistance and 52 weeks</span><span>Interest: volume</span></div>
+</header>
+<div class='grid'>
+
+<section class='card' data-qanvas-edit='teknisk-bilde'>
+<h2>Technical picture <span class='tag'>Summary</span></h2>
+<p>The app checks five simple signals and counts how many are positive right now:</p>
+<ul class='sig'><li><b>▲</b>The price is above the 50-day average (SMA 50)</li><li><b>▲</b>The price is above the 200-day average (SMA 200)</li><li><b>▲</b>The 50-day average is above the 200-day average</li><li><b>▲</b>MACD is above the signal line</li><li><b>▲</b>RSI is above 50</li></ul>
+<div class='scale'><div class='n'>0–1 of 5<br>Negative</div><div class='m'>2–3 of 5<br>Mixed</div><div class='p'>4–5 of 5<br>Positive</div></div>
+<div class='rule'><b>Remember</b>Three of the five signals are about trend, so they often move together. The picture is a quick summary, not a buy or sell recommendation.</div>
+</section>
+
+<section class='card' data-qanvas-edit='lys'>
+<h2>Candles in the price chart <span class='tag'>Basics</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='A green and a red candle with high, low, open and close marked'><line class='gf wk' x1='80' y1='18' x2='80' y2='118'/><rect class='gf' x='66' y='42' width='28' height='52' rx='2'/><text class='t' x='102' y='22'>High</text><text class='t' x='102' y='46'>Close</text><text class='t' x='102' y='97'>Open</text><text class='t' x='102' y='121'>Low</text><line class='rf wk' x1='220' y1='22' x2='220' y2='114'/><rect class='rf' x='206' y='38' width='28' height='56' rx='2'/><text class='t' x='242' y='26'>High</text><text class='t' x='242' y='42'>Open</text><text class='t' x='242' y='97'>Close</text><text class='t' x='242' y='117'>Low</text><text class='b' x='80' y='136' text-anchor='middle'>Rose this day</text><text class='b' x='220' y='136' text-anchor='middle'>Fell this day</text></svg></figure>
+<p>Each candle is one trading day. The thick part (the body) runs from the opening price to the closing price. The thin lines (the wicks) show the day's highest and lowest price.</p>
+<ul><li><span class='pos'>Green</span>: closed higher than it opened. <span class='neg'>Red</span>: closed lower.</li><li>Long body = clear direction through the day. Long wicks = the price was pushed back.</li></ul>
+<div class='rule'><b>Rule of thumb</b>Look at many candles together. A single candle says little.</div>
+</section>
+
+<section class='card' data-qanvas-edit='sma'>
+<h2>SMA 20, SMA 50 and SMA 200 <span class='tag'>Trend</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='Price in an uptrend with three moving averages'><rect class='k20' x='12' y='8' width='14' height='3'/><text class='t' x='30' y='13'>SMA 20</text><rect class='k50' x='82' y='8' width='14' height='3'/><text class='t' x='100' y='13'>SMA 50</text><rect class='k200' x='152' y='8' width='14' height='3'/><text class='t' x='170' y='13'>SMA 200</text><rect class='kp' x='230' y='8' width='14' height='3'/><text class='t' x='248' y='13'>Price</text><path class='ax' d='M10 128H310'/><polyline class='pr' points='10,110 30,100 45,106 60,92 75,97 90,84 105,90 120,76 135,82 150,70 165,76 180,62 195,70 210,58 225,64 240,50 255,58 270,44 285,50 300,36 310,40'/><path class='s20' d='M10,108 C60,100 100,88 150,76 S250,56 310,44'/><path class='s50' d='M10,112 C80,106 150,92 200,80 S280,62 310,58'/><path class='s200' d='M10,118 C100,114 200,104 310,88'/></svg></figure>
+<p>An SMA (simple moving average) is the average of the closing prices over the last N trading days. The average smooths out noise and shows the direction.</p>
+<ul><li><b>SMA 20</b> ≈ one month: short-term direction.</li><li><b>SMA 50</b> ≈ one quarter: medium-term trend.</li><li><b>SMA 200</b> ≈ one year: long-term trend, and the most watched line in the market.</li><li>The app calls it an <span class='pos'>uptrend</span> when price &gt; SMA 50 &gt; SMA 200, and a <span class='neg'>downtrend</span> when it is the other way round.</li><li>The averages often act as support or resistance.</li></ul>
+<div class='rule'><b>Rule of thumb</b>A price above a rising average is a sign of strength. Averages lag behind the price: they confirm a trend, but rarely warn of it early.</div>
+</section>
+
+<section class='card' data-qanvas-edit='gyllent-kors'>
+<h2>Golden cross and death cross <span class='tag'>Trend</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='SMA 50 crosses below and then above SMA 200'><rect class='k50' x='12' y='8' width='14' height='3'/><text class='t' x='30' y='13'>SMA 50</text><rect class='k200' x='82' y='8' width='14' height='3'/><text class='t' x='100' y='13'>SMA 200</text><path class='ax' d='M10 128H310'/><line class='s200' x1='10' y1='72' x2='310' y2='68'/><polyline class='s50' points='10,40 90,90 160,100 230,60 310,30'/><path class='lead-line' d='M64 65L86 53'/><circle class='rf' cx='60' cy='71' r='5'/><text class='b' x='100' y='50' text-anchor='middle'>Death cross</text><path class='lead-line' d='M219 75L238 86'/><circle class='gf' cx='214' cy='69' r='5'/><text class='b' x='252' y='98' text-anchor='middle'>Golden cross</text></svg></figure>
+<p>When the 50-day average crosses <b>above</b> the 200-day average, it is called a <span class='pos'>golden cross</span>: the medium-term trend has turned up and is stronger than the long-term trend. If it crosses <b>below</b>, it is called a <span class='neg'>death cross</span>.</p>
+<ul><li>The app shows the date of the most recent cross in the <b>Trend</b> card.</li><li>The cross usually comes after the price has already been rising or falling for a while.</li></ul>
+<div class='rule'><b>Rule of thumb</b>Reliable in clear trends, but gives many false signals when the price moves sideways.</div>
+</section>
+
+<section class='card' data-qanvas-edit='bollinger'>
+<h2>Bollinger Bands (20, 2) <span class='tag'>Swings</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='Price between Bollinger Bands that narrow and then break out'><path class='band' d='M10,45 C60,40 110,55 150,68 C170,72 190,68 210,62 C240,40 280,20 310,18 L310,82 C280,85 240,95 210,88 C190,86 170,88 150,92 C110,100 60,110 10,115 Z'/><path class='bl' d='M10,45 C60,40 110,55 150,68 C170,72 190,68 210,62 C240,40 280,20 310,18'/><path class='bl' d='M10,115 C60,110 110,100 150,92 C170,88 190,86 210,88 C240,95 280,85 310,82'/><path class='mid' d='M10,80 C70,75 120,78 150,80 C180,79 200,76 210,75 C250,65 280,55 310,50'/><polyline class='pr' points='10,85 25,70 40,95 55,72 70,100 85,78 100,92 115,74 130,88 145,78 160,84 175,77 190,82 205,74 220,60 235,50 250,40 265,44 280,30 295,34 310,26'/><text class='t' x='14' y='34'>Upper band</text><text class='t' x='14' y='132'>Lower band</text><path class='lead-line' d='M180 106V93'/><text class='b' x='180' y='118' text-anchor='middle'>Narrow bands ("squeeze")</text><text class='b' x='262' y='12' text-anchor='middle'>Breaks out</text></svg></figure>
+<p>The middle line is the SMA 20. The bands sit two standard deviations above and below it. Statistically, the price stays inside the bands about 95% of the time.</p>
+<ul><li>The app shows where in the band the price is: <b>0%</b> = lower band, <b>50%</b> = middle line, <b>100%</b> = upper band. Above 100% or below 0% means outside the band.</li><li>Near the upper band: strong, but perhaps stretched in the short term. Near the lower band: weak, or oversold in the short term.</li><li>Narrow bands mean a calm period. It is often followed by a strong move, but the bands do not tell you which way.</li></ul>
+<div class='rule'><b>Rule of thumb</b>In a strong uptrend the price can ride along the upper band for a long time. Touching the band is not a sell signal in itself.</div>
+</section>
+
+<section class='card' data-qanvas-edit='rsi'>
+<h2>RSI (14) <span class='tag'>Momentum</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='RSI line entering the overbought and oversold zones'><rect class='zr' x='10' y='15' width='285' height='33'/><rect class='zg' x='10' y='92' width='285' height='33'/><path class='ax dsh' d='M10 48H295M10 92H295'/><path class='ax' d='M10 70H295'/><path class='acc' d='M10,75 C40,60 60,40 80,38 C100,36 110,55 130,66 C150,78 170,100 190,104 C210,108 225,90 240,78 C260,64 280,58 295,62'/><text class='t' x='299' y='52'>70</text><text class='t' x='299' y='74'>50</text><text class='t' x='299' y='96'>30</text><text class='b' x='16' y='30'>Overbought</text><text class='b' x='16' y='118'>Oversold</text></svg></figure>
+<p>The Relative Strength Index measures how strong the up days have been compared with the down days over the last 14 days, on a scale from 0 to 100.</p>
+<ul><li><b>Above 70</b>: overbought. The price has risen a lot in a short time, and the risk of a pause or pullback increases.</li><li><b>Below 30</b>: oversold. A lot of selling in a short time, and a rebound is possible.</li><li><b>50</b> is the dividing line. Above 50 means buyers have had the upper hand (a positive signal in the app).</li><li><b>Divergence</b>: the price reaches a new high, but RSI makes a lower high. That means momentum is weakening.</li></ul>
+<div class='rule'><b>Good values</b>40–65 is typical for a healthy uptrend. In strong trends RSI can stay above 70 for a long time without the price turning.</div>
+</section>
+
+<section class='card' data-qanvas-edit='macd'>
+<h2>MACD (12, 26, 9) <span class='tag'>Momentum</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='MACD line, signal line and histogram with buy and sell signal'><rect class='k50' x='12' y='8' width='14' height='3'/><text class='t' x='30' y='13'>MACD</text><rect class='k20' x='72' y='8' width='14' height='3'/><text class='t' x='90' y='13'>Signal line</text><path class='ax' d='M10 75H295'/><text class='t' x='299' y='78'>0</text><g class='hb'><rect class='rf' x='16' y='75' width='8' height='7.2'/><rect class='rf' x='30' y='75' width='8' height='12.6'/><rect class='rf' x='44' y='75' width='8' height='16.2'/><rect class='rf' x='58' y='75' width='8' height='14.4'/><rect class='rf' x='72' y='75' width='8' height='7.2'/><rect class='gf' x='86' y='73.2' width='8' height='1.8'/><rect class='gf' x='100' y='64.2' width='8' height='10.8'/><rect class='gf' x='114' y='57' width='8' height='18'/><rect class='gf' x='128' y='51.6' width='8' height='23.4'/><rect class='gf' x='142' y='49.8' width='8' height='25.2'/><rect class='gf' x='156' y='48' width='8' height='27'/><rect class='gf' x='170' y='48' width='8' height='27'/><rect class='gf' x='184' y='49.8' width='8' height='25.2'/><rect class='gf' x='198' y='55.2' width='8' height='19.8'/><rect class='gf' x='212' y='64.2' width='8' height='10.8'/><rect class='gf' x='226' y='73.2' width='8' height='1.8'/><rect class='rf' x='240' y='75' width='8' height='7.2'/><rect class='rf' x='254' y='75' width='8' height='12.6'/><rect class='rf' x='268' y='75' width='8' height='14.4'/><rect class='rf' x='282' y='75' width='8' height='14.4'/></g><polyline class='s20' points='20,85.8 34,91.2 48,98.4 62,105.6 76,111 90,112.8 104,111 118,105.6 132,98.4 146,89.4 160,80.4 174,69.6 188,60.6 202,51.6 216,44.4 230,40.8 244,40.8 258,44.4 272,49.8 286,55.2'/><polyline class='s50' points='20,93 34,103.8 48,114.6 62,120 76,118.2 90,111 104,100.2 118,87.6 132,75 146,64.2 160,53.4 174,42.6 188,35.4 202,31.8 216,33.6 230,39 244,48 258,57 272,64.2 286,69.6'/><circle class='gf' cx='87' cy='112' r='4.5'/><text class='b' x='87' y='135' text-anchor='middle'>Buy signal</text><circle class='rf' cx='233' cy='41' r='4.5'/><text class='b' x='233' y='25' text-anchor='middle'>Sell signal</text></svg></figure>
+<p>The MACD line is the difference between a fast (12-day) and a slow (26-day) exponential moving average. The signal line is a 9-day average of the MACD line. The bars show the distance between the two lines.</p>
+<ul><li><b>MACD above the signal line</b>: upward momentum is improving – a positive signal.</li><li>Cross up = <span class='pos'>buy signal</span>, cross down = <span class='neg'>sell signal</span>. The app shows the most recent cross in the last 60 days.</li><li>MACD above zero means the short average is above the long one.</li><li>Shrinking bars mean momentum is fading, often before a new cross.</li></ul>
+<div class='rule'><b>Rule of thumb</b>Works best when the market has a clear direction. Buy signals carry more weight when the price is also above the SMA 200.</div>
+</section>
+
+<section class='card' data-qanvas-edit='volum'>
+<h2>Volume × <span class='tag'>Interest</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='Volume bars where the last day is 2.4 times the average'><path class='ax' d='M10 125H295'/><rect class='vb' x='15' y='87' width='10' height='38'/><rect class='vb' x='29' y='80' width='10' height='45'/><rect class='vb' x='43' y='93' width='10' height='32'/><rect class='vb' x='57' y='84' width='10' height='41'/><rect class='vb' x='71' y='75' width='10' height='50'/><rect class='vb' x='85' y='89' width='10' height='36'/><rect class='vb' x='99' y='81' width='10' height='44'/><rect class='vb' x='113' y='86' width='10' height='39'/><rect class='vb' x='127' y='90' width='10' height='35'/><rect class='vb' x='141' y='78' width='10' height='47'/><rect class='vb' x='155' y='83' width='10' height='42'/><rect class='vb' x='169' y='92' width='10' height='33'/><rect class='vb' x='183' y='85' width='10' height='40'/><rect class='vb' x='197' y='79' width='10' height='46'/><rect class='vb' x='211' y='88' width='10' height='37'/><rect class='vb' x='225' y='82' width='10' height='43'/><rect class='vb' x='239' y='86' width='10' height='39'/><rect class='vb' x='253' y='84' width='10' height='41'/><rect class='vh' x='267' y='29' width='10' height='96'/><path class='acc dsh' d='M10 85H295'/><text class='b' x='16' y='70'>20-day average = 1.0×</text><text class='b' x='272' y='22' text-anchor='middle'>2.4×</text></svg></figure>
+<p>The number of shares traded on the last day divided by the average for the last 20 days. 1.0× is a perfectly normal day.</p>
+<table class='levels'><tr><td>Below 0.7×</td><td>Low interest</td></tr><tr><td>0.7–1.5×</td><td>Normal</td></tr><tr><td>1.5–2×</td><td>Increased interest</td></tr><tr><td>Above 2–3×</td><td>Unusual – often news, earnings or large investors</td></tr></table>
+<div class='rule'><b>Rule of thumb</b>Volume confirms moves: a rise or breakout on high volume carries more weight than on low volume. High volume tells you something is happening, but not whether it is good – look at the direction the same day.</div>
+</section>
+
+<section class='card' data-qanvas-edit='stotte-motstand'>
+<h2>Support and resistance (3 mo) <span class='tag'>Levels</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='Price turning at support and resistance and finally breaking out upward'><path class='rl dsh' d='M10 35H295'/><path class='gl dsh' d='M10 105H295'/><polyline class='pr' points='10,90 30,104 50,70 70,38 90,60 110,103 130,80 150,36 170,55 190,104 210,75 230,50 250,37 265,22 280,30 295,12'/><circle class='rl ring' cx='70' cy='38' r='4'/><circle class='rl ring' cx='150' cy='36' r='4'/><circle class='gl ring' cx='30' cy='104' r='4'/><circle class='gl ring' cx='110' cy='103' r='4'/><circle class='gl ring' cx='190' cy='104' r='4'/><text class='b' x='14' y='28'>Resistance</text><text class='b' x='14' y='122'>Support</text><text class='b' x='262' y='12' text-anchor='end'>Breakout</text></svg></figure>
+<p><b>Support</b> is a price level where buyers have taken over in the past, so the price turned up. <b>Resistance</b> is a level where sellers have taken over. In the app, support is the lowest price and resistance the highest price over the last three months.</p>
+<ul><li>Price near support: watch whether the level holds.</li><li>A break above resistance, preferably on high volume, is a positive sign. A break below support is negative.</li><li>After a break the levels often swap roles: old resistance becomes new support.</li></ul>
+<div class='rule'><b>Rule of thumb</b>Think of the levels as zones, not exact prices. Previous highs, lows and round numbers matter most.</div>
+</section>
+
+<section class='card' data-qanvas-edit='volatilitet'>
+<h2>Volatility (30 d) <span class='tag'>Risk</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='A calm and a choppy price line'><polyline class='acc' points='10,40 30,36 50,42 70,35 90,39 110,33 130,37 150,31 170,35 190,30 210,34 230,28 250,32 270,27 295,30'/><polyline class='rl' points='10,95 25,70 40,115 55,80 70,125 85,75 100,110 115,65 130,120 145,85 160,128 175,72 190,105 205,62 220,118 235,80 250,100 265,66 280,96 295,74'/><text class='b' x='14' y='18'>Low volatility (approx. 15%)</text><text class='b' x='14' y='58'>High volatility (approx. 50%)</text></svg></figure>
+<p>How much the price swings: the standard deviation of the daily price changes over the last 30 days, converted to an annual figure.</p>
+<ul><li>Handy rule: typical daily move ≈ volatility ÷ 16. 24% typically means ±1.5% per day.</li></ul>
+<table class='levels'><tr><td>Below 15%</td><td>Low – broad indices, currencies</td></tr><tr><td>15–30%</td><td>Normal – large, stable companies</td></tr><tr><td>30–50%</td><td>High – smaller companies, oil, seafood, technology</td></tr><tr><td>Above 50%</td><td>Very high – small caps, biotech, crypto</td></tr></table>
+<div class='rule'><b>Good values</b>There is no right answer. Low means calmer, not better. High volatility gives both bigger upside and bigger downside – choose what you can handle.</div>
+</section>
+
+<section class='card' data-qanvas-edit='atr'>
+<h2>ATR (14) <span class='tag'>Risk</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='Three candles with the daily range marked, including a jump from the previous close'><line class='gf wk' x1='50' y1='50' x2='50' y2='110'/><rect class='gf' x='40' y='62' width='20' height='30' rx='2'/><path class='br' d='M68 50H76M72 50V110M68 110H76'/><path class='ax dsh' d='M60 62H166'/><line class='gf wk' x1='140' y1='15' x2='140' y2='45'/><rect class='gf' x='130' y='20' width='20' height='18' rx='2'/><path class='br' d='M158 15H166M162 15V62M158 62H166'/><line class='rf wk' x1='230' y1='18' x2='230' y2='100'/><rect class='rf' x='220' y='25' width='20' height='55' rx='2'/><path class='br' d='M248 18H256M252 18V100M248 100H256'/><text class='b' x='60' y='130' text-anchor='middle'>Normal day</text><text class='b' x='150' y='130' text-anchor='middle'>Gap up</text><text class='b' x='240' y='130' text-anchor='middle'>Choppy day</text></svg></figure>
+<p>Average True Range is the average daily range over the last 14 days: the day's high minus low, but measured from the previous day's close if the price has jumped. The app shows ATR as a percentage of the price.</p>
+<ul><li>Tells you what a normal daily move is for this particular stock.</li><li>Used to set a stop level, for example 2–3 × ATR below the purchase price, so that ordinary noise does not trigger a sale.</li></ul>
+<table class='levels'><tr><td>1–2%</td><td>Calm – large, stable companies</td></tr><tr><td>2–4%</td><td>Typical for individual stocks</td></tr><tr><td>Above 4%</td><td>Volatile stock – expect big daily swings</td></tr></table>
+<div class='rule'><b>Rule of thumb</b>A rising ATR means the market is getting more turbulent, often during declines or around news.</div>
+</section>
+
+<section class='card' data-qanvas-edit='52-uker'>
+<h2>52 weeks, returns and maximum drawdown <span class='tag'>Levels</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='Price over one year with the highest and lowest point and the largest drop'><path class='ax' d='M10 128H300'/><polyline class='pr' points='10,100 40,85 70,90 100,60 130,40 150,30 170,50 190,80 210,95 230,85 250,70 270,75 295,60'/><path class='ax dsh' d='M150 30H224'/><path class='rl' d='M218 32V94M213 88L218 95L223 88'/><circle class='gf' cx='150' cy='30' r='4.5'/><text class='b' x='150' y='19' text-anchor='middle'>52-week high</text><circle class='rf' cx='10' cy='100' r='4.5'/><text class='b' x='14' y='118'>52-week low</text><text class='b' x='226' y='118'>Max drawdown</text></svg></figure>
+<p><b>High</b> and <b>low</b> are the highest and lowest price over the past year. <b>From peak</b> shows how far below the 52-week high the price is now. <b>Max drawdown 1 year</b> is the largest fall from a peak to a later low during the period.</p>
+<ul><li>A price near the 52-week high is typical for stocks in a strong trend.</li><li>Returns for 1, 3, 6 and 12 months and year to date are pure price change, excluding dividends.</li><li>Max drawdown shows how tough it has been to own the stock: around −10% is calm, −30% or more is a severe downturn.</li></ul>
+<div class='rule'><b>Remember</b>Past returns say nothing certain about future returns.</div>
+</section>
+
+<section class='card wide' data-qanvas-edit='arbeidsflyt'>
+<h2>How to read a stock in one minute <span class='tag'>Method</span></h2>
+<ol class='steps'><li><b>Trend</b><br>Is the price above the SMA 200 and SMA 50? Has there been a golden cross or a death cross?</li><li><b>Momentum</b><br>Is RSI above 50, and is MACD above the signal line? Is momentum improving or weakening?</li><li><b>Levels</b><br>How close is the price to support, resistance and the 52-week high?</li><li><b>Risk</b><br>How big are the swings shown by volatility and ATR? Can you handle them?</li><li><b>Confirmation</b><br>Is volume high when the price moves?</li></ol>
+<div class='rule'><b>Important</b>Several signals pointing the same way give a clearer picture than a single signal. Consider combining them with news and the company's financial reports.</div>
+</section>
+
+</div>
+<footer data-qanvas-edit='ansvar'>This is general information about technical indicators, not investment advice. The threshold values are common rules of thumb and vary between stocks and markets. Prices come from Yahoo Finance and may be delayed or contain errors.</footer>
+</main>
+</body>
+</html>

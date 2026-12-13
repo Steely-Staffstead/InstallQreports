@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quotes</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="top">
+    <div class="title"><h1><span id="title">Quotes</span> <small>live</small></h1><div id="status" class="status"></div></div>
+    <div class="controls">
+      <span id="pagePicker"></span>
+      <label><span id="intervalLabel">Update every</span> <select id="interval"></select></label>
+      <button type="button" id="refreshNow" class="primary">Update now</button>
+    </div>
+  </header>
+  <div id="banner"></div>
+  <nav id="chips" class="chips" aria-label="Markets"></nav>
+  <section id="index" class="kpis"></section>
+  <div class="main" id="main">
+    <aside class="side">
+      <div class="tools">
+        <input id="search" type="search" placeholder="Search by name or ticker" aria-label="Search">
+        <div class="sorts" role="group" aria-label="Sort">
+          <button type="button" data-sort="change">Change</button>
+          <button type="button" data-sort="turnover">Turnover</button>
+          <button type="button" data-sort="name">Name</button>
+        </div>
+      </div>
+      <div id="list" class="list" role="listbox" aria-label="Quotes"></div>
+    </aside>
+    <section id="detail" class="detail"></section>
+  </div>
+  <footer id="footer">Prices from Yahoo Finance via an unofficial API. They may be delayed (often about 15 minutes) and may contain errors. This is not investment advice – check the price with your broker before trading. Times are shown in Norwegian time.</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

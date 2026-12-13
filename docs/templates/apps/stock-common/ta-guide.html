@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang='nb'>
+<head>
+<meta charset='utf-8'>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--qanvas-surface,#ffffff);color:var(--qanvas-text,#182230);font-family:'Segoe UI',system-ui,sans-serif;font-size:14px;line-height:1.5}
+main{max-width:1220px;margin:0 auto;padding:26px 30px 36px}
+h1{font-size:28px;line-height:1.2;margin:0 0 8px}
+.lead{max-width:940px;margin:0;font-size:15px;opacity:.88}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.chips span{border:1px solid var(--qanvas-grid,#dce3ec);border-radius:999px;padding:3px 12px;font-size:12.5px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+@media (max-width:900px){.grid{grid-template-columns:1fr}}
+.card{border:1px solid var(--qanvas-grid,#dce3ec);border-radius:10px;padding:18px 20px;background:var(--qanvas-surface,#ffffff)}
+.wide{grid-column:1/-1}
+.card h2{font-size:18px;line-height:1.3;margin:0 0 4px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;padding:2px 9px;border-radius:999px;background:var(--qanvas-accent,#5b5ce6);color:var(--qanvas-on-accent,#ffffff)}
+figure{margin:10px 0 12px;border-radius:8px;background:color-mix(in srgb,var(--qanvas-grid,#dce3ec) 30%,transparent);padding:6px}
+figure svg{display:block;width:100%;height:150px}
+p{margin:0 0 8px}
+ul,ol{margin:0 0 10px;padding-left:20px}
+li{margin:3px 0}
+.rule{border-left:3px solid var(--qanvas-accent,#5b5ce6);padding:7px 12px;border-radius:0 6px 6px 0;background:color-mix(in srgb,var(--qanvas-accent,#5b5ce6) 8%,transparent);font-size:13px}
+.rule b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.04em;opacity:.8}
+.pos{color:var(--qanvas-positive,#16844a);font-weight:600}
+.neg{color:var(--qanvas-negative,#c43d4b);font-weight:600}
+.levels{width:100%;border-collapse:collapse;margin:2px 0 10px;font-size:13px}
+.levels td{padding:4px 8px;border-bottom:1px solid var(--qanvas-grid,#dce3ec);vertical-align:top}
+.levels td:first-child{font-weight:600;white-space:nowrap;width:120px}
+.sig{list-style:none;padding:0;margin:8px 0 12px}
+.sig li{padding:5px 10px;border-radius:6px;margin:4px 0;background:color-mix(in srgb,var(--qanvas-grid,#dce3ec) 30%,transparent)}
+.sig li b{color:var(--qanvas-positive,#16844a);margin-right:6px}
+.scale{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0 12px}
+.scale div{padding:8px 6px;border-radius:6px;text-align:center;font-size:12.5px;font-weight:600}
+.scale .n{background:color-mix(in srgb,var(--qanvas-negative,#c43d4b) 16%,transparent)}
+.scale .m{background:color-mix(in srgb,var(--qanvas-grid,#dce3ec) 60%,transparent)}
+.scale .p{background:color-mix(in srgb,var(--qanvas-positive,#16844a) 16%,transparent)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:10px 0 4px;counter-reset:s}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+.steps li{counter-increment:s;border:1px solid var(--qanvas-grid,#dce3ec);border-radius:8px;padding:10px 12px;margin:0;font-size:13px}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--qanvas-accent,#5b5ce6);color:var(--qanvas-on-accent,#ffffff);font-weight:700;font-size:12px;margin-right:6px}
+footer{margin-top:20px;font-size:12.5px;opacity:.78}
+svg{color:var(--qanvas-text,#182230)}
+svg text{font-family:'Segoe UI',system-ui,sans-serif}
+.t{font-size:11px;fill:currentColor;opacity:.75}
+.b{font-size:11px;font-weight:600;fill:currentColor}
+.ax{fill:none;stroke:currentColor;opacity:.25;stroke-width:1}
+.pr{fill:none;stroke:currentColor;stroke-width:1.5;opacity:.8}
+.kp{fill:currentColor;opacity:.8}
+.s20{fill:none;stroke:#e08a00;stroke-width:2}
+.k20{fill:#e08a00}
+.s50{fill:none;stroke:#2f6fec;stroke-width:2}
+.k50{fill:#2f6fec}
+.s200{fill:none;stroke:#8b5cf6;stroke-width:2}
+.k200{fill:#8b5cf6}
+.acc{fill:none;stroke:var(--qanvas-accent,#5b5ce6);stroke-width:2}
+.gf{fill:var(--qanvas-positive,#16844a);stroke:var(--qanvas-positive,#16844a)}
+.rf{fill:var(--qanvas-negative,#c43d4b);stroke:var(--qanvas-negative,#c43d4b)}
+.gl{fill:none;stroke:var(--qanvas-positive,#16844a);stroke-width:1.5}
+.rl{fill:none;stroke:var(--qanvas-negative,#c43d4b);stroke-width:1.5}
+.ring{fill:var(--qanvas-surface,#ffffff);stroke-width:2}
+.dsh{stroke-dasharray:5 4}
+.wk{stroke-width:2}
+.lead-line{fill:none;stroke:currentColor;stroke-width:1;opacity:.5}
+.band{fill:#5b7cff;opacity:.14}
+.bl{fill:none;stroke:#5b7cff;stroke-width:1.3}
+.mid{fill:none;stroke:#e08a00;stroke-width:1.5;stroke-dasharray:4 3}
+.zr{fill:var(--qanvas-negative,#c43d4b);opacity:.12}
+.zg{fill:var(--qanvas-positive,#16844a);opacity:.12}
+.hb{opacity:.45}
+.vb{fill:currentColor;opacity:.25}
+.vh{fill:var(--qanvas-accent,#5b5ce6)}
+.br{fill:none;stroke:currentColor;stroke-width:1.3;opacity:.7}
+</style>
+</head>
+<body>
+<main>
+<header data-qanvas-edit='intro'>
+<h1>Teknisk analyse – forklaring av begrepene</h1>
+<p class='lead'>Her forklares tallene og linjene du ser når du trykker <b>Teknisk analyse</b> på kurssidene eller i Aksjesimulator. Teknisk analyse ser bare på kurs og volum bakover i tid. Den sier noe om <b>trend, fart og risiko</b> – ikke om selskapet er godt, eller hva kursen blir i morgen.</p>
+<div class='chips'><span>Trend: SMA og gyllent kors</span><span>Fart (momentum): RSI og MACD</span><span>Svingninger: Bollinger, volatilitet og ATR</span><span>Nivåer: støtte, motstand og 52 uker</span><span>Interesse: volum</span></div>
+</header>
+<div class='grid'>
+
+<section class='card' data-qanvas-edit='teknisk-bilde'>
+<h2>Teknisk bilde <span class='tag'>Oppsummering</span></h2>
+<p>Appen sjekker fem enkle signaler og teller hvor mange som er positive akkurat nå:</p>
+<ul class='sig'><li><b>▲</b>Kursen er over 50-dagers snitt (SMA 50)</li><li><b>▲</b>Kursen er over 200-dagers snitt (SMA 200)</li><li><b>▲</b>50-dagers snitt er over 200-dagers snitt</li><li><b>▲</b>MACD er over signallinjen</li><li><b>▲</b>RSI er over 50</li></ul>
+<div class='scale'><div class='n'>0–1 av 5<br>Negativt</div><div class='m'>2–3 av 5<br>Blandet</div><div class='p'>4–5 av 5<br>Positivt</div></div>
+<div class='rule'><b>Husk</b>Tre av de fem signalene handler om trend, så de henger ofte sammen. Bildet er en rask oppsummering, ikke et kjøps- eller salgsråd.</div>
+</section>
+
+<section class='card' data-qanvas-edit='lys'>
+<h2>Lys i kursgrafen <span class='tag'>Grunnlag</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='Et grønt og et rødt lys med høy, lav, åpning og slutt markert'><line class='gf wk' x1='80' y1='18' x2='80' y2='118'/><rect class='gf' x='66' y='42' width='28' height='52' rx='2'/><text class='t' x='102' y='22'>Høy</text><text class='t' x='102' y='46'>Slutt</text><text class='t' x='102' y='97'>Åpning</text><text class='t' x='102' y='121'>Lav</text><line class='rf wk' x1='220' y1='22' x2='220' y2='114'/><rect class='rf' x='206' y='38' width='28' height='56' rx='2'/><text class='t' x='242' y='26'>Høy</text><text class='t' x='242' y='42'>Åpning</text><text class='t' x='242' y='97'>Slutt</text><text class='t' x='242' y='117'>Lav</text><text class='b' x='80' y='136' text-anchor='middle'>Steg denne dagen</text><text class='b' x='220' y='136' text-anchor='middle'>Falt denne dagen</text></svg></figure>
+<p>Hvert lys er én handelsdag. Den tykke delen (kroppen) går fra åpningskurs til sluttkurs. De tynne strekene (vekene) viser dagens høyeste og laveste kurs.</p>
+<ul><li><span class='pos'>Grønt</span>: sluttet høyere enn den åpnet. <span class='neg'>Rødt</span>: sluttet lavere.</li><li>Lang kropp = tydelig retning gjennom dagen. Lange veker = kursen ble presset tilbake.</li></ul>
+<div class='rule'><b>Tommelfingerregel</b>Se på mange lys sammen. Ett enkelt lys sier lite.</div>
+</section>
+
+<section class='card' data-qanvas-edit='sma'>
+<h2>SMA 20, SMA 50 og SMA 200 <span class='tag'>Trend</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='Kurs i opptrend med tre glidende snitt'><rect class='k20' x='12' y='8' width='14' height='3'/><text class='t' x='30' y='13'>SMA 20</text><rect class='k50' x='82' y='8' width='14' height='3'/><text class='t' x='100' y='13'>SMA 50</text><rect class='k200' x='152' y='8' width='14' height='3'/><text class='t' x='170' y='13'>SMA 200</text><rect class='kp' x='230' y='8' width='14' height='3'/><text class='t' x='248' y='13'>Kurs</text><path class='ax' d='M10 128H310'/><polyline class='pr' points='10,110 30,100 45,106 60,92 75,97 90,84 105,90 120,76 135,82 150,70 165,76 180,62 195,70 210,58 225,64 240,50 255,58 270,44 285,50 300,36 310,40'/><path class='s20' d='M10,108 C60,100 100,88 150,76 S250,56 310,44'/><path class='s50' d='M10,112 C80,106 150,92 200,80 S280,62 310,58'/><path class='s200' d='M10,118 C100,114 200,104 310,88'/></svg></figure>
+<p>SMA (glidende snitt) er gjennomsnittet av sluttkursene de siste N handelsdagene. Snittet glatter ut støy og viser retningen.</p>
+<ul><li><b>SMA 20</b> ≈ én måned: kortsiktig retning.</li><li><b>SMA 50</b> ≈ ett kvartal: mellomlang trend.</li><li><b>SMA 200</b> ≈ ett år: langsiktig trend, og den mest fulgte linjen i markedet.</li><li>Appen kaller det <span class='pos'>opptrend</span> når kurs &gt; SMA 50 &gt; SMA 200, og <span class='neg'>nedtrend</span> når det er motsatt.</li><li>Snittene fungerer ofte som støtte eller motstand.</li></ul>
+<div class='rule'><b>Tommelfingerregel</b>Kurs over et stigende snitt er styrke. Snitt henger etter kursen: de bekrefter en trend, men varsler den sjelden tidlig.</div>
+</section>
+
+<section class='card' data-qanvas-edit='gyllent-kors'>
+<h2>Gyllent kors og dødskors <span class='tag'>Trend</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='SMA 50 krysser under og deretter over SMA 200'><rect class='k50' x='12' y='8' width='14' height='3'/><text class='t' x='30' y='13'>SMA 50</text><rect class='k200' x='82' y='8' width='14' height='3'/><text class='t' x='100' y='13'>SMA 200</text><path class='ax' d='M10 128H310'/><line class='s200' x1='10' y1='72' x2='310' y2='68'/><polyline class='s50' points='10,40 90,90 160,100 230,60 310,30'/><path class='lead-line' d='M64 65L86 53'/><circle class='rf' cx='60' cy='71' r='5'/><text class='b' x='100' y='50' text-anchor='middle'>Dødskors</text><path class='lead-line' d='M219 75L238 86'/><circle class='gf' cx='214' cy='69' r='5'/><text class='b' x='252' y='98' text-anchor='middle'>Gyllent kors</text></svg></figure>
+<p>Når 50-dagers snitt krysser <b>over</b> 200-dagers snitt, kalles det et <span class='pos'>gyllent kors</span>: den mellomlange trenden har snudd opp og er sterkere enn den langsiktige. Krysser det <b>under</b>, kalles det et <span class='neg'>dødskors</span>.</p>
+<ul><li>Appen viser datoen for siste kryss i kortet <b>Trend</b>.</li><li>Krysset kommer gjerne etter at kursen allerede har steget eller falt en stund.</li></ul>
+<div class='rule'><b>Tommelfingerregel</b>Pålitelig i tydelige trender, men gir mange falske signaler når kursen går sidelengs.</div>
+</section>
+
+<section class='card' data-qanvas-edit='bollinger'>
+<h2>Bollinger-bånd (20, 2) <span class='tag'>Svingninger</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='Kurs mellom Bollinger-bånd som smalner og så bryter ut'><path class='band' d='M10,45 C60,40 110,55 150,68 C170,72 190,68 210,62 C240,40 280,20 310,18 L310,82 C280,85 240,95 210,88 C190,86 170,88 150,92 C110,100 60,110 10,115 Z'/><path class='bl' d='M10,45 C60,40 110,55 150,68 C170,72 190,68 210,62 C240,40 280,20 310,18'/><path class='bl' d='M10,115 C60,110 110,100 150,92 C170,88 190,86 210,88 C240,95 280,85 310,82'/><path class='mid' d='M10,80 C70,75 120,78 150,80 C180,79 200,76 210,75 C250,65 280,55 310,50'/><polyline class='pr' points='10,85 25,70 40,95 55,72 70,100 85,78 100,92 115,74 130,88 145,78 160,84 175,77 190,82 205,74 220,60 235,50 250,40 265,44 280,30 295,34 310,26'/><text class='t' x='14' y='34'>Øvre bånd</text><text class='t' x='14' y='132'>Nedre bånd</text><path class='lead-line' d='M180 106V93'/><text class='b' x='180' y='118' text-anchor='middle'>Smale bånd («squeeze»)</text><text class='b' x='262' y='12' text-anchor='middle'>Bryter ut</text></svg></figure>
+<p>Midtlinjen er SMA 20. Båndene ligger to standardavvik over og under. Statistisk holder kursen seg innenfor båndene omtrent 95 % av tiden.</p>
+<ul><li>Appen viser hvor i båndet kursen er: <b>0 %</b> = nedre bånd, <b>50 %</b> = midtlinjen, <b>100 %</b> = øvre bånd. Over 100 % eller under 0 % betyr utenfor båndet.</li><li>Nær øvre bånd: sterk, men kanskje strukket på kort sikt. Nær nedre bånd: svak, eller kortsiktig oversolgt.</li><li>Smale bånd betyr en rolig periode. Den etterfølges ofte av en kraftig bevegelse, men båndene sier ikke hvilken vei.</li></ul>
+<div class='rule'><b>Tommelfingerregel</b>I en sterk opptrend kan kursen gå langs øvre bånd lenge. Å berøre båndet er ikke et salgssignal i seg selv.</div>
+</section>
+
+<section class='card' data-qanvas-edit='rsi'>
+<h2>RSI (14) <span class='tag'>Fart</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='RSI-linje som går inn i overkjøpt og oversolgt sone'><rect class='zr' x='10' y='15' width='285' height='33'/><rect class='zg' x='10' y='92' width='285' height='33'/><path class='ax dsh' d='M10 48H295M10 92H295'/><path class='ax' d='M10 70H295'/><path class='acc' d='M10,75 C40,60 60,40 80,38 C100,36 110,55 130,66 C150,78 170,100 190,104 C210,108 225,90 240,78 C260,64 280,58 295,62'/><text class='t' x='299' y='52'>70</text><text class='t' x='299' y='74'>50</text><text class='t' x='299' y='96'>30</text><text class='b' x='16' y='30'>Overkjøpt</text><text class='b' x='16' y='118'>Oversolgt</text></svg></figure>
+<p>Relative Strength Index måler hvor sterke oppgangsdagene har vært mot nedgangsdagene de siste 14 dagene, på en skala fra 0 til 100.</p>
+<ul><li><b>Over 70</b>: overkjøpt. Kursen har steget mye på kort tid, og faren for pause eller tilbakefall øker.</li><li><b>Under 30</b>: oversolgt. Mye salg på kort tid, og en rekyl opp er mulig.</li><li><b>50</b> er skillelinjen. Over 50 betyr at kjøperne har hatt overtaket (positivt signal i appen).</li><li><b>Divergens</b>: kursen når ny topp, men RSI gjør en lavere topp. Da svekkes farten.</li></ul>
+<div class='rule'><b>Gode verdier</b>40–65 er typisk for en sunn opptrend. I sterke trender kan RSI ligge over 70 lenge uten at kursen snur.</div>
+</section>
+
+<section class='card' data-qanvas-edit='macd'>
+<h2>MACD (12, 26, 9) <span class='tag'>Fart</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='MACD-linje, signallinje og histogram med kjøps- og salgssignal'><rect class='k50' x='12' y='8' width='14' height='3'/><text class='t' x='30' y='13'>MACD</text><rect class='k20' x='72' y='8' width='14' height='3'/><text class='t' x='90' y='13'>Signallinje</text><path class='ax' d='M10 75H295'/><text class='t' x='299' y='78'>0</text><g class='hb'><rect class='rf' x='16' y='75' width='8' height='7.2'/><rect class='rf' x='30' y='75' width='8' height='12.6'/><rect class='rf' x='44' y='75' width='8' height='16.2'/><rect class='rf' x='58' y='75' width='8' height='14.4'/><rect class='rf' x='72' y='75' width='8' height='7.2'/><rect class='gf' x='86' y='73.2' width='8' height='1.8'/><rect class='gf' x='100' y='64.2' width='8' height='10.8'/><rect class='gf' x='114' y='57' width='8' height='18'/><rect class='gf' x='128' y='51.6' width='8' height='23.4'/><rect class='gf' x='142' y='49.8' width='8' height='25.2'/><rect class='gf' x='156' y='48' width='8' height='27'/><rect class='gf' x='170' y='48' width='8' height='27'/><rect class='gf' x='184' y='49.8' width='8' height='25.2'/><rect class='gf' x='198' y='55.2' width='8' height='19.8'/><rect class='gf' x='212' y='64.2' width='8' height='10.8'/><rect class='gf' x='226' y='73.2' width='8' height='1.8'/><rect class='rf' x='240' y='75' width='8' height='7.2'/><rect class='rf' x='254' y='75' width='8' height='12.6'/><rect class='rf' x='268' y='75' width='8' height='14.4'/><rect class='rf' x='282' y='75' width='8' height='14.4'/></g><polyline class='s20' points='20,85.8 34,91.2 48,98.4 62,105.6 76,111 90,112.8 104,111 118,105.6 132,98.4 146,89.4 160,80.4 174,69.6 188,60.6 202,51.6 216,44.4 230,40.8 244,40.8 258,44.4 272,49.8 286,55.2'/><polyline class='s50' points='20,93 34,103.8 48,114.6 62,120 76,118.2 90,111 104,100.2 118,87.6 132,75 146,64.2 160,53.4 174,42.6 188,35.4 202,31.8 216,33.6 230,39 244,48 258,57 272,64.2 286,69.6'/><circle class='gf' cx='87' cy='112' r='4.5'/><text class='b' x='87' y='135' text-anchor='middle'>Kjøpssignal</text><circle class='rf' cx='233' cy='41' r='4.5'/><text class='b' x='233' y='25' text-anchor='middle'>Salgssignal</text></svg></figure>
+<p>MACD-linjen er forskjellen mellom et raskt (12 dager) og et tregt (26 dager) eksponentielt snitt. Signallinjen er et 9-dagers snitt av MACD-linjen. Søylene viser avstanden mellom de to linjene.</p>
+<ul><li><b>MACD over signallinjen</b>: farten oppover er i bedring – et positivt signal.</li><li>Kryss opp = <span class='pos'>kjøpssignal</span>, kryss ned = <span class='neg'>salgssignal</span>. Appen viser siste kryss de siste 60 dagene.</li><li>MACD over null betyr at det korte snittet ligger over det lange.</li><li>Krympende søyler betyr at farten avtar, ofte før et nytt kryss.</li></ul>
+<div class='rule'><b>Tommelfingerregel</b>Virker best når markedet har en tydelig retning. Kjøpssignaler veier tyngre når kursen også er over SMA 200.</div>
+</section>
+
+<section class='card' data-qanvas-edit='volum'>
+<h2>Volum × <span class='tag'>Interesse</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='Volumsøyler der siste dag er 2,4 ganger snittet'><path class='ax' d='M10 125H295'/><rect class='vb' x='15' y='87' width='10' height='38'/><rect class='vb' x='29' y='80' width='10' height='45'/><rect class='vb' x='43' y='93' width='10' height='32'/><rect class='vb' x='57' y='84' width='10' height='41'/><rect class='vb' x='71' y='75' width='10' height='50'/><rect class='vb' x='85' y='89' width='10' height='36'/><rect class='vb' x='99' y='81' width='10' height='44'/><rect class='vb' x='113' y='86' width='10' height='39'/><rect class='vb' x='127' y='90' width='10' height='35'/><rect class='vb' x='141' y='78' width='10' height='47'/><rect class='vb' x='155' y='83' width='10' height='42'/><rect class='vb' x='169' y='92' width='10' height='33'/><rect class='vb' x='183' y='85' width='10' height='40'/><rect class='vb' x='197' y='79' width='10' height='46'/><rect class='vb' x='211' y='88' width='10' height='37'/><rect class='vb' x='225' y='82' width='10' height='43'/><rect class='vb' x='239' y='86' width='10' height='39'/><rect class='vb' x='253' y='84' width='10' height='41'/><rect class='vh' x='267' y='29' width='10' height='96'/><path class='acc dsh' d='M10 85H295'/><text class='b' x='16' y='70'>Snitt 20 dager = 1,0×</text><text class='b' x='272' y='22' text-anchor='middle'>2,4×</text></svg></figure>
+<p>Antall aksjer omsatt siste dag delt på snittet for de siste 20 dagene. 1,0× er en helt normal dag.</p>
+<table class='levels'><tr><td>Under 0,7×</td><td>Lav interesse</td></tr><tr><td>0,7–1,5×</td><td>Normalt</td></tr><tr><td>1,5–2×</td><td>Økt interesse</td></tr><tr><td>Over 2–3×</td><td>Uvanlig – ofte nyheter, resultater eller store aktører</td></tr></table>
+<div class='rule'><b>Tommelfingerregel</b>Volum bekrefter bevegelser: stigning eller brudd på høyt volum veier tyngre enn på lavt. Høyt volum sier at noe skjer, men ikke om det er bra – se på retningen samme dag.</div>
+</section>
+
+<section class='card' data-qanvas-edit='stotte-motstand'>
+<h2>Støtte og motstand (3 mnd) <span class='tag'>Nivåer</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='Kurs som snur ved støtte og motstand og til slutt bryter opp'><path class='rl dsh' d='M10 35H295'/><path class='gl dsh' d='M10 105H295'/><polyline class='pr' points='10,90 30,104 50,70 70,38 90,60 110,103 130,80 150,36 170,55 190,104 210,75 230,50 250,37 265,22 280,30 295,12'/><circle class='rl ring' cx='70' cy='38' r='4'/><circle class='rl ring' cx='150' cy='36' r='4'/><circle class='gl ring' cx='30' cy='104' r='4'/><circle class='gl ring' cx='110' cy='103' r='4'/><circle class='gl ring' cx='190' cy='104' r='4'/><text class='b' x='14' y='28'>Motstand</text><text class='b' x='14' y='122'>Støtte</text><text class='b' x='262' y='12' text-anchor='end'>Brudd opp</text></svg></figure>
+<p><b>Støtte</b> er et kursnivå der kjøperne tidligere har tatt over, så kursen har snudd opp. <b>Motstand</b> er et nivå der selgerne har tatt over. I appen er støtte laveste kurs og motstand høyeste kurs de siste tre månedene.</p>
+<ul><li>Kurs nær støtte: følg med på om nivået holder.</li><li>Brudd over motstand, helst på høyt volum, er et positivt tegn. Brudd under støtte er negativt.</li><li>Etter et brudd bytter nivåene ofte rolle: gammel motstand blir ny støtte.</li></ul>
+<div class='rule'><b>Tommelfingerregel</b>Se på nivåene som soner, ikke eksakte kroner. Tidligere topper, bunner og runde tall betyr mest.</div>
+</section>
+
+<section class='card' data-qanvas-edit='volatilitet'>
+<h2>Volatilitet (30 d) <span class='tag'>Risiko</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='En rolig og en urolig kurslinje'><polyline class='acc' points='10,40 30,36 50,42 70,35 90,39 110,33 130,37 150,31 170,35 190,30 210,34 230,28 250,32 270,27 295,30'/><polyline class='rl' points='10,95 25,70 40,115 55,80 70,125 85,75 100,110 115,65 130,120 145,85 160,128 175,72 190,105 205,62 220,118 235,80 250,100 265,66 280,96 295,74'/><text class='b' x='14' y='18'>Lav volatilitet (ca. 15 %)</text><text class='b' x='14' y='58'>Høy volatilitet (ca. 50 %)</text></svg></figure>
+<p>Hvor mye kursen svinger: standardavviket til de daglige kursendringene de siste 30 dagene, regnet om til et årlig tall.</p>
+<ul><li>Huskeregel: vanlig dagsbevegelse ≈ volatilitet ÷ 16. 24 % betyr typisk ±1,5 % per dag.</li></ul>
+<table class='levels'><tr><td>Under 15 %</td><td>Lav – brede indekser, valuta</td></tr><tr><td>15–30 %</td><td>Normal – store, stabile selskaper</td></tr><tr><td>30–50 %</td><td>Høy – mindre selskaper, olje, sjømat, teknologi</td></tr><tr><td>Over 50 %</td><td>Svært høy – småselskaper, bioteknologi, krypto</td></tr></table>
+<div class='rule'><b>Gode verdier</b>Det finnes ingen fasit. Lav betyr roligere, ikke bedre. Høy volatilitet gir både større oppside og større nedside – velg det du tåler.</div>
+</section>
+
+<section class='card' data-qanvas-edit='atr'>
+<h2>ATR (14) <span class='tag'>Risiko</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='Tre lys med dagsspenn markert, inkludert et hopp fra gårsdagens slutt'><line class='gf wk' x1='50' y1='50' x2='50' y2='110'/><rect class='gf' x='40' y='62' width='20' height='30' rx='2'/><path class='br' d='M68 50H76M72 50V110M68 110H76'/><path class='ax dsh' d='M60 62H166'/><line class='gf wk' x1='140' y1='15' x2='140' y2='45'/><rect class='gf' x='130' y='20' width='20' height='18' rx='2'/><path class='br' d='M158 15H166M162 15V62M158 62H166'/><line class='rf wk' x1='230' y1='18' x2='230' y2='100'/><rect class='rf' x='220' y='25' width='20' height='55' rx='2'/><path class='br' d='M248 18H256M252 18V100M248 100H256'/><text class='b' x='60' y='130' text-anchor='middle'>Vanlig dag</text><text class='b' x='150' y='130' text-anchor='middle'>Hopp opp (gap)</text><text class='b' x='240' y='130' text-anchor='middle'>Urolig dag</text></svg></figure>
+<p>Average True Range er gjennomsnittlig dagsspenn de siste 14 dagene: dagens høy minus lav, men regnet fra gårsdagens sluttkurs hvis kursen har hoppet. Appen viser ATR i prosent av kursen.</p>
+<ul><li>Forteller hva som er en normal dagsbevegelse for akkurat denne aksjen.</li><li>Brukes til å sette stoppnivå, for eksempel 2–3 × ATR under kjøpskurs, så vanlig støy ikke utløser salg.</li></ul>
+<table class='levels'><tr><td>1–2 %</td><td>Rolig – store, stabile selskaper</td></tr><tr><td>2–4 %</td><td>Vanlig for enkeltaksjer</td></tr><tr><td>Over 4 %</td><td>Urolig aksje – regn med store dagsutslag</td></tr></table>
+<div class='rule'><b>Tommelfingerregel</b>Stigende ATR betyr at markedet blir mer urolig, ofte ved fall eller nyheter.</div>
+</section>
+
+<section class='card' data-qanvas-edit='52-uker'>
+<h2>52 uker, avkastning og største fall <span class='tag'>Nivåer</span></h2>
+<figure><svg viewBox='0 0 320 140' role='img' aria-label='Kurs gjennom ett år med høyeste og laveste punkt og største fall'><path class='ax' d='M10 128H300'/><polyline class='pr' points='10,100 40,85 70,90 100,60 130,40 150,30 170,50 190,80 210,95 230,85 250,70 270,75 295,60'/><path class='ax dsh' d='M150 30H224'/><path class='rl' d='M218 32V94M213 88L218 95L223 88'/><circle class='gf' cx='150' cy='30' r='4.5'/><text class='b' x='150' y='19' text-anchor='middle'>52-ukers høy</text><circle class='rf' cx='10' cy='100' r='4.5'/><text class='b' x='14' y='118'>52-ukers lav</text><text class='b' x='226' y='118'>Største fall</text></svg></figure>
+<p><b>Høy</b> og <b>lav</b> er høyeste og laveste kurs siste år. <b>Fra toppen</b> viser hvor langt under 52-ukers høy kursen er nå. <b>Største fall 1 år</b> er det største fallet fra en topp til en senere bunn i perioden.</p>
+<ul><li>Kurs nær 52-ukers høy er typisk for aksjer i sterk trend.</li><li>Avkastning for 1, 3, 6 og 12 måneder og hittil i år er ren kursendring, uten utbytte.</li><li>Største fall viser hvor tøft det har vært å eie aksjen: rundt −10 % er rolig, −30 % eller mer er en kraftig nedtur.</li></ul>
+<div class='rule'><b>Husk</b>Avkastning bakover sier ingenting sikkert om avkastningen fremover.</div>
+</section>
+
+<section class='card wide' data-qanvas-edit='arbeidsflyt'>
+<h2>Slik kan du lese en aksje på ett minutt <span class='tag'>Fremgangsmåte</span></h2>
+<ol class='steps'><li><b>Trend</b><br>Er kursen over SMA 200 og SMA 50? Har det vært et gyllent kors eller dødskors?</li><li><b>Fart</b><br>Er RSI over 50, og er MACD over signallinjen? Bedres eller svekkes farten?</li><li><b>Nivåer</b><br>Hvor nær er kursen støtte, motstand og 52-ukers høy?</li><li><b>Risiko</b><br>Hvor store svingninger viser volatilitet og ATR? Tåler du dem?</li><li><b>Bekreftelse</b><br>Er volumet høyt når kursen beveger seg?</li></ol>
+<div class='rule'><b>Viktig</b>Flere signaler som peker samme vei gir et tydeligere bilde enn ett enkelt signal. Kombiner gjerne med nyheter og regnskap for selskapet.</div>
+</section>
+
+</div>
+<footer data-qanvas-edit='ansvar'>Dette er generell informasjon om tekniske indikatorer, ikke investeringsråd. Grenseverdiene er vanlige tommelfingerregler og varierer mellom aksjer og markeder. Kursene kommer fra Yahoo Finance og kan være forsinket eller ha feil.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "id": "markets-and-stock-simulator",
+  "version": "1.0.0",
+  "name": "Markets and stock simulator",
+  "description": "View live data, perform advanced technical analysis and simulate buying and selling stocks",
+  "category": "Reporting",
+  "tags": [
+    "stock",
+    "shares",
+    "simulation",
+    "finance"
+  ],
+  "locale": "en",
+  "minimumQvitrVersion": "2026.11.22.0",
+  "templateFile": "template.qanvas",
+  "previewFile": "preview.png",
+  "dataMode": "Embedded sample data",
+  "featured": true,
+  "startup": "auto",
+  "listed": true
+}
