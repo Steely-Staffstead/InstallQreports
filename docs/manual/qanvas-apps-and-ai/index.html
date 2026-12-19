@@ -731,6 +731,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../canvas-tables-matrices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tables, matrices and grids
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../chart-tool/" class="md-nav__link">
         
   
@@ -739,6 +767,34 @@
     
   
     Charts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../canvas-gantt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gantt schedules
   
 
     
@@ -795,6 +851,34 @@
     
   
     Presentation and sharing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../canvas-files-export/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Saving, exporting and Office
   
 
     
@@ -971,6 +1055,17 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ai-assisted-editing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI-assisted editing
+      
+    </span>
+  </a>
   
 </li>
       
@@ -1916,6 +2011,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#ai-assisted-editing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI-assisted editing
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1982,7 +2088,7 @@ report.</p>
 <li><strong>Ask AI</strong> in Query Workspace and Measures suggests SQL or a measure. You
   always see the suggestion before it replaces anything.</li>
 </ul>
-<p>More details for advanced users: <a href="../canvas-tool/#ai-assisted-editing">AI-assisted editing</a>.</p>
+<p>More details for advanced users: <a href="#ai-assisted-editing">AI-assisted editing</a>.</p>
 <h2 id="interactive-apps">Interactive apps<a class="headerlink" href="#interactive-apps" title="Permanent link">&para;</a></h2>
 <p>An app is useful when the ordinary tiles are not enough: a ranked list with
 your own logic, a simulator, a form that writes to a table, or a guide that
@@ -2079,6 +2185,23 @@ change it.</p>
 <p>For developers, the full app interface (<code>qanvas.data</code>, <code>qanvas.actions</code>,
 <code>qanvas.table</code> and more) is described in the
 <a href="../qanvas-app-spec/">Qanvas Apps specification</a>.</p>
+<h2 id="ai-assisted-editing">AI-assisted editing<a class="headerlink" href="#ai-assisted-editing" title="Permanent link">&para;</a></h2>
+<p>The Qanvas AI panel supports three workflows:</p>
+<ul>
+<li><strong>CLI</strong> automatically creates and reuses a private document workspace for the open report and sends queued requests to the configured Codex, Claude Code, or GitHub Copilot CLI provider. There is no create-workspace step for ordinary document work. Explicit exported/external workspaces remain available for handoff and advanced workflows. Qanvas verifies workspace write access before each turn, starts the CLI in that exact folder, and never enables unrestricted/bypass permission mode. Codex also receives its workspace-write policy; native Windows Claude Code has no sandbox isolation, so Qanvas uses <code>acceptEdits</code>, an explicit workspace-only instruction, and host-side validation.</li>
+<li><strong>External workspace</strong> creates a folder that an external ChatGPT Work task can monitor. Requests and activity are exchanged through that workspace; keep the external task active while it is processing.</li>
+<li><strong>Manual upload</strong> creates a support pack for an AI chat when no automated CLI/workspace connection is used.</li>
+</ul>
+<p>Requests can include pasted screenshots and uploaded files. Attachments are copied into the AI workspace and referenced by the queued request. The conversation, request queue and live activity/status area are independently scrollable and resizable; automatic scrolling pauses when reviewing older messages. The panel can float or dock as a real resizable side pane that reduces the available Canvas area instead of covering it. Its colors follow the application theme, independently of the theme stored in the open report.</p>
+<p>While Codex or Claude Code is processing a CLI request, press <strong>Ctrl+Enter</strong> to steer the active turn with new information. A queued request also has <strong>Steer</strong>, which moves that complete request into the running session immediately instead of waiting for the current turn to finish. Steering preserves the provider session and resumes the interrupted work before the remaining queue.</p>
+<p>The header <strong>AI</strong> button is a toggle: select it to open the panel, then select it again to close the panel without reaching for the panel's × button. Connection details stay compact and can be expanded when needed. Hover the open-report, working-copy or workspace path to copy its address. <strong>Update local file</strong> validates the completed working copy and writes it back to the originally opened report; use normal Save/backup practice before replacing important files.</p>
+<p>AI has its own top-level Settings page. It selects Codex, Claude Code, or GitHub Copilot, shows provider setup and feature-audit choices, and leaves room for future AI assistance in Query and Measures workspaces. The AI panel identifies the active engine, open report, workspace folder, and working copy. Workspace identity is stored per report, so opening or renaming a report does not silently reconnect an unrelated older workspace.</p>
+<p>Query Workspace and Measures now include <strong>Ask AI</strong>. These focused assistants use the current SQL or selected measure together with the available schema/fields, but do not create a document workspace. A suggestion is always shown before <strong>Replace SQL</strong>, <strong>Insert at cursor</strong>, or <strong>Use expression</strong> changes the editor. Shared reusable guidance is stored under <code>%LocalAppData%\QReports\CanvasWeb\AI\instructions</code> in separate general, canvas, SQL and measure files; use <strong>Shared instructions…</strong> in either focused assistant to open that folder.</p>
+<p>Qanvas validates the returned JSON before applying it. The exported AI guidance describes native tiles, Gantt, rich text, theme bindings, hyperlinks, embedded images and purpose-built SVGs. It explicitly checks that requested features exist in the document rather than accepting a written claim. A custom SVG created from scratch must be stored as <code>kind: "svgGraphic"</code> with lowercase nested <code>svgGraphic.template: "manual"</code>; the standalone element belongs only in nested <code>svgGraphic.svgCode</code>. This rule is sent to Codex, Claude, and Copilot on every turn, including resumed conversations. GitHub Copilot can run additional feature-audit/repair turns; disable <strong>Run automatic feature audit and repair turns</strong> in Settings for faster small edits while retaining the structural validation pass.</p>
+<p>AI-generated changes should still be reviewed visually. Validation proves the document is structurally usable, not that every image, layout choice or factual statement is correct.</p>
+<p>A step-by-step guide for Qanvas AI and Interactive apps is in <a href="./">Qanvas Apps and AI</a>.</p>
+<p><img src="../assets/images/help/ai-panel.png" alt="The Qanvas AI panel next to the canvas with a request and the answer" style="max-width: 940px; width: 100%;"></p>
+<p>The header can create or open a standalone Canvas document, maintain recent files, and save changes. When hosted by Excel or PowerPoint, returning to the host captures the page and stores both the rendered image and editable definition.</p>
 
 
 

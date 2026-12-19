@@ -13,7 +13,7 @@
         <link rel="canonical" href="https://steely-staffstead.github.io/InstallQreports/manual/canvas-graphics/">
       
       
-        <link rel="prev" href="../chart-tool/">
+        <link rel="prev" href="../canvas-gantt/">
       
       
         <link rel="next" href="../canvas-presentation/">
@@ -731,6 +731,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../canvas-tables-matrices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tables, matrices and grids
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../chart-tool/" class="md-nav__link">
         
   
@@ -739,6 +767,34 @@
     
   
     Charts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../canvas-gantt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gantt schedules
   
 
     
@@ -862,6 +918,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#graphics-and-connectors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Graphics and connectors
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#layout-appearance-and-export" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layout, appearance, and export
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -886,6 +964,34 @@
     
   
     Presentation and sharing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../canvas-files-export/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Saving, exporting and Office
   
 
     
@@ -1860,6 +1966,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#graphics-and-connectors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Graphics and connectors
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#layout-appearance-and-export" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layout, appearance, and export
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2056,8 +2184,16 @@ scroll container.</p>
 grid lines, and data-series palettes. Individual visuals can inherit the theme
 or use explicit overrides. Keeping theme roles separate from chart-series colors
 makes a report easier to restyle consistently.</p>
-<p>See the complete <a href="../canvas-tool/#graphics-and-connectors">Canvas reference</a> and
-then configure <a href="../canvas-presentation/">Presentation and sharing</a>.</p>
+<p>Then configure <a href="../canvas-presentation/">Presentation and sharing</a>.</p>
+<h2 id="graphics-and-connectors">Graphics and connectors<a class="headerlink" href="#graphics-and-connectors" title="Permanent link">&para;</a></h2>
+<p>Canvas graphics include formatted text, action tiles, lines, rectangles, and connectors. Action tiles can open another page, refresh sources, or open parameters; their action also runs when clicked in edit mode, while right-click continues to open their design menu. To select a linked action without following it, press and hold the control. Formatted text and text tiles share headings, font styling, bullets, checklists, tables, frames, code/diagram blocks, links, compressed inline pictures, and the same Command Deck. Its <strong>Insert</strong> menu groups Link, Image, Table, and Frame under Content, with Date countdown, Parameter, Measure, and Field under Expressions. Type <code>-</code> followed by Space for a bullet, or <code>--</code> followed by Space for a checkbox; existing text on that line is retained. New text boxes clip cleanly at their edge by default; choose <strong>Scroll inside box</strong> for longer page-like content. Lines and rectangles support color, thickness, solid/dotted/dashed styles, shading, transparent fill, rounding, movement, and resizing. Connectors attach to defined points on tile edges and follow tiles as they move. Their route, endpoints, arrow size, line style, and layer order can be configured. Layer commands use compact <strong>Bring to front</strong> and <strong>Send to back</strong> menus; open the submenu for a one-step forward or backward move.</p>
+<p>Canvas resize handles are shown only on selected objects. Type <code>-</code> followed by Space on the active line to start an automatic bullet, or <code>--</code> followed by Space to start a checkbox list. Pasted HTML and plain text preserve their existing list structure and are not passed through the automatic typing shortcut. Page and linked tile filters can be placed on the canvas as button groups, cards, or multi-cards; see <a href="../canvas-visual-filter-spec/">Visual filters on canvas</a>.</p>
+<p><img src="../assets/images/help/canvas-graphics-connectors.png" alt="Text, a rectangle and connectors attached to a card and a table" style="max-width: 900px; width: 100%;"></p>
+<h2 id="layout-appearance-and-export">Layout, appearance, and export<a class="headerlink" href="#layout-appearance-and-export" title="Permanent link">&para;</a></h2>
+<p>Canvas supports preset or manual page sizes, including widescreen/presentation and A4 portrait layouts, plus <strong>Web page · fixed width / automatic height</strong> for long scrolling reports. In web-page mode, the chosen width stays fixed while the page grows downwards to include the lowest tile or graphic. Pages also support solid colors, background images, rounded tiles, transparent Card backgrounds, optional tile borders, and explicit layer ordering. Card tiles provide configurable value and caption templates, independent typography and alignment, captions below/left/right, comparisons, conditional arrows/icons and parameter tokens. Preset or custom positive/negative/zero number formats such as <code>+0.0;-0.0;0.0</code> can retain an explicit plus sign. Multi-card tiles repeat one compact card by a selected dimension and arrange field or measure values in a configurable grid. Open the Multi-card designer from Properties, F2, or the tile's right-click menu to choose the grouping field, aggregation and formatting for each value, fixed or responsive card columns, captions, text templates, borders, spacing and theme ownership. Heading, supporting text, values and value captions each have independent font, size, weight, style, alignment and color controls. Field tokens can resolve calculated text columns row by row, including date/week descriptions.</p>
+<p><strong>Present</strong> opens the canvas without design controls. Each page has its own <strong>Presentation resize</strong> choice: Automatic, Fit whole page, Fit width, Fit height, or Actual size (100%). Automatic fits known slide presets to the complete screen and fits manual, A4, and long web/report pages to the available width. Press <strong>F11</strong> to enter full screen and <strong>F11</strong> again to restore the normal window; the toolbar button provides the same toggle. Clicking a page or navigating with the arrow keys reapplies that page's configured view. On touch screens, a one-finger swipe left advances to the next page and a swipe right returns to the previous page; start inside the page because Windows reserves its right-edge swipe for Click to Do. Two-finger horizontal swipes provide the same page navigation, while swipe down with two fingers shows the top menu and swipe up hides it. The presentation toolbar provides manual zoom and fit actions. <strong>Ctrl+mouse-wheel</strong> changes this presentation zoom instead of WebView/browser zoom. Double-click a visual to smoothly enlarge and centre it; double-click it again or press <strong>Escape</strong> to return to the previous page view. Once visual focus has been restored, pressing <strong>Escape</strong> asks for confirmation before presentation mode closes, protecting the current page position and temporary annotations. <strong>Return to edit</strong> closes presentation mode directly without this confirmation. Interactive controls inside a visual do not trigger focus zoom. When space is constrained, excess page tabs move into the <strong>…</strong> menu without creating a second toolbar row. The toolbar also provides a red on-screen pointer and rectangle or oval annotations. Pointer is an independent toggle and can remain visible while either drawing tool is active. Annotations are kept separately for each page during the current presentation. Use <strong>Undo</strong> to remove the latest annotation, select the eraser icon and click a specific annotation to remove it, or use <strong>Clear page</strong> to remove all annotations from the current page. Presentation annotations are temporary and are discarded when returning to edit mode. Report Grids and embedded Lists can opt into editing while Present is active; leave that option off for a read-only presentation.</p>
+<p>Application Settings includes an optional experience mode. The default mode uses the normal QReports/Qanvas wording. <strong>Qvitris mode</strong> is off by default and replaces selected labels and icons with the alternate Qvitris vocabulary and artwork. Modes are read from the experience-mode configuration so additional modes can be added later without rewriting the report format.</p>
+<p>Settings opens with a category overview. Choose a category to use the full dialog for that group, then select <strong>Back to settings</strong> to return to the overview. Changes are kept as a draft until <strong>Save settings</strong> is selected. <strong>Presentation settings</strong> follows the same overview/detail pattern for export profiles, report appearance, filters and file settings.</p>
 
 
 
@@ -2095,7 +2231,7 @@ then configure <a href="../canvas-presentation/">Presentation and sharing</a>.</
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../chart-tool/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Charts">
+          <a href="../canvas-gantt/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Gantt schedules">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2105,7 +2241,7 @@ then configure <a href="../canvas-presentation/">Presentation and sharing</a>.</
                 Previous
               </span>
               <div class="md-ellipsis">
-                Charts
+                Gantt schedules
               </div>
             </div>
           </a>
