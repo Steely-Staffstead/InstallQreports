@@ -33,6 +33,9 @@
     
       <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
       
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
       
 
 
@@ -41,12 +44,6 @@
       
     
     
-      
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
@@ -61,7 +58,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -82,9 +86,7 @@
     
       
 
-  
-
-<header class="md-header md-header--shadow" data-md-component="header">
+<header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href=".." title="Qvitris Documentation" class="md-header__button md-logo" aria-label="Qvitris Documentation" data-md-component="logo">
       
@@ -111,6 +113,32 @@
         </div>
       </div>
     </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
     
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
@@ -169,6 +197,137 @@
       
         
           
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href=".." class="md-tabs__link">
+          
+  
+  
+  Home
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../canvas-tool/" class="md-tabs__link">
+          
+  
+  
+  Qanvas
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../query-tool/" class="md-tabs__link">
+          
+  
+  
+  Queries and data
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../qrep-ribbon/" class="md-tabs__link">
+          
+  
+  
+  Excel add-in
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../powerpoint-addin/" class="md-tabs__link">
+          
+  
+  
+  PowerPoint add-in
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../technical/" class="md-tabs__link">
+          
+  
+  
+  Technical information
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
         
       
       <main class="md-main" data-md-component="main">
@@ -182,8 +341,10 @@
                     
 
 
+  
 
-<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
     <a href=".." title="Qvitris Documentation" class="md-nav__button md-logo" aria-label="Qvitris Documentation" data-md-component="logo">
       
@@ -209,6 +370,9 @@
     
       
         
+        
+      
+      
         
       
     
@@ -494,6 +658,204 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#week-51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 51 · Drilldown, tooltip pages and a new matrix and table designer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-50" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 50 · Local tables in SQLite, motion effects and AI that edits in place
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-49" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 49 · Page groups, merging shared files and guided API sign-in
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-48" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 48 · Simpler source setup and clearer support
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-47" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 47 · Integrated SQL assistance, clearer AI setup and more reliable authoring
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-46" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 46 · Safer publishing, clearer sources and more reliable Office integration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-45" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 45 · Interactive apps, data-bound HTML and a more capable Grid
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-44" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 44 · Better forms, data preparation and report design
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 43 · Reusable report content, richer editing and faster source workflows
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 42 · Manual enterprise updates and safer GitHub releases
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 41 · Editable project plans, stronger AI workflows and safer measures
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-40" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 40 · Presentation delivery, linked Excel content and visual fidelity
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-39" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 39 · Query workspaces, reusable reports and release packaging
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-38" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 38 · Clearer query feedback, API navigation and PDF reports
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-37" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 37 · Reusable sources, richer charts and offline web reports
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-36" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 36 · Reusable sources, richer charts and offline web reports
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-35" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 35 · Reusable sources, richer charts and offline web reports
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 34 · Reusable sources, richer charts and offline web reports
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -521,19 +883,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
   
@@ -681,62 +1043,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../canvas-visual-filter-spec/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Visual filter proposal
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../qanvas-app-spec/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Qanvas App proposal
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../canvas-presentation/" class="md-nav__link">
         
   
@@ -776,19 +1082,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
   
@@ -1003,19 +1309,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
             
   
   
@@ -1128,6 +1434,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../xlquery-language-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    xlQuery language reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1146,19 +1480,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1289,19 +1623,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
@@ -1442,6 +1776,122 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Specifications
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Specifications
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qanvas-app-spec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Qanvas Apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../canvas-visual-filter-spec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual filters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1486,6 +1936,204 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#week-51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 51 · Drilldown, tooltip pages and a new matrix and table designer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-50" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 50 · Local tables in SQLite, motion effects and AI that edits in place
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-49" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 49 · Page groups, merging shared files and guided API sign-in
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-48" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 48 · Simpler source setup and clearer support
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-47" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 47 · Integrated SQL assistance, clearer AI setup and more reliable authoring
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-46" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 46 · Safer publishing, clearer sources and more reliable Office integration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-45" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 45 · Interactive apps, data-bound HTML and a more capable Grid
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-44" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 44 · Better forms, data preparation and report design
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 43 · Reusable report content, richer editing and faster source workflows
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 42 · Manual enterprise updates and safer GitHub releases
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 41 · Editable project plans, stronger AI workflows and safer measures
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-40" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 40 · Presentation delivery, linked Excel content and visual fidelity
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-39" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 39 · Query workspaces, reusable reports and release packaging
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-38" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 38 · Clearer query feedback, API navigation and PDF reports
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-37" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 37 · Reusable sources, richer charts and offline web reports
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-36" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 36 · Reusable sources, richer charts and offline web reports
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-35" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 35 · Reusable sources, richer charts and offline web reports
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#week-34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Week 34 · Reusable sources, richer charts and offline web reports
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1503,9 +2151,9 @@
 
 
 
-<h1 id="changelog">Changelog</h1>
+<h1 id="changelog">Changelog<a class="headerlink" href="#changelog" title="Permanent link">&para;</a></h1>
 <p>User-visible changes are grouped by calendar week. Dates identify the Monday-to-Sunday period in which the work was completed.</p>
-<h2 id="release-1-share-with-confidence">Release 1 — Share with confidence</h2>
+<h2 id="release-1-share-with-confidence">Release 1 — Share with confidence<a class="headerlink" href="#release-1-share-with-confidence" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Renamed the full authoring experience from <strong>Qvitris Developer</strong> to <strong>Qvitris Creator</strong>. Existing license and document compatibility are unchanged.</li>
 <li>Added one <strong>Publish</strong> wizard that guides creators through readiness, publisher and freshness information, Viewer testing, and final output to Qvitris Viewer, webpage, PDF or PowerPoint.</li>
@@ -1521,10 +2169,69 @@
 <li>Qvitris Experience now calls shared connections <strong>Sagas</strong> while Standard mode continues to use <strong>Connections</strong>.</li>
 <li>PDF and PowerPoint publishing can add a themed publication footer to every page or generate a dedicated publication cover page. PowerPoint details remain editable native objects.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>50</strong></div><div><p class="week-dates">7–13 December 2026 · everything since 12.0.36</p><h2>Local tables in SQLite, motion effects and AI that edits in place</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>51</strong></div>
+<div>
+<p class="week-dates">14–20 December 2026 · 12.0.39 and 12.0.40 (not yet released)</p>
+<h2 id="week-51">Drilldown, tooltip pages and a new matrix and table designer<a class="headerlink" href="#week-51" title="Permanent link">&para;</a></h2>
+</div>
+</div>
+<p><strong>New in 12.0.40</strong> (version set on 19 December, not yet released)</p>
 <ul>
-<li><strong>Local tables</strong>: local tables can be stored in SQLite (now the default), and views are live SQLite views. Choose where a table is kept: in the report file, next to the report, or on this machine. A new <strong>Local tables</strong> window lets you see, change and refresh them, with folders you can create, pick or drag tables onto. Query Workspace shows local tables in collapsible folders with MAN and VIEW badges, can edit a view or SQL table, and tells you whether a query ran in SQLite or MiniSQL. <strong>Edit import</strong> opens a movable, redesigned import window, and a table can be converted between embedded and local from the source menu.</li>
+<li><strong>Matrix and table designer</strong>: the options are split into the tabs <strong>Data</strong>, <strong>Format</strong>, <strong>Layout</strong> and <strong>Interaction</strong> (Ctrl+1 to Ctrl+4). <strong>Apply</strong> keeps the designer open, <strong>Apply and close</strong> (Ctrl+Enter) closes it, and undo and redo (Ctrl+Z / Ctrl+Y) work inside the designer. The Format tab shows the settings for what you click in the preview, and clicking an area in the preview opens its tab.</li>
+<li><strong>Slimmer properties</strong>: drilldown, row interaction, row tooltip, hover and animation, and rows and hierarchy are no longer separate sections. Use the designer's Interaction tab, or <strong>Matrix settings</strong> / <strong>Table settings</strong> in Properties, where <strong>Edit</strong> shows one group at a time and every change shows on the tile at once. <strong>Card settings</strong> and <strong>Multi-card settings</strong> work the same way. Print and PDF and Page position now sit under <strong>Advanced</strong>.</li>
+<li><strong>Design presets</strong> for matrix and table (Modern, Minimal, Banded, Heatmap, Data bars, Compact, Classic) are cards with a small preview, in the properties and at the top of the Format tab. Cards and multi-cards get their own presets too.</li>
+<li><strong>Theme colours in the Appearance toolbar</strong>: text colour, fill, grid, alternate rows, headings, row headings, totals and content area follow the theme until you pick another colour. For tables and matrices the toolbar has two rows, with a switch for the cell grid.</li>
+<li><strong>Tooltip pages</strong>: mark a page as a tooltip page and choose it for a matrix or table row. It opens in a popup on click or hover and is filtered by that row. Tooltip pages have their own sizes (360×240, 480×320, 640×400) and two small layouts. <strong>Preview with example row</strong> in the page settings shows the page as it will look for one row.</li>
+<li><strong>Manual PDF page breaks</strong>: open <strong>Export › Page breaks…</strong> to see the sheet lines. Drag to add or move your own breaks. A tile can <strong>Start on a new sheet</strong> or <strong>Keep together</strong>.</li>
+<li><strong>Matrix fields</strong>: rename a row or column field in place (✎ or double-click), see which column it comes from, and sort a level by another field, such as a sort column in a report structure (↕).</li>
+<li><strong>Total row text</strong>: the total row of a matrix or table can have your own text instead of "Total".</li>
+<li><strong>Max rows</strong> for table tiles, 200 by default (10 to 100,000). A note under the table says when rows are left out. Export to Excel still has every row.</li>
+<li><strong>Link renderer</strong>: web and email addresses and Markdown links in table and matrix cells become clickable links.</li>
+<li><strong>Filter icon</strong>: a tile filtered by a selection in another tile on the page shows a small filter icon. Point at it to see what filters the tile.</li>
+<li><strong>Navigation size</strong> for page buttons and tabs in presentation mode and exported webpages: Small, Medium, Large or Extra large.</li>
+<li><strong>Multi-cards</strong> get hover and entrance animation.</li>
+<li><strong>Measures</strong> are about three times faster on large tables, and <code>ABS()</code> can be used in measures and calculated columns.</li>
+<li>Fixed: tooltip and underlying-rows buttons in presentation mode, a matrix that went empty when drilling with a sort, the level <strong>Sort by</strong> list, alternate rows in a matrix, data bars that now share one scale with subtotals and totals, charts with axes in wide tiles, and the tile menu going outside the window.</li>
+</ul>
+<p><strong>New in 12.0.39</strong> (version set on 16 December, not yet released)</p>
+<ul>
+<li><strong>Matrix drilldown</strong>: choose <strong>Expand</strong> (open rows in place, as before), <strong>Focus</strong> (one level at a time) or <strong>Both</strong>. A breadcrumb with an up button shows where you are, and the drill path is saved with the report. Arrow keys, Enter and Backspace work too.</li>
+<li><strong>Underlying rows</strong>: a list button on a matrix or table row shows the source rows behind it. You can search, sort, copy and export to Excel. The dialog can be moved and resized, and column names are readable.</li>
+<li><strong>Filter the page</strong>: a selected matrix or table row, or the drill path, can filter the other tiles on the page. Ctrl+click selects several rows. Click the row again, or ×, to clear the selection.</li>
+<li><strong>Filters pane</strong>: a new section, <strong>From tiles on this page</strong>, lists the selections that filter the page, with × to clear each one.</li>
+<li><strong>Publish check</strong> warns about saved row selections (with <strong>Clear selections</strong>) and about page filters that are switched off or set to <strong>Exclude</strong>.</li>
+<li><strong>Save portable copy…</strong> in the Share menu saves one file with the local tables inside. Saving warns when tables are kept <strong>Next to the report</strong>, because the folder must be sent with the file. Someone who opens the file without the folder is told what is missing.</li>
+<li><strong>Update log</strong>: click <strong>Update failed</strong> to see what went wrong in the last update, which sources failed and why. <strong>Copy log</strong> puts it on the clipboard for support.</li>
+<li><strong>Faster and newer</strong>: Qanvas and the AI's SQL tool server now run on .NET 10, and Qanvas keeps its helper processes running between requests, so actions and AI queries answer faster. Excel-file connections are read without starting Excel (.xls and .xlsb files still use Excel once to make a copy).</li>
+<li><strong>Excel add-in</strong>: the report status window has the same look as Qanvas, and Excel no longer freezes after a sheet fails to load.</li>
+<li>Fixed: range reset and date presets in presentation mode.</li>
+</ul>
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>50</strong></div>
+<div>
+<p class="week-dates">7–13 December 2026 · everything since 12.0.36</p>
+<h2 id="week-50">Local tables in SQLite, motion effects and AI that edits in place<a class="headerlink" href="#week-50" title="Permanent link">&para;</a></h2>
+</div>
+</div>
+<p><strong>After 12.0.38</strong> (11–13 December, part of 12.0.39)</p>
+<ul>
+<li><strong>PDF on real paper</strong>: PDF exports use real paper sizes. A page larger than the paper is split over several sheets, and long HTML documents continue on the next sheet.</li>
+<li><strong>Refresh rule per local table</strong>: under <strong>Updates</strong> in the Local tables window, a table can update <strong>With the sources that use it</strong>, <strong>When older than…</strong> a period you choose, or <strong>Only when I update it here</strong>. <strong>Update all sources</strong> skips the tables that should keep their saved rows.</li>
+<li><strong>Data refresh</strong> shows a small status in the corner of the canvas instead of locking the app.</li>
+<li><strong>Underlying refresh</strong>: the question about refreshing the tables a source is built from has <strong>Don't ask again for this file</strong>. Change the choice in <strong>Properties › Data updates</strong>.</li>
+<li><strong>Text</strong>: click a selected text tile to start typing. A new setting, <strong>Editable in Present mode</strong>, lets readers type in a text tile while presenting.</li>
+<li><strong>Data sources panel</strong> can be hidden and shown as <strong>List</strong>, <strong>Compact</strong> or <strong>Listbox</strong>.</li>
+<li><strong>Properties</strong>: shape, frame and fill follow one rule for all objects (Layout, Tile frame, Appearance), and <strong>Canvas size</strong> is a group you can collapse.</li>
+<li><strong>Presentation mode</strong>: Up and Down arrows scroll a page taller than the window, the Zoom and Annotations menus have icons, and the file menu matches the editor's Recent menu. <strong>Open folder…</strong> on a recent file opens the Open dialog in that folder.</li>
+<li><strong>AI settings</strong>: <strong>Install Claude Code…</strong> installs Claude Code with winget.</li>
+<li><strong>Templates</strong>: Weather stations and forecast 2.0.0, and Markets and stock simulator 1.0.0.</li>
+<li>
+<p>Fixed: source query filters apply at once, also through relationships; filters from related sources show on the page; Excel export from the Grid writes numbers as numbers; and rows that Qanvas Apps write while presenting are kept.</p>
+</li>
+<li>
+<p><strong>Local tables</strong>: local tables can be stored in SQLite (now the default), and views are live SQLite views. Choose where a table is kept: in the report file, next to the report, or on this machine. A new <strong>Local tables</strong> window lets you see, change and refresh them, with folders you can create, pick or drag tables onto. Query Workspace shows local tables in collapsible folders with MAN and VIEW badges, can edit a view or SQL table, and tells you whether a query ran in SQLite or MiniSQL. <strong>Edit import</strong> opens a movable, redesigned import window, and a table can be converted between embedded and local from the source menu.</p>
+</li>
 <li><strong>Apps</strong> can write to Manual local tables stored on this machine.</li>
 <li><strong>Data profile</strong>: a data quality monitor for a source.</li>
 <li><strong>Calculated columns</strong> can use <code>RELATED(Table[column])</code>, are worked out once and reused when you change page, and are no longer saved or shared, only worked out again. The Measures workspace has right-click menus at the pointer and keeps its layout when you drag the pane dividers.</li>
@@ -1556,8 +2263,13 @@
 <li><strong>Matrix</strong> subtotals can be formatted per row level; board cards show the Gantt priority icon; Properties shows the selected object's type.</li>
 <li>Fixed: the + and Add row buttons in the list designer preview, and a new Gantt task that a filter would hide now shows with its task panel.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>49</strong></div><div><p class="week-dates">30 November – 6 December 2026</p><h2>Page groups, merging shared files and guided API sign-in</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>49</strong></div>
+<div>
+<p class="week-dates">30 November – 6 December 2026</p>
+<h2 id="week-49">Page groups, merging shared files and guided API sign-in<a class="headerlink" href="#week-49" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li><strong>Page groups</strong>: group pages such as Analysis, Presentation and History. Right-click a page › <strong>Move to group…</strong>, drag a page onto a group heading or among another group's pages, double-click a group name to rename it, and collapse groups in the page list. Present mode and exported webpages show a group row before the page tabs, the page overview groups its thumbnails (collapsed groups are rendered only when opened), and Export, Print and export profiles can select a whole group.</li>
 <li><strong>Shared files</strong>: when someone else saved the file after you opened it, <strong>Merge their changes with mine</strong> takes over their changes and keeps yours, page by page and object by object; only a field you both changed is yours to choose. <strong>Keep my version (overwrite theirs)</strong> replaces theirs. Changes made by your own AI session no longer count as someone else's change.</li>
@@ -1609,8 +2321,13 @@
 <li>Fixed: in presentation mode the area around the canvas uses <strong>Webpage background (outside canvas)</strong> from Presentation settings.</li>
 <li>Fixed: renaming a page in the tab bar keeps the tab width, the pin in <strong>Recent</strong> is easier to find, and the export settings status message is visible from every section.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>48</strong></div><div><p class="week-dates">23–29 November 2026</p><h2>Simpler source setup and clearer support</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>48</strong></div>
+<div>
+<p class="week-dates">23–29 November 2026</p>
+<h2 id="week-48">Simpler source setup and clearer support<a class="headerlink" href="#week-48" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>In present mode, a two-finger trackpad swipe left or right opens the next or previous page.</li>
 <li><strong>Print…</strong> under <strong>Share</strong> (Ctrl+P) shows the chosen pages in a print preview, using the same export profile, page choice and publication details as Export PDF.</li>
@@ -1674,8 +2391,13 @@
 <li>Added the <strong>Slate Sky</strong> canvas palette and connected it to the <strong>Soft slate</strong> application theme for consistent new reports and chart colors.</li>
 <li>Fixed the visible previous/next controls in Presentation mode so clicks reliably change page above canvas and HTML content, with unavailable directions disabled on the first and last page.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>47</strong></div><div><p class="week-dates">16–22 November 2026</p><h2>Integrated SQL assistance, clearer AI setup and more reliable authoring</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>47</strong></div>
+<div>
+<p class="week-dates">16–22 November 2026</p>
+<h2 id="week-47">Integrated SQL assistance, clearer AI setup and more reliable authoring<a class="headerlink" href="#week-47" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Added a bundled, read-only SQL MCP server for Qanvas connections. Creators can expose only selected connections to the current report, inspect the available schema, run bounded queries and configure row limits with practical guidance for AI workflows.</li>
 <li>Added report-level AI connection selection and a recommended Qvitris workflow, so MCP access is deliberate per Qanvas file instead of automatically exposing every configured connection.</li>
@@ -1694,8 +2416,13 @@
 <li>Added <strong>QanvasTemplateManager</strong> under solution tools. Maintainers can select a Qanvas file and preview, enter searchable metadata, validate and version the template, safely remove or restore catalog entries without deleting their files, rebuild the catalog and explicitly publish it to GitHub without editing the catalog builder.</li>
 <li>Renamed the embedded manual-table structure action from <strong>Edit columns</strong> to <strong>Edit table</strong> to better describe that it controls the full table setup.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>46</strong></div><div><p class="week-dates">9–15 November 2026</p><h2>Safer publishing, clearer sources and more reliable Office integration</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>46</strong></div>
+<div>
+<p class="week-dates">9–15 November 2026</p>
+<h2 id="week-46">Safer publishing, clearer sources and more reliable Office integration<a class="headerlink" href="#week-46" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Added an Excel manager for imported Qanvas images, with filters, image quality and selective updates available from the ribbon and the image context menu.</li>
 <li>Fixed <strong>Get from Qanvas</strong> when another Qanvas window is already open, and simplified the Excel ribbon by keeping import inside the QanvasWeb menu.</li>
@@ -1718,8 +2445,13 @@
 <li>Fixed Excel Canvas refresh so the installed Qanvas application is found and opened reliably across supported installation types.</li>
 <li>Fixed manual update detection so newer Enterprise versions are offered correctly instead of appearing to be already installed.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>45</strong></div><div><p class="week-dates">2–8 November 2026</p><h2>Interactive apps, data-bound HTML and a more capable Grid</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>45</strong></div>
+<div>
+<p class="week-dates">2–8 November 2026</p>
+<h2 id="week-45">Interactive apps, data-bound HTML and a more capable Grid<a class="headerlink" href="#week-45" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Added <strong>App</strong> tiles for building interactive, theme-aware mini-apps inside a Qanvas file. Apps can use selected sources and measures, communicate through Canvas parameters, and—with explicit permission—add, edit or remove rows in embedded tables.</li>
 <li>Added a dedicated <strong>HTML document</strong> tile for responsive HTML, CSS, SVG and JavaScript visualizations. HTML can be uploaded or dropped into the editor, connected to Qanvas data and themes, and inspected directly from the preview.</li>
@@ -1746,8 +2478,13 @@
 <li>Added ready-to-use HTML examples for source profiling, record exploration and an automatic KPI snapshot. The source profile reports nulls, completeness, unique values, average, low/high, median and mode, and includes an interactive per-column distribution without requiring AI.</li>
 <li>Fixed HTML focused AI for reports whose source collection is stored as a keyed object. The AI context now normalizes both keyed and array source collections and includes source type, connection, schema, parameters and bounded data samples.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>44</strong></div><div><p class="week-dates">26 October–1 November 2026</p><h2>Better forms, data preparation and report design</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>44</strong></div>
+<div>
+<p class="week-dates">26 October–1 November 2026</p>
+<h2 id="week-44">Better forms, data preparation and report design<a class="headerlink" href="#week-44" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Added <strong>List Form</strong>, a new List view that shows and edits one record at a time. It is useful for test cases, tasks, findings and other registrations with many fields.</li>
 <li>Made forms easy to arrange visually. Choose the number and width of columns, move fields in the preview, and let a field span several columns or rows. Long text, dates, choices, checkboxes, numbers, sliders and links use controls suited to their field type.</li>
@@ -1776,8 +2513,13 @@
 <li>Improved chart consistency between the designer and canvas properties, including chart titles under Title settings, category-axis navigation, and <code>K1</code>/<code>M1</code> formatting in canvas-rendered charts and waterfalls.</li>
 <li>Kept page context menus inside the visible window after their final contents are added; short screens now use an internally scrollable menu so Delete and the remaining commands stay reachable.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>43</strong></div><div><p class="week-dates">19–25 October 2026</p><h2>Reusable report content, richer editing and faster source workflows</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>43</strong></div>
+<div>
+<p class="week-dates">19–25 October 2026</p>
+<h2 id="week-43">Reusable report content, richer editing and faster source workflows<a class="headerlink" href="#week-43" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Added Qanvas-to-Qanvas import for complete editable pages, page and tile filters, related sources and selected measures. Sources can also be imported without pages, with footprint matching and explicit choices to reuse, replace, skip or create a separate source when definitions collide.</li>
 <li>Added editable manual tables stored either inside a Qanvas file or as reusable local files. The grid supports row and column editing, column types, lookup values from other sources, a calendar lookup with optional time and ISO week numbers, column resizing/reordering, automatic row creation with Tab, and conversion between embedded and file storage.</li>
@@ -1821,8 +2563,13 @@
 <li>Restyled the update checker with the active Qanvas theme and branded the enterprise install, upgrade, progress and completion dialogs with the Qvitris visual design.</li>
 <li>Fixed elevated update launches so the Qvitris Enterprise installer is restored and brought in front of other application windows instead of opening unnoticed behind them.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>42</strong></div><div><p class="week-dates">12–18 October 2026</p><h2>Manual enterprise updates and safer GitHub releases</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>42</strong></div>
+<div>
+<p class="week-dates">12–18 October 2026</p>
+<h2 id="week-42">Manual enterprise updates and safer GitHub releases<a class="headerlink" href="#week-42" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Simplified Report Grid to one rectangular A1 cell model. The former dedicated column-header, row-label and corner cells were removed; every grid cell now supports the same content, formatting and formula behavior, while filters remain on the row and column axes.</li>
 <li>Added a secure, user-initiated <strong>Check for updates</strong> flow to Qanvas, Excel and PowerPoint, with release information, confirmation, download progress and a guided installer launch. Enterprise installations never check automatically.</li>
@@ -1837,8 +2584,13 @@
 <li>Added Claude Code as a Qanvas AI CLI provider. Codex and Claude sessions are now provider-specific, Qanvas verifies workspace write access before every turn, and the built-in setup guidance distinguishes Windows folder permissions from ChatGPT Work access.</li>
 <li>Report Grid cells now keep text on one clipped line by default so content cannot unexpectedly enlarge rows. Wrapping can be enabled per cell or multi-cell selection, and vertical alignment supports top, middle, or bottom with middle as the default.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>41</strong></div><div><p class="week-dates">5–11 October 2026</p><h2>Editable project plans, stronger AI workflows and safer measures</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>41</strong></div>
+<div>
+<p class="week-dates">5–11 October 2026</p>
+<h2 id="week-41">Editable project plans, stronger AI workflows and safer measures<a class="headerlink" href="#week-41" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Added the native Gantt tile with embedded editable task data or linked read-only data. It supports task IDs, projects/groups, owners, status, progress, milestones, descriptions and dependencies; an optional published Gantt datasource can drive other visuals and normal Presentation/Web filters.</li>
 <li>Expanded Gantt interaction with direct table editing, sortable/resizable columns, column filters and menus, collapsible groups, bar drag handles, date tooltips, timeline options, a movable/resizable rich-description editor, pure-Gantt view, Present-mode editing and webpage interaction. Selected tasks and dependency paths can be highlighted.</li>
@@ -1852,8 +2604,13 @@
 <li>Expanded Measure workspace with reference auditing, invalid-formula checks, rename propagation into dependent measures and Canvas objects, a compact Tools menu, progress feedback, folders, a complete searchable function reference and expression helper. Date functions including <code>TODAY()</code> are supported by Canvas visuals.</li>
 <li>Added Reset Main source, A4 portrait page presets, a 2×4 blank report-grid default, reusable palette roles, themed scrollbars and the opt-in Qvitris experience mode with alternate labels and artwork.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>40</strong></div><div><p class="week-dates">28 September–4 October 2026</p><h2>Presentation delivery, linked Excel content and visual fidelity</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>40</strong></div>
+<div>
+<p class="week-dates">28 September–4 October 2026</p>
+<h2 id="week-40">Presentation delivery, linked Excel content and visual fidelity<a class="headerlink" href="#week-40" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Added direct Excel insertion and updating of linked Qanvas pages or tiles, including ribbon commands and stored source/filter metadata.</li>
 <li>Added one-click PowerPoint export, richer PowerPoint page/tile selection, import filters, linked-shape updates and batch progress/summary feedback.</li>
@@ -1863,16 +2620,26 @@
 <li>Improved Table and Matrix value groups, hierarchy sorting, conditional formatting, theme roles and automatic recovery when grouped-value column counts change.</li>
 <li>Expanded the application-wide theme system to hidden panes, native forms, scrollbars and the Measure, Query, Parameters, Presentation and Gantt surfaces.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>39</strong></div><div><p class="week-dates">21–27 September 2026</p><h2>Query workspaces, reusable reports and release packaging</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>39</strong></div>
+<div>
+<p class="week-dates">21–27 September 2026</p>
+<h2 id="week-39">Query workspaces, reusable reports and release packaging<a class="headerlink" href="#week-39" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Added multi-query workspaces with tabs, Main-query selection, per-tab connections, recent files and preserved workspace-local parameters.</li>
 <li>Improved Query and API editing with resizable panes, themed results, safer API link navigation and clearer request/output inspection.</li>
 <li>Improved Chart Web heatmaps, multiples, label isolation, plot margins and direct navigation from a selected chart element to its property section.</li>
 <li>Added reusable Qanvas examples and regression coverage for layouts, filters, matrices, rich text, SVG, Gantt, AI workflows, PowerPoint integration and publish contents.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>38</strong></div><div><p class="week-dates">14–20 September 2026</p><h2>Clearer query feedback, API navigation and PDF reports</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>38</strong></div>
+<div>
+<p class="week-dates">14–20 September 2026</p>
+<h2 id="week-38">Clearer query feedback, API navigation and PDF reports<a class="headerlink" href="#week-38" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Query Messages now show successful execution, returned row count, elapsed time and completion time; Working displays a live seconds counter.</li>
 <li>Query parameter sections have separate scrollable lists. API query parameters and headers use stacked, collapsible groups with wider inputs.</li>
@@ -1888,8 +2655,13 @@
 <li>Improved CSV API response-shape aliases/exclusions and themed the selected-sheet, parameter, source-update and local-import dialogs.</li>
 <li>added presentation mode to Canvas Web so the current canvas fills the entire window, hides the ribbon and tabs, and disables editing and selection. The Escape key returns to normal mode.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>37</strong></div><div><p class="week-dates">7–13 September 2026</p><h2>Reusable sources, richer charts and offline web reports</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>37</strong></div>
+<div>
+<p class="week-dates">7–13 September 2026</p>
+<h2 id="week-37">Reusable sources, richer charts and offline web reports<a class="headerlink" href="#week-37" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Added local JSONL schema groups, saved source views/combined sources, reopening definitions, dependency-aware source refresh, import source comments and replayable/removable import steps.</li>
 <li>Expanded Chart Web and Canvas chart properties with responsive plots, multiples, shared-axis/layout controls, grouped shading, label typography, date formats, direct property navigation and plot margins.</li>
@@ -1907,8 +2679,13 @@
 <li>Fixed <code>setreport</code> template refreshes so dependent <code>_control</code> formulas are recalculated after report-specific parameters are applied, including MTD versus prior-year templates.</li>
 <li>Added host-independent calculated parameters with arithmetic and <code>PREVIOUSYEAR</code>, <code>PREVIOUSPERIOD</code>, and <code>ADDMONTHS</code> helpers, removing the need to rely on Excel formulas for common reporting-period calculations.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>36</strong></div><div><p class="week-dates">31 August to 6 September 2026</p><h2>Reusable sources, richer charts and offline web reports</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>36</strong></div>
+<div>
+<p class="week-dates">31 August to 6 September 2026</p>
+<h2 id="week-36">Reusable sources, richer charts and offline web reports<a class="headerlink" href="#week-36" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Expanded Query Web with alias-aware completion, table aliases, selected-column SQL generation, value and advanced filters, editable SQL Server results, Grid/JSON/Parsed SQL/Messages tabs, multi-line indentation, and 1,000-row defaults.</li>
 <li>Expanded API Web with reusable connection/authentication settings, SecretManager tokens, submitted/JSON request views, resizable panes, response shaping, flatten-path selection, aliases, exclusions, formats, and sortable data previews.</li>
@@ -1926,16 +2703,26 @@
 <li>Expanded Card/KPI tiles with smaller layouts, configurable caption templates and typography, rounded corners, transparent backgrounds, and optional border removal.</li>
 <li>Added global Canvas header-tag visibility, improved recent-file labels, and corrected Canvas shutdown so closing the last window releases the Debug process and WebView resources.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>35</strong></div><div><p class="week-dates">24 to 30 August 2026</p><h2>Reusable sources, richer charts and offline web reports</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>35</strong></div>
+<div>
+<p class="week-dates">24 to 30 August 2026</p>
+<h2 id="week-35">Reusable sources, richer charts and offline web reports<a class="headerlink" href="#week-35" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Improved Chart Designer field selection, automatic categories, validation messages, waterfall layouts, scatter behavior, treemaps, doughnuts, Sankey validation, and responsive settings.</li>
 <li>Expanded hierarchical parameters, list formatting and ordering, <code>_control</code> persistence, and shared Excel/Canvas/PowerPoint behavior.</li>
 <li>Added structured connection editing and file-based CSV/text sources for Mini SQL.</li>
 <li>Simplified legacy Canvas property editors and improved page backgrounds, chart-setting persistence, filters, and PowerPoint help.</li>
 </ul>
-<div class="weekly-change"><div class="week-badge"><small>WEEK</small><strong>34</strong></div><div><p class="week-dates">## 17 to 23 August 2026</p><h2>Reusable sources, richer charts and offline web reports</h2></div></div>
-
+<div class="weekly-change">
+<div class="week-badge"><small>WEEK</small><strong>34</strong></div>
+<div>
+<p class="week-dates">17 to 23 August 2026</p>
+<h2 id="week-34">Reusable sources, richer charts and offline web reports<a class="headerlink" href="#week-34" title="Permanent link">&para;</a></h2>
+</div>
+</div>
 <ul>
 <li>Added and published the documentation site and Excel Help entry point.</li>
 <li>Unified parameter storage and substitution across Excel, Canvas, and PowerPoint.</li>
@@ -1959,6 +2746,8 @@
             </div>
           
           
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
@@ -1971,6 +2760,46 @@
       </main>
       
         <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../troubleshooting/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Troubleshooting">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Troubleshooting
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../canvas-tool/" class="md-footer__link md-footer__link--next" aria-label="Next: Canvas overview">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Canvas overview
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
   
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
@@ -1997,7 +2826,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "search.suggest", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "navigation.instant", "navigation.tracking", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.tabs.link"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>

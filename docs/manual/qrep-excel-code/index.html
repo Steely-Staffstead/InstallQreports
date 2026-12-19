@@ -33,6 +33,9 @@
     
       <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
       
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
       
 
 
@@ -41,12 +44,6 @@
       
     
     
-      
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
@@ -61,7 +58,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -82,9 +86,7 @@
     
       
 
-  
-
-<header class="md-header md-header--shadow" data-md-component="header">
+<header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href=".." title="Qvitris Documentation" class="md-header__button md-logo" aria-label="Qvitris Documentation" data-md-component="logo">
       
@@ -111,6 +113,32 @@
         </div>
       </div>
     </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
     
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
@@ -169,6 +197,137 @@
       
         
           
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href=".." class="md-tabs__link">
+          
+  
+  
+  Home
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../canvas-tool/" class="md-tabs__link">
+          
+  
+  
+  Qanvas
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../query-tool/" class="md-tabs__link">
+          
+  
+  
+  Queries and data
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../qrep-ribbon/" class="md-tabs__link">
+          
+  
+  
+  Excel add-in
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../powerpoint-addin/" class="md-tabs__link">
+          
+  
+  
+  PowerPoint add-in
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../technical/" class="md-tabs__link">
+          
+  
+  
+  Technical information
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
         
       
       <main class="md-main" data-md-component="main">
@@ -182,8 +341,10 @@
                     
 
 
+  
 
-<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
     <a href=".." title="Qvitris Documentation" class="md-nav__button md-logo" aria-label="Qvitris Documentation" data-md-component="logo">
       
@@ -206,19 +367,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
         
           
-          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
             
   
   
@@ -461,19 +622,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
   
@@ -621,62 +782,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../canvas-visual-filter-spec/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Visual filter proposal
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../qanvas-app-spec/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Qanvas App proposal
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../canvas-presentation/" class="md-nav__link">
         
   
@@ -716,19 +821,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
   
@@ -946,6 +1051,9 @@
     
       
         
+        
+      
+      
         
       
     
@@ -1238,6 +1346,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../xlquery-language-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    xlQuery language reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1256,19 +1392,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1399,19 +1535,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
@@ -1547,6 +1683,122 @@
   
 
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Specifications
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Specifications
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qanvas-app-spec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Qanvas Apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../canvas-visual-filter-spec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual filters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -1723,10 +1975,10 @@
 
 
 
-<h1 id="qrep-excel-code">QRep Excel Code</h1>
+<h1 id="qrep-excel-code">QRep Excel Code<a class="headerlink" href="#qrep-excel-code" title="Permanent link">&para;</a></h1>
 <p>QRep Excel Code is the worksheet language used to connect to data, run a query, and place the result in Excel. A report block normally has three parts: a connection row, one or more query rows, and an output row.</p>
 <p>Use this page to learn the language. Use the <a href="../formula-helper/">Formula Helper</a> when you already know what you want and need to look up syntax or generate a correctly formatted table or subtotal definition.</p>
-<h2 id="the-smallest-useful-report">The smallest useful report</h2>
+<h2 id="the-smallest-useful-report">The smallest useful report<a class="headerlink" href="#the-smallest-useful-report" title="Permanent link">&para;</a></h2>
 <p>This example uses the saved connection named <code>demo</code>, runs a SQL query, and returns a normal report table. The first row tells QRep where the data comes from, rows 2 and 3 contain the query, and row 4 defines the output.</p>
 <div class="excel-sheet-wrap">
 <table class="excel-sheet">
@@ -1742,7 +1994,7 @@
 
 <p>Select a cell in the block and choose <strong>Load selected line</strong>, or load the active sheet. QRep reads the definition and writes the result below the output row.</p>
 <p>The keyword is placed in column A. Its main value is normally placed in column B. Output columns begin farther to the right, allowing each Excel column to describe one returned field or measure.</p>
-<h2 id="connection-rows">Connection rows</h2>
+<h2 id="connection-rows">Connection rows<a class="headerlink" href="#connection-rows" title="Permanent link">&para;</a></h2>
 <p>Put the connection row above the query and output belonging to it.</p>
 <table>
 <thead>
@@ -1783,7 +2035,7 @@
 </tbody>
 </table>
 <p>Connections are created and maintained from <strong>QRep &gt; Connections</strong>. The <a href="../query-tool/">Query Tool</a> can also select a connection and write a valid report definition back to the sheet.</p>
-<h2 id="query-rows">Query rows</h2>
+<h2 id="query-rows">Query rows<a class="headerlink" href="#query-rows" title="Permanent link">&para;</a></h2>
 <p>Use <code>sql</code>, <code>q</code>, or <code>query</code> in column A. Put one query line in column B on each row. Keeping SQL on separate worksheet rows makes it easier to insert, remove, and inspect clauses.</p>
 <div class="excel-sheet-wrap">
 <table class="excel-sheet">
@@ -1800,7 +2052,7 @@
 </div>
 
 <p>Aliases returned by SQL can be used as the output field names. Parameters such as <code>{{periodfrom}}</code> are replaced before execution; see <a href="../parameters/">Parameters</a>.</p>
-<h2 id="output-rows">Output rows</h2>
+<h2 id="output-rows">Output rows<a class="headerlink" href="#output-rows" title="Permanent link">&para;</a></h2>
 <p>The output keyword controls how QRep places the query result in Excel.</p>
 <table>
 <thead>
@@ -1837,7 +2089,7 @@
 </tbody>
 </table>
 <p>Charts and Canvas definitions are handled by the <a href="../chart-tool/">Chart tool</a>. DAX and model measures are covered in <a href="../dax-measures/">Mini DAX and measures</a>.</p>
-<h2 id="keyword-map">Keyword map</h2>
+<h2 id="keyword-map">Keyword map<a class="headerlink" href="#keyword-map" title="Permanent link">&para;</a></h2>
 <p>The following map shows the worksheet codes you are most likely to encounter. Some are generated by a tool and are normally easier to maintain there than by editing their JSON manually.</p>
 <table>
 <thead>
@@ -1891,7 +2143,7 @@
 </tbody>
 </table>
 <p><code>msr</code>, chart definitions, advanced parameter settings, and <code>connspec</code> can contain JSON. Prefer Query Tool, Chart tool, Parameter Manager, or Connection Manager when changing those definitions.</p>
-<h2 id="dynamic-excel-table">Dynamic Excel table</h2>
+<h2 id="dynamic-excel-table">Dynamic Excel table<a class="headerlink" href="#dynamic-excel-table" title="Permanent link">&para;</a></h2>
 <p>Change the output keyword from <code>table</code> to <code>dtable</code> when the result should be an Excel structured table. Column B supplies the table name.</p>
 <div class="excel-sheet-wrap">
 <table class="excel-sheet">
@@ -1914,7 +2166,7 @@
 <li><code>noheader</code>, <code>nocrossfilter</code>, and <code>leftcolumn=4</code> change output behavior.</li>
 </ul>
 <p>For example: <code>dtable;group(continent);filter(year=2026);sort(population DESC);toprows(20)</code>.</p>
-<h2 id="table-headers-and-footers">Table headers and footers</h2>
+<h2 id="table-headers-and-footers">Table headers and footers<a class="headerlink" href="#table-headers-and-footers" title="Permanent link">&para;</a></h2>
 <p>Template rows start with <code>+</code> in column A. The template type is placed in column B. Values in a <code>header</code> row override generated field names and options such as <code>noheader</code>. Remove the <code>+ header</code> row when no explicit header is wanted.</p>
 <div class="excel-sheet-wrap">
 <table class="excel-sheet">
@@ -1959,7 +2211,7 @@
 </tbody>
 </table>
 <p>Footer cells can use labels such as <code>label(SUMMARY)</code>, aggregate shortcuts such as <code>$sum</code>, <code>$count</code>, and <code>$avg</code>, or an Excel formula beginning with <code>=</code>.</p>
-<h2 id="subtotal-reports">Subtotal reports</h2>
+<h2 id="subtotal-reports">Subtotal reports<a class="headerlink" href="#subtotal-reports" title="Permanent link">&para;</a></h2>
 <p>Use <code>subtotal</code> for hierarchical reports. List the grouping fields from the outer level to the detail level. Optional footer rows define what appears at each level.</p>
 <div class="excel-sheet-wrap">
 <table class="excel-sheet">
@@ -1973,7 +2225,7 @@
 </div>
 
 <p>The Formula Helper has dedicated table and subtotal builders for choosing fields, aggregate functions, labels, header/footer rows, and outline behavior.</p>
-<h2 id="column-definitions-and-crossfilters">Column definitions and crossfilters</h2>
+<h2 id="column-definitions-and-crossfilters">Column definitions and crossfilters<a class="headerlink" href="#column-definitions-and-crossfilters" title="Permanent link">&para;</a></h2>
 <p><code>column</code> defines a field or measure and can add <code>agg(...)</code>, <code>label(...)</code>, <code>unit(...)</code>, filter, and display options. Supported aggregation choices include <code>SUM</code>, <code>AVG</code>, <code>MIN</code>, <code>MAX</code>, <code>FIRST</code>, and <code>LAST</code>.</p>
 <p><code>crossfilter</code> is a companion row. Put a filter in each output column that it should affect. The values are written directly, without wrapping them in <code>filter(...)</code>.</p>
 <div class="excel-sheet-wrap">
@@ -1987,7 +2239,7 @@
 </div>
 
 <p>Filter syntax supports equality, <code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, <code>&lt;=</code>, and <code>&lt;&gt;</code>; <code>|</code> for alternatives; <code>-</code> for ranges; <code>*</code> or <code>%</code> wildcards; and <code>NULL</code> or <code>NOT NULL</code>. Comma-separated conditions are combined with AND.</p>
-<h2 id="parameters-and-control-rows">Parameters and control rows</h2>
+<h2 id="parameters-and-control-rows">Parameters and control rows<a class="headerlink" href="#parameters-and-control-rows" title="Permanent link">&para;</a></h2>
 <p>Use <code>{{parameter_name}}</code> in SQL, filters, text, and templates. Parameter definitions are normally stored on the <code>_control</code> sheet:</p>
 <div class="excel-sheet-wrap">
 <table class="excel-sheet">
@@ -2001,7 +2253,7 @@
 </div>
 
 <p><code>set</code> defines the current value, whether it is user-editable, and optional advanced settings. <code>setreport</code> maps a template sheet to a report sheet with optional parameter pairs. <code>setpassword</code> lets QRep temporarily unprotect and restore a report sheet during loading. See <a href="../parameters/">Parameters</a> for the full setup.</p>
-<h2 id="recommended-workflow">Recommended workflow</h2>
+<h2 id="recommended-workflow">Recommended workflow<a class="headerlink" href="#recommended-workflow" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Create and test the connection in <strong>QRep &gt; Connections</strong>.</li>
 <li>Build and test the SQL in the <a href="../query-tool/">Query Tool</a>.</li>
@@ -2028,6 +2280,8 @@
             </div>
           
           
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
@@ -2040,6 +2294,46 @@
       </main>
       
         <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../qrep-ribbon/" class="md-footer__link md-footer__link--prev" aria-label="Previous: QRep Ribbon">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                QRep Ribbon
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../formula-helper/" class="md-footer__link md-footer__link--next" aria-label="Next: Formula Helper">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Formula Helper
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
   
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
@@ -2066,7 +2360,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "search.suggest", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "navigation.instant", "navigation.tracking", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.tabs.link"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>

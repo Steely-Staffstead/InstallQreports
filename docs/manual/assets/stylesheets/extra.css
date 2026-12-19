@@ -1,3 +1,258 @@
+/* ---------------------------------------------------------------
+   Qvitris design layer: colours, type and components.
+   Colours follow the Qvitris navy used in the changelog badges.
+   --------------------------------------------------------------- */
+
+:root {
+  --qv-navy: #1f4e85;
+  --qv-navy-strong: #163a64;
+  --qv-teal: #0f8b8d;
+  --qv-radius: 0.75rem;
+  --qv-radius-sm: 0.45rem;
+  --md-text-font-family: "Segoe UI Variable Text", "Segoe UI", Inter, system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --md-code-font-family: "Cascadia Code", Consolas, "SFMono-Regular", Menlo, monospace;
+}
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--qv-navy);
+  --md-primary-fg-color--light: #3c6ea8;
+  --md-primary-fg-color--dark: var(--qv-navy-strong);
+  --md-accent-fg-color: var(--qv-teal);
+  --md-accent-fg-color--transparent: #0f8b8d1a;
+  --md-typeset-a-color: #1d5fa8;
+  --md-default-bg-color: #ffffff;
+  --qv-surface: #f5f7fb;
+  --qv-border: #dde3ec;
+  --qv-shadow: 0 1px 2px #0f22400d, 0 6px 18px #0f224012;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 215;
+  --md-primary-fg-color: #2d5f98;
+  --md-primary-fg-color--light: #4a7cb6;
+  --md-primary-fg-color--dark: #1f4e85;
+  --md-accent-fg-color: #3cc3c5;
+  --md-accent-fg-color--transparent: #3cc3c51a;
+  --md-typeset-a-color: #7fb2ec;
+  --qv-surface: #1f2533;
+  --qv-border: #313a4d;
+  --qv-shadow: 0 1px 2px #0005, 0 6px 18px #0004;
+}
+
+/* Header and tabs: one calm navy bar. */
+.md-header,
+.md-tabs {
+  background-color: var(--md-primary-fg-color--dark);
+}
+
+.md-header {
+  box-shadow: none;
+  border-bottom: 1px solid #ffffff1f;
+}
+
+.md-tabs__link {
+  font-size: 0.72rem;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.md-tabs__item--active .md-tabs__link,
+.md-tabs__link:hover {
+  opacity: 1;
+}
+
+.md-search__form {
+  border-radius: 999px;
+}
+
+/* Type: stronger headings and easier reading width. */
+.md-typeset {
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.md-content__inner {
+  max-width: 46rem;
+}
+
+.md-typeset h1 {
+  color: var(--md-default-fg-color);
+  font-weight: 750;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+.md-typeset h2 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-top: 2.2rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--qv-border);
+}
+
+.md-typeset h3 {
+  font-weight: 650;
+}
+
+.md-typeset h1 + p,
+.md-typeset h1 + blockquote + p {
+  font-size: 0.9rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .headerlink {
+  color: var(--md-default-fg-color--lighter);
+}
+
+/* Short notes written as blockquotes look like a calm callout. */
+.md-typeset blockquote {
+  margin: 1.2rem 0;
+  padding: 0.7rem 1rem;
+  color: var(--md-default-fg-color);
+  background: var(--qv-surface);
+  border-left: 0.2rem solid var(--md-accent-fg-color);
+  border-radius: 0 var(--qv-radius-sm) var(--qv-radius-sm) 0;
+}
+
+/* Admonitions. */
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: var(--qv-radius-sm);
+  border-width: 0;
+  border-left-width: 0.2rem;
+  box-shadow: var(--qv-shadow);
+  font-size: 0.78rem;
+}
+
+/* Images and screenshots. */
+.md-typeset img {
+  border-radius: var(--qv-radius-sm);
+}
+
+.md-typeset p > img,
+.md-typeset > img {
+  border: 1px solid var(--qv-border);
+  box-shadow: var(--qv-shadow);
+}
+
+/* Inline code and keyboard keys. */
+.md-typeset code {
+  border-radius: 0.3rem;
+}
+
+.md-typeset kbd {
+  border-radius: 0.3rem;
+}
+
+/* Tables: rounded frame, tinted header, no heavy grid. */
+.md-typeset table:not([class]) {
+  border: 1px solid var(--qv-border);
+  border-radius: var(--qv-radius-sm);
+  box-shadow: none;
+  font-size: 0.74rem;
+  overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+  background: var(--qv-surface);
+  color: var(--md-default-fg-color);
+  font-weight: 650;
+}
+
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td {
+  border-right: 0;
+  border-left: 0;
+  padding: 0.6em 1em;
+}
+
+.md-typeset table:not([class]) tr:hover {
+  background: var(--md-accent-fg-color--transparent);
+}
+
+/* Cards on the front page (grid cards from Material). */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid > .card {
+  border: 1px solid var(--qv-border);
+  border-radius: var(--qv-radius);
+  background: var(--md-default-bg-color);
+  box-shadow: none;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid > .card:hover {
+  border-color: var(--md-accent-fg-color);
+  box-shadow: var(--qv-shadow);
+  transform: translateY(-1px);
+}
+
+.md-typeset .grid.cards > ul > li > p:first-child strong {
+  font-size: 0.85rem;
+}
+
+.md-typeset .grid.cards .twemoji,
+.md-typeset .grid.cards .lg {
+  color: var(--md-primary-fg-color);
+}
+
+.md-typeset .grid.cards hr {
+  margin: 0.5rem 0;
+  border-color: var(--qv-border);
+}
+
+/* Front page hero. */
+.qv-hero {
+  margin: 0 0 1.6rem;
+  padding: 1.6rem 1.6rem 1.4rem;
+  border-radius: var(--qv-radius);
+  background:
+    radial-gradient(circle at 100% 0, #3cc3c533 0, transparent 45%),
+    linear-gradient(135deg, var(--qv-navy-strong), var(--qv-navy));
+  color: #fff;
+}
+
+.md-typeset .qv-hero h1 {
+  margin: 0 0 0.4rem;
+  color: #fff;
+}
+
+.md-typeset .qv-hero p {
+  margin: 0 0 1rem;
+  color: #ffffffd9;
+  font-size: 0.9rem;
+}
+
+.md-typeset .qv-hero .md-button {
+  margin: 0.2rem 0.4rem 0.2rem 0;
+  border-color: #ffffff80;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.75rem;
+}
+
+.md-typeset .qv-hero .md-button--primary {
+  background: #fff;
+  border-color: #fff;
+  color: var(--qv-navy-strong);
+}
+
+/* Sidebar: active page as a soft pill. */
+.md-nav__link--active {
+  font-weight: 650;
+}
+
+.md-nav--primary .md-nav__link--active {
+  margin-left: -0.4rem;
+  padding: 0.1rem 0.4rem;
+  border-radius: 0.35rem;
+  background: var(--md-accent-fg-color--transparent);
+}
+
+.md-footer {
+  background-color: var(--md-primary-fg-color--dark);
+}
+
 /* Make top-level sidebar groups easier to distinguish from page links. */
 .md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__link {
   margin-top: 0.65rem;
@@ -14,17 +269,6 @@
   margin-left: 0.75rem;
   padding-left: 0.6rem;
   border-left: 1px solid var(--md-default-fg-color--lightest);
-}
-
-/* Add vertical separators to the normal Markdown reference tables. */
-.md-typeset table:not(.excel-sheet) th,
-.md-typeset table:not(.excel-sheet) td {
-  border-right: 0.05rem solid var(--md-typeset-table-color);
-}
-
-.md-typeset table:not(.excel-sheet) th:first-child,
-.md-typeset table:not(.excel-sheet) td:first-child {
-  border-left: 0.05rem solid var(--md-typeset-table-color);
 }
 
 /* Worksheet-style examples, based on the Formula Helper grid preview. */
@@ -99,10 +343,13 @@ table.excel-sheet thead th:first-child {
     linear-gradient(135deg, transparent 49%, #a6a6a6 50%, #a6a6a6 52%, transparent 53%),
     #e7e7e7;
 }
-.weekly-change { display:flex; align-items:center; gap:2rem; margin:2.5rem 0 1.2rem; }
-.weekly-change .week-badge { flex:0 0 5.5rem; min-height:5.5rem; display:flex; flex-direction:column; justify-content:center; align-items:center; background:#22558c; color:white; border-radius:1.3rem; box-shadow:0 .6rem 1.6rem #22558c22; }
-.weekly-change .week-badge small { font-weight:800; letter-spacing:.1em; font-size:.65rem; }
-.weekly-change .week-badge strong { font-size:2.2rem; line-height:1.3; }
-.weekly-change .week-dates { margin:0 0 .35rem; color:#22558c; font-size:.8rem; font-weight:800; text-transform:uppercase; }
-.weekly-change h2 { margin:0; font-weight:750; }
-@media(max-width:600px) { .weekly-change { gap:1rem; align-items:flex-start; } .weekly-change .week-badge { flex-basis:4rem; min-height:4rem; } }
+/* Changelog week headers. The h2 inside is a Markdown heading, so it is in the table of contents. */
+.weekly-change { display:flex; align-items:center; gap:1.4rem; margin:3rem 0 1.2rem; padding-top:1.2rem; border-top:1px solid var(--qv-border); }
+.weekly-change .week-badge { flex:0 0 4.6rem; min-height:4.6rem; display:flex; flex-direction:column; justify-content:center; align-items:center; background:linear-gradient(135deg, var(--qv-navy-strong), var(--qv-navy)); color:white; border-radius:1rem; box-shadow:var(--qv-shadow); }
+.weekly-change .week-badge small { font-weight:800; letter-spacing:.1em; font-size:.6rem; opacity:.85; }
+.weekly-change .week-badge strong { font-size:1.9rem; line-height:1.2; }
+.weekly-change > div:last-child { min-width:0; }
+.md-typeset .weekly-change .week-dates { margin:0 0 .3rem; color:var(--md-accent-fg-color); font-size:.72rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; }
+.md-typeset .weekly-change h2 { margin:0; padding:0; border:0; font-weight:750; }
+.md-typeset .weekly-change h2[id] { scroll-margin-top:8.5rem; }
+@media(max-width:600px) { .weekly-change { gap:1rem; align-items:flex-start; } .weekly-change .week-badge { flex-basis:3.6rem; min-height:3.6rem; } .weekly-change .week-badge strong { font-size:1.5rem; } }

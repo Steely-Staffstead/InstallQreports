@@ -33,6 +33,9 @@
     
       <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
       
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
       
 
 
@@ -41,12 +44,6 @@
       
     
     
-      
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
@@ -61,7 +58,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -82,9 +86,7 @@
     
       
 
-  
-
-<header class="md-header md-header--shadow" data-md-component="header">
+<header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href=".." title="Qvitris Documentation" class="md-header__button md-logo" aria-label="Qvitris Documentation" data-md-component="logo">
       
@@ -111,6 +113,32 @@
         </div>
       </div>
     </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
     
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
@@ -169,6 +197,137 @@
       
         
           
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href=".." class="md-tabs__link">
+          
+  
+  
+  Home
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+  Qanvas
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../query-tool/" class="md-tabs__link">
+          
+  
+  
+  Queries and data
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../qrep-ribbon/" class="md-tabs__link">
+          
+  
+  
+  Excel add-in
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../powerpoint-addin/" class="md-tabs__link">
+          
+  
+  
+  PowerPoint add-in
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../technical/" class="md-tabs__link">
+          
+  
+  
+  Technical information
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
         
       
       <main class="md-main" data-md-component="main">
@@ -182,8 +341,10 @@
                     
 
 
+  
 
-<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
     <a href=".." title="Qvitris Documentation" class="md-nav__button md-logo" aria-label="Qvitris Documentation" data-md-component="logo">
       
@@ -206,19 +367,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
         
           
-          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
             
   
   
@@ -466,6 +627,9 @@
         
         
       
+      
+        
+      
     
     
     <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
@@ -650,6 +814,34 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Tables and matrices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#designer-tabs-and-table-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Designer tabs and table settings
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#drilldown-page-filtering-underlying-rows-and-tooltip-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Drilldown, page filtering, underlying rows and tooltip pages
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -996,62 +1188,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../canvas-visual-filter-spec/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Visual filter proposal
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../qanvas-app-spec/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Qanvas App proposal
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../canvas-presentation/" class="md-nav__link">
         
   
@@ -1091,19 +1227,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
   
@@ -1318,19 +1454,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
             
   
   
@@ -1443,6 +1579,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../xlquery-language-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    xlQuery language reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1461,19 +1625,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1604,19 +1768,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
@@ -1757,6 +1921,122 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Specifications
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Specifications
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qanvas-app-spec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Qanvas Apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../canvas-visual-filter-spec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual filters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1870,6 +2150,34 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Tables and matrices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#designer-tabs-and-table-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Designer tabs and table settings
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#drilldown-page-filtering-underlying-rows-and-tooltip-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Drilldown, page filtering, underlying rows and tooltip pages
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2133,28 +2441,28 @@
 
 
 
-<h1 id="canvas-tool">Canvas tool</h1>
+<h1 id="canvas-tool">Canvas tool<a class="headerlink" href="#canvas-tool" title="Permanent link">&para;</a></h1>
 <blockquote>
 <p><strong>Creator feature:</strong> Editing in Qanvas requires the Canvas Tool feature in a Qvitris Creator license. PowerPoint integration additionally requires the PowerPoint add-in feature.</p>
 </blockquote>
 <p>Canvas Web creates multi-page visual reports from queries, tables, measures, parameters, charts, and formatted tiles. The current ribbon button opens the WebView report designer; the old Qanvas tool is available under <strong>Legacy tools</strong>. The same web designer is used from Excel and PowerPoint, so a visual definition follows the same query and parameter rules in both hosts.</p>
 <p>The report structure pane is on the left, the page canvas is in the centre, and <strong>Properties</strong> and <strong>Filters</strong> are on the right. Both side panes are resizable and collapsible from their edge buttons. Select a tile to edit it; click the page background to clear the selection. Drag a tile by its header and resize it from any corner. Alignment guides appear while moving or resizing objects.</p>
 <p><img src="../assets/images/canvas/canvas-overview.png" alt="Placeholder showing a multi-tile QReports Canvas report" style="max-width: 940px; width: 100%;"></p>
-<h2 id="open-canvas">Open Canvas</h2>
+<h2 id="open-canvas">Open Canvas<a class="headerlink" href="#open-canvas" title="Permanent link">&para;</a></h2>
 <p>From Excel, choose <strong>QRep &gt; Canvas Web</strong>. You can also right-click a supported QReports shape or picture and open its stored Canvas definition.</p>
 <p>From PowerPoint, choose <strong>QReports &gt; CanvasWeb</strong> to create or edit a source file, then <strong>Get from CanvasWeb</strong> to import its pages or tiles. See <a href="../powerpoint-addin/">PowerPoint add-in</a>.</p>
 <p>Qanvas opens and saves standalone <code>.qanvas</code> files. <strong>Recent</strong> lists only valid Qanvas documents, newest first, and hides the file extension for readability. Existing <code>.quanvas</code>, <code>.canvasweb.json</code> and <code>.qanvas.json</code> files remain supported as legacy input formats. The embedded workbook representation remains compatible with the QReports Canvas definition used by Excel and PowerPoint.</p>
 <p>The application theme applies to the designer, dialogs, filters, source/update/local-data workspaces, SVG editor and native loading screen. Canvas theme palettes are also available to charts and SVG graphics. Surface colors (background, text, headers, grid and controls) remain distinct from data-series palettes, so changing a chart palette does not recolor the application chrome.</p>
 <p>The <strong>Executive indigo</strong> preset provides a dark financial-report style with deep navy/indigo surfaces, warm cream highlights, muted lavender text, and separate green/red status colors. Select it under <strong>Settings &gt; Colors</strong> to apply the complete interface and report-color combination to new canvases. Its matching <code>ExecutiveIndigo</code> chart palette can also be selected independently in an existing canvas or chart.</p>
-<h2 id="select-and-arrange-objects">Select and arrange objects</h2>
+<h2 id="select-and-arrange-objects">Select and arrange objects<a class="headerlink" href="#select-and-arrange-objects" title="Permanent link">&para;</a></h2>
 <p>Select one object or drag a selection rectangle around several objects. Selected objects can be moved with the mouse or arrow keys. Right-click an object to duplicate, remove, or change its layer order. The <strong>Handles</strong> command hides design handles, and <strong>Header tags</strong> hides the small Table, Matrix, Chart, or Text type labels without hiding the tile title.</p>
 <p>Text tiles and text graphics use sanitized formatted content. Advanced HTML is a separate HTML document tile. Double-click formatted content to edit directly on the canvas; double-click a tile header to edit its title. Only one text editor is active at a time. The Properties pane shows a preview and offers <strong>Edit on canvas</strong> or <strong>Edit here</strong> when the side editor is more convenient.</p>
 <p>For an advanced composition, add an <strong>HTML document</strong> tile and paste, upload, or drop an HTML file into its source editor. Inline HTML, CSS, SVG/Canvas, and JavaScript can build interactive timelines, diagrams, calculators, simulations, and animated infographics. The Data contract can instead install a ready-made <strong>Source profile</strong>, <strong>Record explorer</strong>, <strong>KPI snapshot</strong>, or structured <strong>JSON reader</strong>, so common source inspection does not require AI. Open <strong>HTML designer</strong> for a live sandboxed preview and complete-document editor. Its preview/code divider is draggable, the Code / AI pane can float, introductory guidance can be collapsed, and source search navigates only when Enter, Tab, Previous, or Next is used. Draft changes are visible immediately; <strong>Apply design</strong> is the one action that saves them to the tile. Its read-only data contract exposes selected sources, filters, parameters, theme roles, and named field/measure bindings through <code>qanvas.init(payload)</code> or simple <code>{{binding:key}}</code> tokens. The sandbox blocks network resources, storage, forms, parent-window access, commands, and writes. Use an App tile for dynamic MiniDAX evaluation, parameter writes, declared host actions, Canvas commands, or permissioned CRUD on embedded tables. Prefer the SVG designer when exact scalable geometry or native data-bound shapes matter, canvas shapes and connectors when each part must remain independently movable, and Multi-card when the same data-driven layout repeats for many records.</p>
 <p>The shared <strong>Command Deck</strong> for text tiles and text graphics groups paragraph style, emphasis, lists, type/color, and actions in one compact toolbar. It applies formatting to the selection or current caret position. With no active selection, its values become the typing format; use the whole-text action when the intention is to restyle the complete object. Paragraph styles include Normal, Heading 1, Heading 2 and Quote. <strong>Insert</strong> separates content commands (Link, Image, Table, and Frame) from expressions (Date countdown, Parameter, Measure, and Field), while less-common formatting remains under <strong>More</strong>.</p>
 <p>Use <strong>Insert &gt; Expressions &gt; Date countdown</strong> for a deadline or milestone that should update automatically without a measure. Select the target date and provide configurable text for <strong>Before the date</strong>, <strong>On the date</strong>, and <strong>After the date</strong>. <code>{days}</code> is replaced by the absolute day difference and <code>{date}</code> by the formatted target date. The dialog inserts a subtle wrapping code chip such as <code>datecountdown("2026-10-11", "Neste om {days}", "I dag", "Ferdig")</code>, making the complete function easy to edit, copy, and paste into another text object. Normal canvas rendering, Present mode, and webpage exports display only its recalculated result.</p>
-<h2 id="pages-data-sources-and-parameters">Pages, data sources, and parameters</h2>
+<h2 id="pages-data-sources-and-parameters">Pages, data sources, and parameters<a class="headerlink" href="#pages-data-sources-and-parameters" title="Permanent link">&para;</a></h2>
 <p>Pages define layout, size, background, tiles, and graphics. Data sources are document-level, so the same loaded source can be reused on several pages. A new standalone canvas starts without a configured source. Add one when the report needs data, or let Qanvas ask for it when a data-dependent tile is inserted. Text, pictures, shapes, HTML and other optional-source content can be created without choosing a source.</p>
-<h3 id="page-groups">Page groups</h3>
+<h3 id="page-groups">Page groups<a class="headerlink" href="#page-groups" title="Permanent link">&para;</a></h3>
 <p>Larger reports can group their pages, for example <strong>Analysis</strong>, <strong>Presentation</strong> and <strong>History</strong>. Right-click a page and choose <strong>Move to group…</strong> to put it in an existing group, start a <strong>New group…</strong>, or choose <strong>No group</strong>; with several pages selected, all of them move. Pages of a group are kept next to each other. The page list shows a heading for each group: click it to collapse or expand the group, double-click it to rename the group, or right-click it to rename the group or remove it while keeping the pages. You can also drag a page onto a group heading (even a collapsed one) to move it into that group, or drop it among the pages of another group to join that group at that place.</p>
 <p>In present mode and exported webpages, a group row appears before the page tabs when the report has at least two groups. Choosing a group opens its first page and shows only that group's pages; the arrow keys and swipes continue into the next group. Pages without a group are listed under <strong>Other</strong>. The page overview (▦ in the editor, <strong>T</strong> in present mode) shows the pages under the same group headings: in the editor with the page list's open and collapsed groups, in present mode with only the current group open. Thumbnails of a collapsed group are created when you open it. In <strong>Export</strong>, <strong>Print</strong> and export profiles, <strong>Selected pages</strong> has a button per group that selects or clears all of its pages. A report without groups looks exactly as before.</p>
 <p><img src="../assets/images/canvas/canvas-page-query.png" alt="Placeholder showing Canvas page query and output fields" style="max-width: 900px; width: 100%;"></p>
@@ -2176,7 +2484,7 @@ standalone webpages cannot write back to the original document.</p>
 <p>Use <strong>Import from Qanvas</strong> when a page, source definition, measure set, calendar table or small lookup table already exists in another <code>.qanvas</code> file. Embedded local sources are copied with their columns, types, rows and local-table metadata; ordinary refreshable query sources are imported without cached result rows. Name or ID collisions provide explicit choices to reuse, replace, skip or create a separately named source. A Qanvas file can contribute sources even when no page is selected for import.</p>
 <p>A Report Grid selection can be saved as an embedded source. Keep the optional <strong>Refresh from Grid</strong> link to retain its page, Grid tile, range and first-row-header setting. <strong>Edit Grid link</strong> accepts an Excel-style range or lets you select the range directly in the Grid. Enable <strong>Update on manual Grid changes</strong> to update the embedded rows whenever values in that linked range actually change; selection, formatting and layout-only changes do not rewrite the source. Manual <strong>Refresh from Grid</strong> remains available. <strong>Update all sources</strong> includes embedded Grid-linked sources, and Action graphics can update one selected source with or without its underlying queries.</p>
 <p>Excel, CSV and text imports remember their file, worksheet/table and preparation steps. <strong>Reimport</strong> loads the file again with the current setup without changing an existing table name. Opening an existing local table for editing allows <strong>Save local table</strong> to update that same table. The current file and Excel worksheet/table are shown above the applied steps; choose <strong>Import Excel…</strong> or the matching text-file command to select a different file. Filter steps can be reordered, and Equals/Does not equal filters can choose from the unique values already in the imported data. The dialog keeps its main commands and Save button visible while the data area scrolls.</p>
-<h2 id="tile-types">Tile types</h2>
+<h2 id="tile-types">Tile types<a class="headerlink" href="#tile-types" title="Permanent link">&para;</a></h2>
 <p><img src="../assets/images/canvas/canvas-tile-types.png" alt="Placeholder showing Canvas table, chart, matrix, card, text, picture, and parameter tiles" style="max-width: 920px; width: 100%;"></p>
 <table>
 <thead>
@@ -2222,7 +2530,7 @@ standalone webpages cannot write back to the original document.</p>
 </table>
 <p>Table, Matrix, Chart, Card, and Multi-card tiles use their selected source. Text and Picture tiles are presentation objects and do not require a data field.</p>
 <p>SVG templates can bind text and values and either inherit theme colors or use explicit overrides. The SVG editor uses the same themed form controls as the formatted-text dialog, and theme-derived SVG colors update with the selected Canvas theme.</p>
-<h2 id="create-a-first-canvas-report">Create a first Canvas report</h2>
+<h2 id="create-a-first-canvas-report">Create a first Canvas report<a class="headerlink" href="#create-a-first-canvas-report" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Open Canvas and add or rename the first page.</li>
 <li>Add a source when the report needs data, and use <strong>Edit source</strong> to configure it.</li>
@@ -2234,14 +2542,62 @@ standalone webpages cannot write back to the original document.</p>
 <li>Hide handles and header tags to review the finished layout.</li>
 <li>Save or return the Canvas to its host.</li>
 </ol>
-<h2 id="tables-and-matrices">Tables and matrices</h2>
+<h2 id="tables-and-matrices">Tables and matrices<a class="headerlink" href="#tables-and-matrices" title="Permanent link">&para;</a></h2>
 <p>Select a table or matrix and choose <strong>Design</strong> to open the web visual builder. Its layout is consistent for both visuals: available Fields on the left, selected objects and formatting in the middle, and the live preview on the right. Drag source fields and calculated columns into table columns or Matrix Rows/Columns; measures belong in Matrix Values. Valid drop areas are highlighted and invalid roles show a blocked pointer. In the preview, resize or reorder columns directly, double-click a heading to rename it, drag a heading out to remove it, or right-click for alignment, sorting, automatic sizing, display, data bars and conditional formatting. Text starts left-aligned and numeric values right-aligned.</p>
 <p>Matrix rows form an ordered hierarchy. <strong>Tabular</strong> layout keeps a separate column for each row level, while <strong>Outline</strong> uses one indented hierarchy column. Parent levels can show formatted subtotals at the top or bottom, optional blank lines, and expandable <code>+/-</code> controls. When bottom subtotals are used, <strong>Subtotal only</strong> is the default: the total row also acts as the group heading and expands or collapses the values above it. Choose <strong>Header + subtotal</strong> when a separate group heading is preferred. Global row and subtotal controls appear before the settings for an individual row level. The lowest row level remains detail and follows the normal Table/Matrix formatting. Value headers follow their value-column alignment.</p>
 <p><img src="../assets/images/canvas/canvas-matrix-outline-subtotals.png" alt="Placeholder showing an outline matrix with expandable groups and formatted subtotals" style="max-width: 900px; width: 100%;"></p>
-<h2 id="charts">Charts</h2>
+<h3 id="designer-tabs-and-table-settings">Designer tabs and table settings<a class="headerlink" href="#designer-tabs-and-table-settings" title="Permanent link">&para;</a></h3>
+<p>The table and matrix designers split their options into four tabs: <strong>Data</strong>, <strong>Format</strong>, <strong>Layout</strong> and <strong>Interaction</strong> (Ctrl+1 to Ctrl+4). Click an area in the preview to open the tab with its settings; the Format tab shows the settings for the value, column, area or group you clicked. <strong>Apply</strong> keeps the designer open so you can keep working, <strong>Apply and close</strong> (Ctrl+Enter) closes it, and <strong>Undo</strong> / <strong>Redo</strong> (Ctrl+Z / Ctrl+Y) work inside the designer.</p>
+<p>You can also change most settings without opening the designer. Select the tile and use <strong>Matrix settings</strong> or <strong>Table settings</strong> in Properties. <strong>Edit</strong> chooses which group to show: design preset, rows and hierarchy, totals, values or columns, areas, or interaction. A change there shows on the tile at once and can be undone. <strong>Open in the designer ›</strong> opens the designer on the same tab.</p>
+<p>The settings for drilldown, row clicks, the row button, row tooltip and hover and animation used to be separate sections in Properties (Drilldown, Row interaction, Row tooltip, Hover &amp; animation, Rows &amp; hierarchy). They are now on the designer's <strong>Interaction</strong> tab, or in Properties under <strong>Matrix settings</strong> / <strong>Table settings › Edit › Interaction</strong>.</p>
+<p>Other useful settings:</p>
+<ul>
+<li><strong>Design preset</strong> (Modern, Minimal, Banded, Heatmap, Data bars, Compact, Classic) is the first group in Matrix and Table settings and at the top of the Format tab.</li>
+<li><strong>Max rows</strong> under Layout sets how many rows a table tile draws, 200 by default. A note under the table says when rows are left out. Export to Excel always has every row.</li>
+<li><strong>Total row text</strong> in Totals replaces the word "Total".</li>
+<li>Cell display <strong>Link</strong> turns web and email addresses and Markdown links into clickable links.</li>
+<li>In the matrix designer, ✎ or a double-click renames a Rows or Columns field, and ↕ sorts a level by another field, such as a sort column in a report structure.</li>
+</ul>
+<h3 id="drilldown-page-filtering-underlying-rows-and-tooltip-pages">Drilldown, page filtering, underlying rows and tooltip pages<a class="headerlink" href="#drilldown-page-filtering-underlying-rows-and-tooltip-pages" title="Permanent link">&para;</a></h3>
+<p>These four features help readers go from a total to the details. All are set on the <strong>Interaction</strong> tab.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>What the reader does</th>
+<th>Use it when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Drilldown</strong> (matrix)</td>
+<td>Clicks a row name to go one level down. A breadcrumb with an up button shows the path.</td>
+<td>A matrix has several row levels and readers should look at one branch at a time.</td>
+</tr>
+<tr>
+<td><strong>Filter the page</strong></td>
+<td>Clicks a row (Ctrl+click for several rows at the same level). The other tiles on the page show only that row's data.</td>
+<td>One matrix or table should steer the charts and cards next to it.</td>
+</tr>
+<tr>
+<td><strong>Underlying rows</strong></td>
+<td>Clicks the list button on a row, or presses Shift+F10. A dialog shows the source rows behind the row.</td>
+<td>Readers need to check which records make up a number. They can search, sort, copy and export to Excel.</td>
+</tr>
+<tr>
+<td><strong>Tooltip page</strong></td>
+<td>Clicks the row button, or pauses over the row. A small page opens in a popup, filtered by that row.</td>
+<td>Readers want a short visual summary for a row (cards, a chart, a short table) without leaving the page.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Drilldown modes</strong>: <strong>Expand</strong> opens rows in place (as before), <strong>Focus</strong> shows one level at a time, and <strong>Both</strong> lets the arrow expand and the name drill. The drill path is saved with the report. Arrow keys move between rows, Enter drills, and Backspace or Alt+Up goes up one level.</p>
+<p><strong>Filter the page</strong>: a tile filtered this way shows a small filter icon. Point at it to see what filters the tile. The Filters pane lists the selections under <strong>From tiles on this page</strong>, with × to clear each one. Click the selected row again to clear it. The publish check warns if a report is saved with a row selected, so readers do not get a filtered page by mistake.</p>
+<p><strong>Tooltip pages</strong>: add a page and set <strong>Page type</strong> to <strong>Tooltip</strong> in the page settings. Tooltip pages have their own sizes (360×240, 480×320, 640×400) and small layouts. <strong>Used by</strong> shows which tiles use the page, and <strong>Preview with example row</strong> shows the page filtered as for one row. Then choose the page for the row button on the Interaction tab, and choose whether it opens on click or on hover. Tooltip pages are not shown as normal pages to readers.</p>
+<h2 id="charts">Charts<a class="headerlink" href="#charts" title="Permanent link">&para;</a></h2>
 <p>Chart tiles use the shared <a href="../chart-tool/">Chart tool</a>. Select categories and series, then configure labels, axes, gridlines, colors, markers, lines, and chart-specific options.</p>
 <p>When a chart is saved back to Canvas, both its visible rendering and JSON definition are stored. Reopening <strong>Design Chart</strong> should restore the editor from that definition.</p>
-<h2 id="gantt-schedules">Gantt schedules</h2>
+<h2 id="gantt-schedules">Gantt schedules<a class="headerlink" href="#gantt-schedules" title="Permanent link">&para;</a></h2>
 <p>Add a <strong>Gantt</strong> tile and open <strong>Design</strong> to map Task, Start, and End. Optional fields include Task ID, Group, Owner, Progress, Planned hours, Hours used, Status, Priority, Description, Milestone, and Depends on. Dependencies refer to Task IDs; multiple predecessors can be separated by comma, semicolon, or <code>|</code>.</p>
 <p>Choose <strong>Embedded</strong> for a self-contained, editable project plan stored in the Canvas file. Choose <strong>Linked/source</strong> to map an existing source as a read-only Gantt view. Embedded plans can also display their rows as a table; linked plans can switch between table and Gantt views without writing changes back to SQL, Excel, or an API.</p>
 <p>The frozen task table and SVG timeline use the canvas theme. Edit task names, dates, owner, status and progress directly in the table, or use the handles at the start, middle, and end of a bar to change its start, move it, or change its duration. The opposite edge remains fixed during a start/end resize, and the drag tooltip shows the effective date. Date changes update embedded rows saved in the canvas.</p>
@@ -2258,7 +2614,7 @@ standalone webpages cannot write back to the original document.</p>
 <p>In Presentation and exported webpages, Gantt keeps its resource view, group collapse levels, column chooser, and read-only information dialog. The Gantt toolbar starts hidden when that option is selected and can be revealed without changing the saved report layout.</p>
 <p>A new Gantt tile links to a datasource only when that source has Task, Start and End columns. Otherwise, and also when the canvas has no sources yet, it starts as an editable schedule saved in the Qanvas file, with one task. In the designer, switching <strong>Schedule data</strong> to <strong>Save locally in this Qanvas file</strong> copies the linked source only when it has the Gantt fields; otherwise it starts a new schedule. <strong>Replace local copy with current datasource</strong> always copies the source rows.</p>
 <p>For an embedded schedule, enable <strong>Expose embedded tasks as a datasource</strong> to make its task rows available to cards, tables, matrices, charts, page filters, Presentation mode, and webpage exports. The published source uses the stable ID <code>gantt:&lt;tile-id&gt;</code> and points to the tile-owned task rows; the canvas file stores only a lightweight source descriptor instead of a second copy of the data. Gantt column filters remain local to the Gantt view, while filters added to the published datasource use the normal Canvas source/page/tile filter pipeline. A Gantt cannot consume its own published source. Stopping publication or deleting the source Gantt warns when dependent visuals will be moved back to the Main source.</p>
-<h2 id="parameters-and-filters">Parameters and filters</h2>
+<h2 id="parameters-and-filters">Parameters and filters<a class="headerlink" href="#parameters-and-filters" title="Permanent link">&para;</a></h2>
 <p>Canvas uses the shared <a href="../parameters/">parameter model</a>: text, lists, hierarchical multi-select trees, date pickers, numeric inputs, formatting, and text parsing.</p>
 <ul>
 <li>In Excel-hosted Canvas, parameters are refreshed from the workbook <code>_control</code> sheet.</li>
@@ -2269,22 +2625,22 @@ standalone webpages cannot write back to the original document.</p>
 </ul>
 <p><img src="../assets/images/canvas/canvas-source-tile-filters.png" alt="Placeholder showing separate source and tile filters in Canvas Web" style="max-width: 760px; width: 100%;"></p>
 <p>Use the same <code>{{parameter}}</code> syntax in SQL, Mini SQL, text, and supported visual definitions.</p>
-<h2 id="graphics-and-connectors">Graphics and connectors</h2>
+<h2 id="graphics-and-connectors">Graphics and connectors<a class="headerlink" href="#graphics-and-connectors" title="Permanent link">&para;</a></h2>
 <p>Canvas graphics include formatted text, action tiles, lines, rectangles, and connectors. Action tiles can open another page, refresh sources, or open parameters; their action also runs when clicked in edit mode, while right-click continues to open their design menu. To select a linked action without following it, press and hold the control. Formatted text and text tiles share headings, font styling, bullets, checklists, tables, frames, code/diagram blocks, links, compressed inline pictures, and the same Command Deck. Its <strong>Insert</strong> menu groups Link, Image, Table, and Frame under Content, with Date countdown, Parameter, Measure, and Field under Expressions. Type <code>-</code> followed by Space for a bullet, or <code>--</code> followed by Space for a checkbox; existing text on that line is retained. New text boxes clip cleanly at their edge by default; choose <strong>Scroll inside box</strong> for longer page-like content. Lines and rectangles support color, thickness, solid/dotted/dashed styles, shading, transparent fill, rounding, movement, and resizing. Connectors attach to defined points on tile edges and follow tiles as they move. Their route, endpoints, arrow size, line style, and layer order can be configured. Layer commands use compact <strong>Bring to front</strong> and <strong>Send to back</strong> menus; open the submenu for a one-step forward or backward move.</p>
 <p>Canvas resize handles are shown only on selected objects. Type <code>-</code> followed by Space on the active line to start an automatic bullet, or <code>--</code> followed by Space to start a checkbox list. Pasted HTML and plain text preserve their existing list structure and are not passed through the automatic typing shortcut. Page and linked tile filters can be placed on the canvas as button groups, cards, or multi-cards; see <a href="../canvas-visual-filter-spec/">Visual filters on canvas</a>.</p>
 <p><img src="../assets/images/canvas/canvas-graphics-connectors.png" alt="Placeholder showing Canvas text, rectangle, line, and attached connector graphics" style="max-width: 900px; width: 100%;"></p>
-<h2 id="report-grid">Report Grid</h2>
+<h2 id="report-grid">Report Grid<a class="headerlink" href="#report-grid" title="Permanent link">&para;</a></h2>
 <p>The Report Grid provides a spreadsheet-like layout for compact statements, KPI blocks and manually arranged report pages. A new grid starts with two rows and four blank columns. Every position is a normal A1 cell; there are no dedicated first-row column headers or first-column row labels. Cells support direct values, formulas, source fields/measures, ranges, keyboard editing, cut/paste and filters. Text is single-line by default so content cannot unexpectedly increase a row's height; <strong>Wrap text</strong> can be enabled per cell or selection. Cell formatting also supports top, middle (default), or bottom vertical alignment. Row and column filters are attached through the numbered and lettered axes.</p>
 <p>Press <strong>F2</strong> on any single cell to edit its current content. A measure-backed cell shows a readable measure expression in the cell and formula bar instead of only its calculated result; press Enter to commit and move one cell down, or Escape to restore the original binding. Enter also moves down when no value was typed. While a formula is being edited, its colored cell/range references can be dragged to a new location. Relative references move with the selection and <code>$</code> absolute row or column markers remain fixed.</p>
 <p><strong>Ctrl+C</strong> or <strong>Copy all</strong> copies both cell content and formatting; right-click the destination to choose <strong>Paste all</strong>, <strong>Paste formulas / values</strong>, or <strong>Paste formats</strong>. <strong>Ctrl+V</strong> continues to paste everything. The compact right-click menu groups Copy, Paste, Insert row, Insert column and Move commands into submenus; clicking a Copy/Paste/Insert parent also runs its displayed default action. <strong>Repeat last action (F4)</strong> is shown in the same menu. F4 repeats the last cell or range action on the current selection, including theme or manual formatting, number formats, alignment, borders, conditional formatting, dimensions, clearing, field/measure selection, formulas, and supported row/column operations; repeated formulas adjust relative references for each destination. While editing a formula, F4 retains its spreadsheet convention of cycling relative and absolute references. Top and bottom spacing can be reduced for layouts that need the grid close to surrounding content.</p>
 <p>The compact toolbar can show or hide <strong>Format and formula bar</strong> as one unit. When a cell uses canvas-theme colors, the text and background controls become theme-role selectors with a circular preview of the resolved color. Border controls support None, Outline, Inside and individual outer/inner edges for a selected range. Theme color previews are also shown beside the Background and Text role selectors in Grid properties.</p>
 <p>Right-click a value cell and choose <strong>Add note</strong> or <strong>Edit note</strong> to store a short explanation with the cell. A theme-colored corner marker identifies noted cells. Hover or focus the cell to show a left-aligned, content-sized note bubble that is kept above the Grid so table or tile clipping cannot hide it. The movable editor follows the canvas theme and keeps <strong>Delete note</strong>, Cancel and Save note together in its footer.</p>
-<h2 id="layout-appearance-and-export">Layout, appearance, and export</h2>
+<h2 id="layout-appearance-and-export">Layout, appearance, and export<a class="headerlink" href="#layout-appearance-and-export" title="Permanent link">&para;</a></h2>
 <p>Canvas supports preset or manual page sizes, including widescreen/presentation and A4 portrait layouts, plus <strong>Web page · fixed width / automatic height</strong> for long scrolling reports. In web-page mode, the chosen width stays fixed while the page grows downwards to include the lowest tile or graphic. Pages also support solid colors, background images, rounded tiles, transparent Card backgrounds, optional tile borders, and explicit layer ordering. Card tiles provide configurable value and caption templates, independent typography and alignment, captions below/left/right, comparisons, conditional arrows/icons and parameter tokens. Preset or custom positive/negative/zero number formats such as <code>+0.0;-0.0;0.0</code> can retain an explicit plus sign. Multi-card tiles repeat one compact card by a selected dimension and arrange field or measure values in a configurable grid. Open the Multi-card designer from Properties, F2, or the tile's right-click menu to choose the grouping field, aggregation and formatting for each value, fixed or responsive card columns, captions, text templates, borders, spacing and theme ownership. Heading, supporting text, values and value captions each have independent font, size, weight, style, alignment and color controls. Field tokens can resolve calculated text columns row by row, including date/week descriptions.</p>
 <p><strong>Present</strong> opens the canvas without design controls. Each page has its own <strong>Presentation resize</strong> choice: Automatic, Fit whole page, Fit width, Fit height, or Actual size (100%). Automatic fits known slide presets to the complete screen and fits manual, A4, and long web/report pages to the available width. Press <strong>F11</strong> to enter full screen and <strong>F11</strong> again to restore the normal window; the toolbar button provides the same toggle. Clicking a page or navigating with the arrow keys reapplies that page's configured view. On touch screens, a one-finger swipe left advances to the next page and a swipe right returns to the previous page; start inside the page because Windows reserves its right-edge swipe for Click to Do. Two-finger horizontal swipes provide the same page navigation, while swipe down with two fingers shows the top menu and swipe up hides it. The presentation toolbar provides manual zoom and fit actions. <strong>Ctrl+mouse-wheel</strong> changes this presentation zoom instead of WebView/browser zoom. Double-click a visual to smoothly enlarge and centre it; double-click it again or press <strong>Escape</strong> to return to the previous page view. Once visual focus has been restored, pressing <strong>Escape</strong> asks for confirmation before presentation mode closes, protecting the current page position and temporary annotations. <strong>Return to edit</strong> closes presentation mode directly without this confirmation. Interactive controls inside a visual do not trigger focus zoom. When space is constrained, excess page tabs move into the <strong>…</strong> menu without creating a second toolbar row. The toolbar also provides a red on-screen pointer and rectangle or oval annotations. Pointer is an independent toggle and can remain visible while either drawing tool is active. Annotations are kept separately for each page during the current presentation. Use <strong>Undo</strong> to remove the latest annotation, select the eraser icon and click a specific annotation to remove it, or use <strong>Clear page</strong> to remove all annotations from the current page. Presentation annotations are temporary and are discarded when returning to edit mode. Report Grids and embedded Lists can opt into editing while Present is active; leave that option off for a read-only presentation.</p>
 <p>Application Settings includes an optional experience mode. The default mode uses the normal QReports/Qanvas wording. <strong>Qvitris mode</strong> is off by default and replaces selected labels and icons with the alternate Qvitris vocabulary and artwork. Modes are read from the experience-mode configuration so additional modes can be added later without rewriting the report format.</p>
 <p>Settings opens with a category overview. Choose a category to use the full dialog for that group, then select <strong>Back to settings</strong> to return to the overview. Changes are kept as a draft until <strong>Save settings</strong> is selected. <strong>Presentation settings</strong> follows the same overview/detail pattern for export profiles, report appearance, filters and file settings.</p>
-<h2 id="ai-assisted-editing">AI-assisted editing</h2>
+<h2 id="ai-assisted-editing">AI-assisted editing<a class="headerlink" href="#ai-assisted-editing" title="Permanent link">&para;</a></h2>
 <p>The Qanvas AI panel supports three workflows:</p>
 <ul>
 <li><strong>CLI</strong> automatically creates and reuses a private document workspace for the open report and sends queued requests to the configured Codex, Claude Code, or GitHub Copilot CLI provider. There is no create-workspace step for ordinary document work. Explicit exported/external workspaces remain available for handoff and advanced workflows. Qanvas verifies workspace write access before each turn, starts the CLI in that exact folder, and never enables unrestricted/bypass permission mode. Codex also receives its workspace-write policy; native Windows Claude Code has no sandbox isolation, so Qanvas uses <code>acceptEdits</code>, an explicit workspace-only instruction, and host-side validation.</li>
@@ -2300,22 +2656,22 @@ standalone webpages cannot write back to the original document.</p>
 <p>AI-generated changes should still be reviewed visually. Validation proves the document is structurally usable, not that every image, layout choice or factual statement is correct.</p>
 <p><img src="../assets/images/canvas/canvas-card-caption-formatting.png" alt="Placeholder showing a transparent Card tile with formatted value and caption" style="max-width: 760px; width: 100%;"></p>
 <p>The header can create or open a standalone Canvas document, maintain recent files, and save changes. When hosted by Excel or PowerPoint, returning to the host captures the page and stores both the rendered image and editable definition.</p>
-<h2 id="return-to-excel">Return to Excel</h2>
+<h2 id="return-to-excel">Return to Excel<a class="headerlink" href="#return-to-excel" title="Permanent link">&para;</a></h2>
 <p>When hosted by Excel, <strong>Return to Excel</strong> stores the Canvas specification with the workbook shape and replaces or inserts its rendered image. Loading the worksheet refreshes stored Canvas shapes through an off-screen render-only process, so the editor does not open or flash during a normal report refresh.</p>
 <p>Keep the underlying workbook connections, <code>_control</code> parameters, and report code with the workbook. The rendered picture is only the visible result; the stored Canvas JSON is required for later editing.</p>
-<h2 id="use-canvas-in-powerpoint">Use Canvas in PowerPoint</h2>
+<h2 id="use-canvas-in-powerpoint">Use Canvas in PowerPoint<a class="headerlink" href="#use-canvas-in-powerpoint" title="Permanent link">&para;</a></h2>
 <p><img src="../assets/images/canvas/canvas-powerpoint.png" alt="Placeholder showing a QReports Canvas rendered on a PowerPoint slide" style="max-width: 900px; width: 100%;"></p>
 <p>The PowerPoint add-in imports a selected Canvas page or tile as a picture on the slide. The picture stores a link to the source <code>.qanvas</code> file, the selected object, and any import filters. Edit the source file in CanvasWeb, then use <strong>Update canvases</strong> to rerender linked pictures.</p>
 <p>PowerPoint provides <strong>CanvasWeb</strong>, <strong>Get from CanvasWeb</strong>, <strong>Update canvases</strong>, and <strong>Parameters</strong>. See the <a href="../powerpoint-ribbon/">PowerPoint QRep Ribbon</a>.</p>
-<h2 id="direct-tile-properties-and-local-pictures">Direct tile properties and local pictures</h2>
+<h2 id="direct-tile-properties-and-local-pictures">Direct tile properties and local pictures<a class="headerlink" href="#direct-tile-properties-and-local-pictures" title="Permanent link">&para;</a></h2>
 <p>Chart properties expose the shared chart settings directly in the Canvas pane; see <a href="../chart-tool/#edit-from-canvas">Chart tool</a>. Matrix Subtotals exposes the selected-row subtotal settings, pretext, expand/collapse and initial collapse, layout, repeated tabular labels, blank lines, outline row header and subtotal position. Header columns remain fixed during horizontal scrolling. Matrix designs support up to 2,000 displayed items; large matrices still affect rendering performance. Data bars place positive and negative values on opposite sides of a common zero baseline and can apply to groups and details.</p>
 <p>Picture tiles accept direct image URLs or <strong>Choose image</strong> local files. Each chosen local image is embedded independently, so several Picture tiles can safely use different files. New Picture tiles hide their header and scrollbars by default. <strong>Compress image when importing</strong> reduces new local images automatically; <strong>Compress image…</strong> can reduce an already embedded image. Linked web URLs are not rewritten. General settings holds sizing, background and transparency. Image sizing supports Fit to window (whole picture), Fill width and Fill height, with a minimum tile height of 30.</p>
 <p>Card formatting, Target and variance, and Text sections are collapsible. Graphics have General settings for position/size and separate Rectangle, Line or Connector settings. Not all property sections currently use the same order: General settings may appear near Header settings; a consistent ordering review is still pending.</p>
-<h2 id="hyperlinks-in-text">Hyperlinks in text</h2>
+<h2 id="hyperlinks-in-text">Hyperlinks in text<a class="headerlink" href="#hyperlinks-in-text" title="Permanent link">&para;</a></h2>
 <p>In the formatted text editor, place the cursor or select text and choose <strong>Link…</strong>. Choose http (default), https or no prefix; enter display text and a screen tip. <strong>Place in this document</strong> links to another Canvas page. Links are underlined by default, with a no-underline option. Put the cursor inside an existing link and choose Link to edit it. In Edit mode, use Ctrl+click to follow a link; a normal click keeps the object selectable. Action objects additionally support <strong>Section on a page</strong>, which opens the chosen page and scrolls to its named section. Internal links also navigate exported report tabs. External links still require network access.</p>
-<h2 id="portable-report-saves">Portable report saves</h2>
-<p>Saving a <code>.qanvas</code> file packages referenced local sources and embedded pictures with the editable report, so it can be copied to a shared file area. SQL/API credentials and external infrastructure are not made portable by this save; test reopening on another computer before distribution.</p>
-<h3 id="shared-files-when-someone-else-saved-first">Shared files: when someone else saved first</h3>
+<h2 id="portable-report-saves">Portable report saves<a class="headerlink" href="#portable-report-saves" title="Permanent link">&para;</a></h2>
+<p>Saving a <code>.qanvas</code> file packages embedded pictures and the local tables stored <strong>In the report file</strong> with the editable report. Tables stored <strong>Next to the report</strong> stay in a folder beside the file, and saving reminds you that the folder must be sent with it; tables stored <strong>On this machine</strong> are not shared. Use <strong>Share › Save portable copy…</strong> to save one file with every local table inside; the open report and its folder stay as they are. See <a href="../local-queries/#where-local-tables-are-stored">Where local tables are stored</a>. SQL/API credentials and external infrastructure are not made portable by this save; test reopening on another computer before distribution.</p>
+<h3 id="shared-files-when-someone-else-saved-first">Shared files: when someone else saved first<a class="headerlink" href="#shared-files-when-someone-else-saved-first" title="Permanent link">&para;</a></h3>
 <p>When a report in a shared folder (Google Drive, OneDrive, a network share) was saved by someone else after you opened it, <strong>Save</strong> does not overwrite it silently. Qanvas compares three versions – the one you opened, yours and theirs – and offers:</p>
 <ul>
 <li><strong>Merge their changes with mine</strong> – takes over everything only they changed (pages, tiles, graphics, sources, page settings) and keeps everything only you changed. The summary shows how many changes each side made, and <strong>What they changed</strong> lists them. When you both changed the same field of the same object, you choose <strong>Mine</strong> or <strong>Theirs</strong> for each before saving. The merged report is saved, and <strong>Undo</strong> restores your version.</li>
@@ -2324,7 +2680,7 @@ standalone webpages cannot write back to the original document.</p>
 <li><strong>Open their version</strong> – discards your unsaved changes.</li>
 </ul>
 <p>Changes made by your own Qanvas AI session to the open file are not treated as someone else's change.</p>
-<h2 id="webpage-exports">Webpage exports</h2>
+<h2 id="webpage-exports">Webpage exports<a class="headerlink" href="#webpage-exports" title="Permanent link">&para;</a></h2>
 <p>Choose <strong>Export webpage…</strong> and create a named export definition. Settings and last successful export date are stored in the Canvas document: save the Canvas file to persist them. <strong>Save settings</strong> does not export; <strong>Export / update</strong> writes the report.</p>
 <p>The export dialog follows the active application theme. SVG tiles are packaged with the SVG runtime in both folder and single-file exports.</p>
 <ul>
@@ -2335,7 +2691,7 @@ standalone webpages cannot write back to the original document.</p>
 <p>Folder exports include <code>index.html</code>, application files, exported data, images and an export marker. Choose an empty folder or an existing Qanvas export folder. Keep the whole folder together. Single HTML exports embed application code, styles, data and supported images in one file, with no sidecar files. Both formats can be opened locally in a modern browser. Hosted access requires a suitable web server; uploading HTML to a SharePoint document library is file distribution, not normal static hosting.</p>
 <p>Pages become tabs; exported tables/matrices support header sorting and matrix expansion. Filters use only exported, already loaded rows, with no live SQL/API refresh. Filter types are Basic, Advanced (comparisons/contains/from-to), Multiple values (All/Clear), Date, Date range, Buttons and Toggle (on/off plus All values). Date controls use an Apply/Cancel/Clear calendar, highlight today, and adapt to narrow screens. Choose date(s) uses selected colors; date boxes use unselected colors.</p>
 <p><strong>Security:</strong> every exported row is accessible to recipients, including rows hidden by filters. Filters are not row-level access control. Protect the entire hosting package, not just the landing page. Browser-download rules, large datasets and embedded images can affect size and performance. Re-export to update existing offline reports.</p>
-<h2 id="current-considerations">Current considerations</h2>
+<h2 id="current-considerations">Current considerations<a class="headerlink" href="#current-considerations" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Test queries in Query Tool before building a large visual page.</li>
 <li>Large images and many detailed tiles increase rendering time and file size.</li>
@@ -2344,15 +2700,15 @@ standalone webpages cannot write back to the original document.</p>
 <li>A rendered image without its stored Canvas definition cannot be reopened for full editing.</li>
 </ul>
 <p>Continue with <a href="../query-tool/">Query Tool</a>, <a href="../parameters/">Parameters</a>, <a href="../chart-tool/">Chart tool</a>, or <a href="../powerpoint-addin/">PowerPoint add-in</a>.</p>
-<h2 id="export-all-pages-as-pdf">Export all pages as PDF</h2>
+<h2 id="export-all-pages-as-pdf">Export all pages as PDF<a class="headerlink" href="#export-all-pages-as-pdf" title="Permanent link">&para;</a></h2>
 <p><strong>Export PDF</strong> saves every canvas page as a separate page in one static PDF, in report
 tab order. Choose a filename in
 the save dialog. It uses the existing Microsoft WebView2 runtime, with no additional
-PDF installation. The PDF uses the largest canvas dimensions as its paper size;
-smaller canvases are fitted proportionally. It preserves the canvas
+PDF installation. The PDF uses real paper sizes. A canvas larger than the paper is
+split over several sheets, breaking between content where it can, and long HTML documents continue on the next sheet. To choose the breaks yourself, open <strong>Export › Page breaks…</strong> (or <strong>Adjust page breaks…</strong> in the export dialog): your own breaks are solid lines you can drag or remove with ×, and automatic breaks are dashed. In a tile's Print properties, <strong>Start on a new sheet</strong> puts a break above the tile and <strong>Keep together</strong> moves a tile that fits on one sheet to the next sheet instead of cutting it. It preserves the canvas
 background. Designer panes and resize handles are omitted.</p>
 <p>Export uses the current filter state and returns you to your original report tab.</p>
-<h2 id="print-with-preview">Print with preview</h2>
+<h2 id="print-with-preview">Print with preview<a class="headerlink" href="#print-with-preview" title="Permanent link">&para;</a></h2>
 <p><strong>Share › Print…</strong> (or <strong>Ctrl+P</strong>) uses the same page choice as Export PDF: a saved
 export profile with its selected pages, the current page, all visible pages, or
 selected pages, plus the publication details. The pages are laid out exactly as in
@@ -2362,7 +2718,7 @@ button. Closing the preview window removes the temporary print file.
 PDF does not retain interactive filters, scrolling or matrix
 expansion; scrollable tiles show their current viewport. Use webpage export when
 readers need interactive results.</p>
-<h2 id="export-all-pages-to-powerpoint">Export all pages to PowerPoint</h2>
+<h2 id="export-all-pages-to-powerpoint">Export all pages to PowerPoint<a class="headerlink" href="#export-all-pages-to-powerpoint" title="Permanent link">&para;</a></h2>
 <p>Choose <strong>Export &gt; Export PowerPoint…</strong> to create a <code>.pptx</code> with one slide per
 Canvas page, in page order. Each slide contains a high-resolution image of its
 page. Pages with a different aspect ratio from the first page are fitted and
@@ -2372,7 +2728,7 @@ then returns to the page you were editing.</p>
 Canvas and export again. This export runs in QanvasWeb without the PowerPoint
 add-in or a separate PowerPoint installation; PowerPoint or another compatible
 viewer is needed to open the resulting file.</p>
-<h2 id="qvitris-viewer-and-creator">Qvitris Viewer and Creator</h2>
+<h2 id="qvitris-viewer-and-creator">Qvitris Viewer and Creator<a class="headerlink" href="#qvitris-viewer-and-creator" title="Permanent link">&para;</a></h2>
 <p>The same Qanvas application has two access modes. A valid licence containing
 <code>CanvasTool</code> opens <strong>Qvitris Creator</strong>, including data design, measures, AI,
 layout and save tools. Without that entitlement it opens as the free <strong>Qvitris
@@ -2385,7 +2741,7 @@ the opened Qanvas file and asks for confirmation before execution. The recipient
 must have the named saved connection on their own machine; passwords and tokens
 are never published in the Qanvas file. A centrally hosted execution gateway is
 required for zero-configuration distribution of authenticated actions.</p>
-<h2 id="saved-source-data">Saved source data</h2>
+<h2 id="saved-source-data">Saved source data<a class="headerlink" href="#saved-source-data" title="Permanent link">&para;</a></h2>
 <p>Each query source has a <strong>Saved data</strong> policy:</p>
 <ul>
 <li><strong>Preview only</strong> (default) stores the configured preview rows.</li>
@@ -2395,7 +2751,7 @@ required for zero-configuration distribution of authenticated actions.</p>
 <p><code>Preview rows = 0</code> means all rows for Preview only. Embedded local tables are
 always stored completely. Viewer has no general source-refresh permission, so
 opening a shared file cannot replace its snapshot with an empty failed refresh.</p>
-<h3 id="publish-and-share">Publish and share</h3>
+<h3 id="publish-and-share">Publish and share<a class="headerlink" href="#publish-and-share" title="Permanent link">&para;</a></h3>
 <p>Use <strong>Publish</strong> in Qvitris Creator for the complete author-to-recipient flow:</p>
 <ol>
 <li>Review the readiness report for missing sources, unsupported objects, empty pages and incomplete saved snapshots.</li>
@@ -2422,6 +2778,8 @@ opening a shared file cannot replace its snapshot with an empty failed refresh.<
             </div>
           
           
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
@@ -2434,6 +2792,46 @@ opening a shared file cannot replace its snapshot with an empty failed refresh.<
       </main>
       
         <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../changelog/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Changelog">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Changelog
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../canvas-tiles/" class="md-footer__link md-footer__link--next" aria-label="Next: Tiles and visual types">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Tiles and visual types
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
   
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
@@ -2460,7 +2858,7 @@ opening a shared file cannot replace its snapshot with an empty failed refresh.<
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "search.suggest", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "navigation.instant", "navigation.tracking", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.tabs.link"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>

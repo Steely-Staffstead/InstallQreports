@@ -13,10 +13,10 @@
         <link rel="canonical" href="https://steely-staffstead.github.io/InstallQreports/manual/qanvas-app-spec/">
       
       
-        <link rel="prev" href="../canvas-visual-filter-spec/">
+        <link rel="prev" href="../technical-removal/">
       
       
-        <link rel="next" href="../canvas-presentation/">
+        <link rel="next" href="../canvas-visual-filter-spec/">
       
       
         
@@ -27,12 +27,15 @@
     
     
       
-        <title>Qanvas App proposal - Qvitris Documentation</title>
+        <title>Qanvas Apps - Qvitris Documentation</title>
       
     
     
       <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
       
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
       
 
 
@@ -41,12 +44,6 @@
       
     
     
-      
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
@@ -61,7 +58,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -82,9 +86,7 @@
     
       
 
-  
-
-<header class="md-header md-header--shadow" data-md-component="header">
+<header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href=".." title="Qvitris Documentation" class="md-header__button md-logo" aria-label="Qvitris Documentation" data-md-component="logo">
       
@@ -105,12 +107,38 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Qanvas App proposal
+              Qanvas Apps
             
           </span>
         </div>
       </div>
     </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
     
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
@@ -169,6 +197,137 @@
       
         
           
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href=".." class="md-tabs__link">
+          
+  
+  
+  Home
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../canvas-tool/" class="md-tabs__link">
+          
+  
+  
+  Qanvas
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../query-tool/" class="md-tabs__link">
+          
+  
+  
+  Queries and data
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../qrep-ribbon/" class="md-tabs__link">
+          
+  
+  
+  Excel add-in
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../powerpoint-addin/" class="md-tabs__link">
+          
+  
+  
+  PowerPoint add-in
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../technical/" class="md-tabs__link">
+          
+  
+  
+  Technical information
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
         
       
       <main class="md-main" data-md-component="main">
@@ -182,8 +341,10 @@
                     
 
 
+  
 
-<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
     <a href=".." title="Qvitris Documentation" class="md-nav__button md-logo" aria-label="Qvitris Documentation" data-md-component="logo">
       
@@ -206,19 +367,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
         
           
-          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
             
   
   
@@ -454,8 +615,6 @@
       
   
   
-    
-  
   
   
     
@@ -463,19 +622,19 @@
     
     
       
-        
+      
         
       
     
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
   
@@ -493,7 +652,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2">
             <span class="md-nav__icon md-icon"></span>
             
@@ -623,14 +782,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../canvas-visual-filter-spec/" class="md-nav__link">
+      <a href="../canvas-presentation/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Visual filter proposal
+    Presentation and sharing
   
 
     
@@ -643,6 +802,780 @@
   
 
               
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Queries and data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Queries and data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../query-tool/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Query Tool
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../local-queries/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Local queries and data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dax-measures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mini DAX and measures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mini-sql/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mini SQL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api-tool/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API tool
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../parameters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Parameters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Excel add-in
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Excel add-in
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qrep-ribbon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QRep Ribbon
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qrep-excel-code/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QRep Excel Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../formula-helper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formula Helper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../xlquery-language-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    xlQuery language reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PowerPoint add-in
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PowerPoint add-in
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../powerpoint-addin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../powerpoint-ribbon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QRep Ribbon
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../powerpoint-shared/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shared tool links
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Technical information
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Technical information
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../technical/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IT overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../technical-installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation and updates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../technical-security/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Storage and security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../technical-removal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uninstall and cleanup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Specifications
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Specifications
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
             
               
                 
@@ -667,7 +1600,7 @@
   <span class="md-ellipsis">
     
   
-    Qanvas App proposal
+    Qanvas Apps
   
 
     
@@ -685,7 +1618,7 @@
   <span class="md-ellipsis">
     
   
-    Qanvas App proposal
+    Qanvas Apps
   
 
     
@@ -1523,14 +2456,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../canvas-presentation/" class="md-nav__link">
+      <a href="../canvas-visual-filter-spec/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Presentation and sharing
+    Visual filters
   
 
     
@@ -1547,682 +2480,6 @@
           </ul>
         </nav>
       
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-        
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Queries and data
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Queries and data
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../query-tool/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Query Tool
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../local-queries/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Local queries and data
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../dax-measures/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Mini DAX and measures
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../mini-sql/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Mini SQL
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../api-tool/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    API tool
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../parameters/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Parameters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-        
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Excel add-in
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Excel add-in
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../qrep-ribbon/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    QRep Ribbon
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../qrep-excel-code/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    QRep Excel Code
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../formula-helper/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Formula Helper
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-        
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    PowerPoint add-in
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    PowerPoint add-in
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../powerpoint-addin/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../powerpoint-ribbon/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    QRep Ribbon
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../powerpoint-shared/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Shared tool links
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-        
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
-        
-          
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Technical information
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Technical information
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../technical/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    IT overview
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../technical-installation/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Installation and updates
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../technical-security/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Storage and security
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../technical-removal/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Uninstall and cleanup
-  
-
-    
-  </span>
-  
-  
-
-      </a>
     </li>
   
 
@@ -3075,7 +3332,7 @@
 
 
 
-<h1 id="qanvas-app-specification">Qanvas App specification</h1>
+<h1 id="qanvas-app-specification">Qanvas App specification<a class="headerlink" href="#qanvas-app-specification" title="Permanent link">&para;</a></h1>
 <blockquote>
 <p>Status: MVP in progress. The implemented first slice includes an Interactive
 app tile, document-level embedded app files, a script-only sandbox, filtered
@@ -3084,7 +3341,7 @@ app, the App designer with AI, and an allow-listed host action bridge. Direct
 network access and arbitrary SQL remain blocked. Export snapshots remain a
 later phase of this specification.</p>
 </blockquote>
-<h2 id="implemented-mvp">Implemented MVP</h2>
+<h2 id="implemented-mvp">Implemented MVP<a class="headerlink" href="#implemented-mvp" title="Permanent link">&para;</a></h2>
 <p>The current implementation provides a safe vertical slice of the architecture:</p>
 <ul>
 <li><strong>Interactive app</strong> is available from Add tile.</li>
@@ -3123,7 +3380,7 @@ later phase of this specification.</p>
   messages. Reopening the designer therefore restores the app's intent without
   embedding an unbounded AI transcript in the document.</li>
 </ul>
-<h2 id="purpose">Purpose</h2>
+<h2 id="purpose">Purpose<a class="headerlink" href="#purpose" title="Permanent link">&para;</a></h2>
 <p>Qanvas App adds small, interactive business applications to a Qanvas document.
 An app can combine a purpose-built user interface with the document's existing
 data sources, measures, parameters, filters, navigation, update actions, theme,
@@ -3140,7 +3397,7 @@ and export pipeline.</p>
 <p>Qanvas App is not intended to turn Qanvas into a general web hosting service or
 a complete software-development environment. It is an advanced visual and
 workflow type for bounded business applications.</p>
-<h2 id="product-position">Product position</h2>
+<h2 id="product-position">Product position<a class="headerlink" href="#product-position" title="Permanent link">&para;</a></h2>
 <p>A Qanvas App is the interactive layer in a living analytical document. Native
 Qanvas objects remain the preferred tools for charts, matrices, grids, forms,
 Gantt plans, and reusable report layouts. An app is appropriate when the user
@@ -3159,7 +3416,7 @@ visual that cannot be expressed naturally with existing objects.</p>
 <li>variance investigation workflows;</li>
 <li>customer-specific analytical tools.</li>
 </ul>
-<h2 id="goals">Goals</h2>
+<h2 id="goals">Goals<a class="headerlink" href="#goals" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Store the complete app with the Qanvas document without a required sidecar
    folder.</li>
@@ -3176,7 +3433,7 @@ visual that cannot be expressed naturally with existing objects.</p>
 <li>Maintain backward compatibility with documents that contain no apps.</li>
 <li>Expose clear permissions, diagnostics, and recovery behavior.</li>
 </ol>
-<h2 id="non-goals-for-the-first-version">Non-goals for the first version</h2>
+<h2 id="non-goals-for-the-first-version">Non-goals for the first version<a class="headerlink" href="#non-goals-for-the-first-version" title="Permanent link">&para;</a></h2>
 <ul>
 <li>npm, package installation, bundlers, or arbitrary build commands;</li>
 <li>server-side application code;</li>
@@ -3189,8 +3446,8 @@ visual that cannot be expressed naturally with existing objects.</p>
 <li>a public application marketplace;</li>
 <li>multi-user concurrent editing or a hosted application database.</li>
 </ul>
-<h2 id="user-experience">User experience</h2>
-<h3 id="add-an-app">Add an app</h3>
+<h2 id="user-experience">User experience<a class="headerlink" href="#user-experience" title="Permanent link">&para;</a></h2>
+<h3 id="add-an-app">Add an app<a class="headerlink" href="#add-an-app" title="Permanent link">&para;</a></h3>
 <p>The Add tile menu receives <strong>Interactive app</strong>. The first dialog offers:</p>
 <ul>
 <li>Blank app;</li>
@@ -3205,7 +3462,7 @@ visual that cannot be expressed naturally with existing objects.</p>
 links, undo, duplicate, and delete behavior. A full-page app is initially a
 normal app tile sized to the page. A separate page type is not required for the
 MVP.</p>
-<h3 id="app-designer">App designer</h3>
+<h3 id="app-designer">App designer<a class="headerlink" href="#app-designer" title="Permanent link">&para;</a></h3>
 <p>The designer uses the application theme, while its preview uses the current
 canvas theme. Its primary workspace has two full-height resizable panes:</p>
 <ol>
@@ -3227,7 +3484,7 @@ code access for advanced users.</p>
 <li>apply the app to the tile;</li>
 <li>verify Presentation and the required export formats.</li>
 </ol>
-<h3 id="properties-pane">Properties pane</h3>
+<h3 id="properties-pane">Properties pane<a class="headerlink" href="#properties-pane" title="Permanent link">&para;</a></h3>
 <p>The selected app tile exposes these groups:</p>
 <ul>
 <li>Header;</li>
@@ -3243,118 +3500,118 @@ code access for advanced users.</p>
 </ul>
 <p>The properties pane supports changing bindings and runtime settings. Source
 code and structural changes open the full designer.</p>
-<h3 id="status-and-errors">Status and errors</h3>
+<h3 id="status-and-errors">Status and errors<a class="headerlink" href="#status-and-errors" title="Permanent link">&para;</a></h3>
 <p>An app shows a themed status surface for Loading, Ready, No data, Permission
 required, Error, and Disabled. Errors remain inside the app tile. The user can
 open diagnostics, reset app state, reload the app, or restore the previous app
 version without reloading the complete Qanvas document.</p>
-<h2 id="document-model">Document model</h2>
+<h2 id="document-model">Document model<a class="headerlink" href="#document-model" title="Permanent link">&para;</a></h2>
 <p>The <code>.qanvas</code> file remains one UTF-8 JSON document. Apps are permanent document
 content stored in a new root <code>apps</code> collection. The named files are logical
 files, not required physical files beside the Qanvas document.</p>
-<pre><code class="language-json">{
-  &quot;version&quot;: 1,
-  &quot;apps&quot;: [
-    {
-      &quot;id&quot;: &quot;app-budget-simulator&quot;,
-      &quot;name&quot;: &quot;Budget simulator&quot;,
-      &quot;appVersion&quot;: 1,
-      &quot;runtime&quot;: &quot;qanvas-app-v1&quot;,
-      &quot;entry&quot;: &quot;index.html&quot;,
-      &quot;currentSpec&quot;: &quot;Compare budget scenarios by region and show the selected assumptions.&quot;,
-      &quot;designHistory&quot;: [
-        { &quot;role&quot;: &quot;user&quot;, &quot;text&quot;: &quot;Add a region selector.&quot; },
-        { &quot;role&quot;: &quot;assistant&quot;, &quot;text&quot;: &quot;Updated the app and refreshed the live preview.&quot; }
-      ],
-      &quot;files&quot;: [
-        {
-          &quot;path&quot;: &quot;index.html&quot;,
-          &quot;mediaType&quot;: &quot;text/html&quot;,
-          &quot;encoding&quot;: &quot;utf8&quot;,
-          &quot;content&quot;: &quot;&lt;main id=\&quot;app\&quot;&gt;&lt;/main&gt;&quot;,
-          &quot;sha256&quot;: &quot;...&quot;
-        },
-        {
-          &quot;path&quot;: &quot;styles.css&quot;,
-          &quot;mediaType&quot;: &quot;text/css&quot;,
-          &quot;encoding&quot;: &quot;utf8&quot;,
-          &quot;content&quot;: &quot;...&quot;,
-          &quot;sha256&quot;: &quot;...&quot;
-        },
-        {
-          &quot;path&quot;: &quot;app.js&quot;,
-          &quot;mediaType&quot;: &quot;text/javascript&quot;,
-          &quot;encoding&quot;: &quot;utf8&quot;,
-          &quot;content&quot;: &quot;...&quot;,
-          &quot;sha256&quot;: &quot;...&quot;
-        }
-      ],
-      &quot;permissions&quot;: {
-        &quot;sources&quot;: {
-          &quot;read&quot;: [&quot;finances&quot;],
-          &quot;write&quot;: []
-        },
-        &quot;measures&quot;: [&quot;Revenue&quot;, &quot;Cost&quot;],
-        &quot;parameters&quot;: {
-          &quot;read&quot;: [&quot;Year&quot;],
-          &quot;write&quot;: [&quot;Scenario&quot;]
-        },
-        &quot;filters&quot;: &quot;page&quot;,
-        &quot;navigation&quot;: true,
-        &quot;actions&quot;: [
-          {
-            &quot;id&quot;: &quot;refresh-finances&quot;,
-            &quot;kind&quot;: &quot;api&quot;,
-            &quot;connection&quot;: &quot;Finance API&quot;,
-            &quot;endpoint&quot;: &quot;Monthly figures&quot;,
-            &quot;outputMode&quot;: &quot;replace&quot;,
-            &quot;outputSource&quot;: &quot;Finance API cache&quot;,
-            &quot;confirm&quot;: true,
-            &quot;maxRows&quot;: 5000
-          },
-          {
-            &quot;id&quot;: &quot;run-forecast&quot;,
-            &quot;kind&quot;: &quot;sqlStoredProcedure&quot;,
-            &quot;connection&quot;: &quot;Reporting SQL&quot;,
-            &quot;procedure&quot;: &quot;reporting.RunForecast&quot;,
-            &quot;outputMode&quot;: &quot;replace&quot;,
-            &quot;outputSource&quot;: &quot;Forecast result&quot;,
-            &quot;confirm&quot;: true,
-            &quot;maxRows&quot;: 5000
-          }
-        ],
-        &quot;network&quot;: &quot;none&quot;
-      },
-      &quot;limits&quot;: {
-        &quot;maximumRowsPerRequest&quot;: 5000,
-        &quot;maximumTotalRows&quot;: 50000,
-        &quot;maximumStateBytes&quot;: 262144
-      }
-    }
-  ]
-}
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"version"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"apps"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"app-budget-simulator"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Budget simulator"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"appVersion"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"runtime"</span><span class="p">:</span><span class="w"> </span><span class="s2">"qanvas-app-v1"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"entry"</span><span class="p">:</span><span class="w"> </span><span class="s2">"index.html"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"currentSpec"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Compare budget scenarios by region and show the selected assumptions."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"designHistory"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nt">"role"</span><span class="p">:</span><span class="w"> </span><span class="s2">"user"</span><span class="p">,</span><span class="w"> </span><span class="nt">"text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Add a region selector."</span><span class="w"> </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nt">"role"</span><span class="p">:</span><span class="w"> </span><span class="s2">"assistant"</span><span class="p">,</span><span class="w"> </span><span class="nt">"text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Updated the app and refreshed the live preview."</span><span class="w"> </span><span class="p">}</span>
+<span class="w">      </span><span class="p">],</span>
+<span class="w">      </span><span class="nt">"files"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"index.html"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"mediaType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"text/html"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"encoding"</span><span class="p">:</span><span class="w"> </span><span class="s2">"utf8"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;main id=\"app\"&gt;&lt;/main&gt;"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"sha256"</span><span class="p">:</span><span class="w"> </span><span class="s2">"..."</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"styles.css"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"mediaType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"text/css"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"encoding"</span><span class="p">:</span><span class="w"> </span><span class="s2">"utf8"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"..."</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"sha256"</span><span class="p">:</span><span class="w"> </span><span class="s2">"..."</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"app.js"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"mediaType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"text/javascript"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"encoding"</span><span class="p">:</span><span class="w"> </span><span class="s2">"utf8"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"..."</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"sha256"</span><span class="p">:</span><span class="w"> </span><span class="s2">"..."</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">      </span><span class="p">],</span>
+<span class="w">      </span><span class="nt">"permissions"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"sources"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"read"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"finances"</span><span class="p">],</span>
+<span class="w">          </span><span class="nt">"write"</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="nt">"measures"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"Revenue"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Cost"</span><span class="p">],</span>
+<span class="w">        </span><span class="nt">"parameters"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"read"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"Year"</span><span class="p">],</span>
+<span class="w">          </span><span class="nt">"write"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"Scenario"</span><span class="p">]</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="nt">"filters"</span><span class="p">:</span><span class="w"> </span><span class="s2">"page"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"navigation"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"actions"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">          </span><span class="p">{</span>
+<span class="w">            </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"refresh-finances"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"api"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Finance API"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"endpoint"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Monthly figures"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"outputMode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"replace"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"outputSource"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Finance API cache"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"confirm"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"maxRows"</span><span class="p">:</span><span class="w"> </span><span class="mi">5000</span>
+<span class="w">          </span><span class="p">},</span>
+<span class="w">          </span><span class="p">{</span>
+<span class="w">            </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"run-forecast"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sqlStoredProcedure"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"connection"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Reporting SQL"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"procedure"</span><span class="p">:</span><span class="w"> </span><span class="s2">"reporting.RunForecast"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"outputMode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"replace"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"outputSource"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Forecast result"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"confirm"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"maxRows"</span><span class="p">:</span><span class="w"> </span><span class="mi">5000</span>
+<span class="w">          </span><span class="p">}</span>
+<span class="w">        </span><span class="p">],</span>
+<span class="w">        </span><span class="nt">"network"</span><span class="p">:</span><span class="w"> </span><span class="s2">"none"</span>
+<span class="w">      </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"limits"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"maximumRowsPerRequest"</span><span class="p">:</span><span class="w"> </span><span class="mi">5000</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"maximumTotalRows"</span><span class="p">:</span><span class="w"> </span><span class="mi">50000</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"maximumStateBytes"</span><span class="p">:</span><span class="w"> </span><span class="mi">262144</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
 <p>An app tile stores only the app reference and instance-specific bindings and
 state:</p>
-<pre><code class="language-json">{
-  &quot;id&quot;: &quot;tile-budget-simulator&quot;,
-  &quot;kind&quot;: &quot;app&quot;,
-  &quot;title&quot;: &quot;Budget simulator&quot;,
-  &quot;sourceId&quot;: &quot;finances&quot;,
-  &quot;app&quot;: {
-    &quot;appId&quot;: &quot;app-budget-simulator&quot;,
-    &quot;view&quot;: &quot;main&quot;,
-    &quot;bindings&quot;: {
-      &quot;amount&quot;: { &quot;type&quot;: &quot;measure&quot;, &quot;name&quot;: &quot;Revenue&quot; },
-      &quot;year&quot;: { &quot;type&quot;: &quot;parameter&quot;, &quot;name&quot;: &quot;Year&quot; }
-    },
-    &quot;settings&quot;: {},
-    &quot;state&quot;: {},
-    &quot;statePolicy&quot;: &quot;document&quot;
-  }
-}
-</code></pre>
-<h3 id="logical-files">Logical files</h3>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"tile-budget-simulator"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"app"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Budget simulator"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"sourceId"</span><span class="p">:</span><span class="w"> </span><span class="s2">"finances"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"app"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"appId"</span><span class="p">:</span><span class="w"> </span><span class="s2">"app-budget-simulator"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"view"</span><span class="p">:</span><span class="w"> </span><span class="s2">"main"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"bindings"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"amount"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"measure"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Revenue"</span><span class="w"> </span><span class="p">},</span>
+<span class="w">      </span><span class="nt">"year"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"parameter"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Year"</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="nt">"settings"</span><span class="p">:</span><span class="w"> </span><span class="p">{},</span>
+<span class="w">    </span><span class="nt">"state"</span><span class="p">:</span><span class="w"> </span><span class="p">{},</span>
+<span class="w">    </span><span class="nt">"statePolicy"</span><span class="p">:</span><span class="w"> </span><span class="s2">"document"</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<h3 id="logical-files">Logical files<a class="headerlink" href="#logical-files" title="Permanent link">&para;</a></h3>
 <p>Supported MVP file types are:</p>
 <ul>
 <li>HTML;</li>
@@ -3372,14 +3629,14 @@ rejected.</p>
 and JSON combined and 10 MB for the complete app. The limits should be settings,
 not assumptions in the renderer. Larger applications should display a warning
 before they are embedded.</p>
-<h3 id="app-definition-and-instances">App definition and instances</h3>
+<h3 id="app-definition-and-instances">App definition and instances<a class="headerlink" href="#app-definition-and-instances" title="Permanent link">&para;</a></h3>
 <p>One app definition can be used by multiple tiles. Each tile has independent
 bindings, settings, and instance state. Editing the shared definition updates
 all instances after confirmation. <strong>Duplicate as independent app</strong> creates a new
 definition and app ID.</p>
 <p>Unused definitions are retained until explicitly removed or until the user
 runs <strong>Clean unused apps</strong>. Save must never silently delete an app definition.</p>
-<h3 id="state-policies">State policies</h3>
+<h3 id="state-policies">State policies<a class="headerlink" href="#state-policies" title="Permanent link">&para;</a></h3>
 <p>An app instance supports:</p>
 <ul>
 <li><code>none</code>: state exists only until the tile reloads;</li>
@@ -3391,7 +3648,7 @@ runs <strong>Clean unused apps</strong>. Save must never silently delete an app 
 <p>Business records should use <code>source</code>. <code>document</code> is intended for compact UI
 state such as a selected tab, collapsed sections, or saved simulator inputs.
 Secrets must never be stored in app state.</p>
-<h3 id="import-page-copy-and-components">Import, page copy, and components</h3>
+<h3 id="import-page-copy-and-components">Import, page copy, and components<a class="headerlink" href="#import-page-copy-and-components" title="Permanent link">&para;</a></h3>
 <p>Importing pages also imports app definitions referenced by the selected pages.
 ID collisions are resolved by content hash:</p>
 <ul>
@@ -3401,10 +3658,10 @@ ID collisions are resolved by content hash:</p>
 <p>Reusable components may reference an app definition. Exporting a component must
 include the referenced app and required assets, but not data the component does
 not already include.</p>
-<h2 id="runtime-architecture">Runtime architecture</h2>
+<h2 id="runtime-architecture">Runtime architecture<a class="headerlink" href="#runtime-architecture" title="Permanent link">&para;</a></h2>
 <p>Each app runs in its own sandboxed iframe. The proposed baseline is:</p>
-<pre><code class="language-html">&lt;iframe sandbox=&quot;allow-scripts&quot;&gt;&lt;/iframe&gt;
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="p">&lt;</span><span class="nt">iframe</span> <span class="na">sandbox</span><span class="o">=</span><span class="s">"allow-scripts"</span><span class="p">&gt;&lt;/</span><span class="nt">iframe</span><span class="p">&gt;</span>
+</code></pre></div>
 <p>The app does not receive <code>allow-same-origin</code>, <code>allow-top-navigation</code>, forms,
 popups, downloads, or storage permissions in the MVP. The host builds the
 iframe document from the saved logical files and applies a restrictive Content
@@ -3415,7 +3672,7 @@ channel token. The host validates origin context, message shape, permission,
 payload size, and current tile ownership before executing a request.</p>
 <p>Apps never receive references to host DOM objects, WebView host objects,
 connection strings, credentials, or unrestricted document JSON.</p>
-<h3 id="runtime-lifecycle">Runtime lifecycle</h3>
+<h3 id="runtime-lifecycle">Runtime lifecycle<a class="headerlink" href="#runtime-lifecycle" title="Permanent link">&para;</a></h3>
 <ol>
 <li>The tile creates a sandbox and sends <code>qanvas.initialize</code>.</li>
 <li>The app returns <code>qanvas.ready</code> with its protocol version.</li>
@@ -3427,23 +3684,23 @@ connection strings, credentials, or unrestricted document JSON.</p>
    when the tile is removed or rerendered.</li>
 </ol>
 <p>A handshake timeout shows an app error with Reload and Diagnostics actions.</p>
-<h3 id="temporary-runtime-files">Temporary runtime files</h3>
+<h3 id="temporary-runtime-files">Temporary runtime files<a class="headerlink" href="#temporary-runtime-files" title="Permanent link">&para;</a></h3>
 <p>The desktop host may extract logical files into a content-addressed cache under
 the application's local cache directory when WebView requires physical files.
 The cache is not authoritative and must be reproducible from the <code>.qanvas</code>
 document. Cache removal cannot damage the app. Cache content must not be placed
 beside the Qanvas document unless the user explicitly exports an app workspace.</p>
-<h2 id="qanvas-app-api">Qanvas App API</h2>
+<h2 id="qanvas-app-api">Qanvas App API<a class="headerlink" href="#qanvas-app-api" title="Permanent link">&para;</a></h2>
 <p>The public API is versioned. Apps request capabilities through the bridge rather
 than reading the parent application.</p>
-<pre><code class="language-javascript">const app = await qanvas.ready({ apiVersion: 1 });
-</code></pre>
-<h3 id="context-and-theme">Context and theme</h3>
-<pre><code class="language-javascript">await qanvas.context.get();
-await qanvas.theme.get();
-qanvas.events.on(&quot;themeChanged&quot;, theme =&gt; {});
-qanvas.events.on(&quot;contextChanged&quot;, context =&gt; {});
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">app</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">ready</span><span class="p">({</span><span class="w"> </span><span class="nx">apiVersion</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="w"> </span><span class="p">});</span>
+</code></pre></div>
+<h3 id="context-and-theme">Context and theme<a class="headerlink" href="#context-and-theme" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">context</span><span class="p">.</span><span class="nx">get</span><span class="p">();</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">theme</span><span class="p">.</span><span class="nx">get</span><span class="p">();</span>
+<span class="nx">qanvas</span><span class="p">.</span><span class="nx">events</span><span class="p">.</span><span class="nx">on</span><span class="p">(</span><span class="s2">"themeChanged"</span><span class="p">,</span><span class="w"> </span><span class="nx">theme</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{});</span>
+<span class="nx">qanvas</span><span class="p">.</span><span class="nx">events</span><span class="p">.</span><span class="nx">on</span><span class="p">(</span><span class="s2">"contextChanged"</span><span class="p">,</span><span class="w"> </span><span class="nx">context</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{});</span>
+</code></pre></div>
 <p>Context contains only non-secret values required by the app: tile ID, page ID,
 mode, locale, effective filters, dimensions, zoom, and presentation state.</p>
 <p>Theme returns resolved colors plus semantic roles, palette colors 1–8, fonts,
@@ -3452,17 +3709,17 @@ properties inside the sandbox: <code>--qanvas-&lt;role&gt;</code> on <code>:root
 <code>--qanvas-surface</code>, <code>--qanvas-on-accent</code>, <code>--qanvas-color1</code>; HTML tiles write the
 palette as <code>--qanvas-color-1</code>), and dispatches a <code>qanvas-theme</code> event. A canvas theme
 change reloads the app, so keep progress in <code>qanvas.setup.state</code> or in tables.</p>
-<h3 id="data">Data</h3>
-<pre><code class="language-javascript">await qanvas.data.schema({ source: &quot;finances&quot; });
-await qanvas.data.rows({
-  source: &quot;finances&quot;,
-  offset: 0,
-  limit: 1000,
-  fields: [&quot;period&quot;, &quot;company&quot;, &quot;amount&quot;],
-  filterContext: &quot;effective&quot;
-});
-await qanvas.data.summary({ source: &quot;finances&quot; });
-</code></pre>
+<h3 id="data">Data<a class="headerlink" href="#data" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">data</span><span class="p">.</span><span class="nx">schema</span><span class="p">({</span><span class="w"> </span><span class="nx">source</span><span class="o">:</span><span class="w"> </span><span class="s2">"finances"</span><span class="w"> </span><span class="p">});</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">data</span><span class="p">.</span><span class="nx">rows</span><span class="p">({</span>
+<span class="w">  </span><span class="nx">source</span><span class="o">:</span><span class="w"> </span><span class="s2">"finances"</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">offset</span><span class="o">:</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">limit</span><span class="o">:</span><span class="w"> </span><span class="mf">1000</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">fields</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"period"</span><span class="p">,</span><span class="w"> </span><span class="s2">"company"</span><span class="p">,</span><span class="w"> </span><span class="s2">"amount"</span><span class="p">],</span>
+<span class="w">  </span><span class="nx">filterContext</span><span class="o">:</span><span class="w"> </span><span class="s2">"effective"</span>
+<span class="p">});</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">data</span><span class="p">.</span><span class="nx">summary</span><span class="p">({</span><span class="w"> </span><span class="nx">source</span><span class="o">:</span><span class="w"> </span><span class="s2">"finances"</span><span class="w"> </span><span class="p">});</span>
+</code></pre></div>
 <p>Data is paged and copied as structured values. The API does not expose the
 complete Qanvas document or source connection definition. Requests exceeding
 the granted row, field, source, or payload limits fail with a typed error.</p>
@@ -3472,23 +3729,23 @@ initial source payload also contains <code>structured</code>, with <code>value</
 to <code>rows</code>; it does not change the source schema or table behavior. Each selected
 source in <code>sources</code> has its own optional <code>structured</code> member.</p>
 <p>The app subscribes to data changes explicitly:</p>
-<pre><code class="language-javascript">qanvas.events.on(&quot;sourceChanged&quot;, event =&gt; {});
-qanvas.events.on(&quot;filtersChanged&quot;, event =&gt; {});
-</code></pre>
-<h3 id="measures">Measures</h3>
-<pre><code class="language-javascript">const revenueByCompany = await qanvas.measures.evaluate(&quot;Revenue&quot;, {
-  sourceId: &quot;finances&quot;,
-  groupBy: [&quot;company_id&quot;],
-  maxGroups: 5000
-});
+<div class="highlight"><pre><span></span><code><span class="nx">qanvas</span><span class="p">.</span><span class="nx">events</span><span class="p">.</span><span class="nx">on</span><span class="p">(</span><span class="s2">"sourceChanged"</span><span class="p">,</span><span class="w"> </span><span class="nx">event</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{});</span>
+<span class="nx">qanvas</span><span class="p">.</span><span class="nx">events</span><span class="p">.</span><span class="nx">on</span><span class="p">(</span><span class="s2">"filtersChanged"</span><span class="p">,</span><span class="w"> </span><span class="nx">event</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{});</span>
+</code></pre></div>
+<h3 id="measures">Measures<a class="headerlink" href="#measures" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">revenueByCompany</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">measures</span><span class="p">.</span><span class="nx">evaluate</span><span class="p">(</span><span class="s2">"Revenue"</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">sourceId</span><span class="o">:</span><span class="w"> </span><span class="s2">"finances"</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">groupBy</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"company_id"</span><span class="p">],</span>
+<span class="w">  </span><span class="nx">maxGroups</span><span class="o">:</span><span class="w"> </span><span class="mf">5000</span>
+<span class="p">});</span>
 
-// {
-//   columns: [&quot;company_id&quot;, &quot;Revenue&quot;],
-//   rows: [[&quot;company-1&quot;, 1250000], ...],
-//   totalGroups: 42,
-//   truncated: false
-// }
-</code></pre>
+<span class="c1">// {</span>
+<span class="c1">//   columns: ["company_id", "Revenue"],</span>
+<span class="c1">//   rows: [["company-1", 1250000], ...],</span>
+<span class="c1">//   totalGroups: 42,</span>
+<span class="c1">//   truncated: false</span>
+<span class="c1">// }</span>
+</code></pre></div>
 <p>The host evaluates measures through the existing Qanvas measure engine. Apps
 must not reimplement a business measure when the document already defines it.
 Only sources explicitly selected for the app can be evaluated. Source, page and
@@ -3496,17 +3753,17 @@ tile filters are inherited automatically unless the app tile is configured to
 ignore filtered context. A measure binding can expose the same grouped result
 declaratively by using the <code>Table</code> value type and selecting an <code>Evaluate per</code>
 field in App designer.</p>
-<h3 id="parameters-and-filters">Parameters and filters</h3>
-<pre><code class="language-javascript">const year = qanvas.parameters.get(&quot;Year&quot;);
-await qanvas.parameters.set(&quot;Scenario&quot;, &quot;Best case&quot;);
-await qanvas.parameters.setMany({ Year: 2027, Scenario: &quot;Best case&quot; });
-const filters = await qanvas.filters.list();        // id, column, mode, values, value, value2, canChange
-await qanvas.filters.set(&quot;Region&quot;, [&quot;Arendal&quot;, &quot;Bergen&quot;]);   // list filter: one value or an array
-await qanvas.filters.set(&quot;Date&quot;, { from: &quot;2026-01-01&quot;, to: &quot;2026-03-31&quot; }); // range and date range filters
-await qanvas.filters.clear(&quot;Region&quot;);
-await qanvas.filters.clearAll();                      // only the filters the app may change
-// Aliases: qanvas.filters.get() and qanvas.filters.apply({ filterId, values })
-</code></pre>
+<h3 id="parameters-and-filters">Parameters and filters<a class="headerlink" href="#parameters-and-filters" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">year</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">parameters</span><span class="p">.</span><span class="nx">get</span><span class="p">(</span><span class="s2">"Year"</span><span class="p">);</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">parameters</span><span class="p">.</span><span class="nx">set</span><span class="p">(</span><span class="s2">"Scenario"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Best case"</span><span class="p">);</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">parameters</span><span class="p">.</span><span class="nx">setMany</span><span class="p">({</span><span class="w"> </span><span class="nx">Year</span><span class="o">:</span><span class="w"> </span><span class="mf">2027</span><span class="p">,</span><span class="w"> </span><span class="nx">Scenario</span><span class="o">:</span><span class="w"> </span><span class="s2">"Best case"</span><span class="w"> </span><span class="p">});</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">filters</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">filters</span><span class="p">.</span><span class="nx">list</span><span class="p">();</span><span class="w">        </span><span class="c1">// id, column, mode, values, value, value2, canChange</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">filters</span><span class="p">.</span><span class="nx">set</span><span class="p">(</span><span class="s2">"Region"</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="s2">"Arendal"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Bergen"</span><span class="p">]);</span><span class="w">   </span><span class="c1">// list filter: one value or an array</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">filters</span><span class="p">.</span><span class="nx">set</span><span class="p">(</span><span class="s2">"Date"</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kr">from</span><span class="o">:</span><span class="w"> </span><span class="s2">"2026-01-01"</span><span class="p">,</span><span class="w"> </span><span class="nx">to</span><span class="o">:</span><span class="w"> </span><span class="s2">"2026-03-31"</span><span class="w"> </span><span class="p">});</span><span class="w"> </span><span class="c1">// range and date range filters</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">filters</span><span class="p">.</span><span class="nx">clear</span><span class="p">(</span><span class="s2">"Region"</span><span class="p">);</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">filters</span><span class="p">.</span><span class="nx">clearAll</span><span class="p">();</span><span class="w">                      </span><span class="c1">// only the filters the app may change</span>
+<span class="c1">// Aliases: qanvas.filters.get() and qanvas.filters.apply({ filterId, values })</span>
+</code></pre></div>
 <p>The app reads all page filters. It changes a filter only when the creator allows it under
 <strong>App tile › Page filter access</strong> (<code>permissions.filterAccess: [{ id, write: true }]</code>). Filters are found by id or
 column name. In presentation mode and exported webpages, filter changes only change the reader's view, like visual
@@ -3514,22 +3771,22 @@ filters.</p>
 <p>Writes use normal Qanvas undo, dirty-state, dependency, and rerender behavior.
 An app cannot create hidden global filtering side effects. Source-filter changes
 require a separate permission and visible confirmation.</p>
-<h3 id="navigation">Navigation</h3>
-<pre><code class="language-javascript">await qanvas.navigation.openPage({ pageId: &quot;page-details&quot; });
-await qanvas.navigation.focusTile({ tileId: &quot;tile-exceptions&quot; });
-</code></pre>
+<h3 id="navigation">Navigation<a class="headerlink" href="#navigation" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">navigation</span><span class="p">.</span><span class="nx">openPage</span><span class="p">({</span><span class="w"> </span><span class="nx">pageId</span><span class="o">:</span><span class="w"> </span><span class="s2">"page-details"</span><span class="w"> </span><span class="p">});</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">navigation</span><span class="p">.</span><span class="nx">focusTile</span><span class="p">({</span><span class="w"> </span><span class="nx">tileId</span><span class="o">:</span><span class="w"> </span><span class="s2">"tile-exceptions"</span><span class="w"> </span><span class="p">});</span>
+</code></pre></div>
 <p>Navigation follows Presentation visibility and access rules. An app cannot open
 an external URL without an explicit link permission and normal Qanvas link
 handling.</p>
-<h3 id="actions">Actions</h3>
+<h3 id="actions">Actions<a class="headerlink" href="#actions" title="Permanent link">&para;</a></h3>
 <p>Apps call action IDs, not internal application functions:</p>
-<pre><code class="language-javascript">await qanvas.actions.execute(&quot;refresh-finances&quot;, { showProgress: true });
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">actions</span><span class="p">.</span><span class="nx">execute</span><span class="p">(</span><span class="s2">"refresh-finances"</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">showProgress</span><span class="o">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">});</span>
+</code></pre></div>
 <p>Canvas Action tiles can also send a one-way command to a specific App tile:</p>
-<pre><code class="language-javascript">const unsubscribe = qanvas.commands.on(&quot;zoomToRegion&quot;, parameters =&gt; {
-  zoomToRegion(parameters.region);
-});
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">unsubscribe</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">commands</span><span class="p">.</span><span class="nx">on</span><span class="p">(</span><span class="s2">"zoomToRegion"</span><span class="p">,</span><span class="w"> </span><span class="nx">parameters</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">zoomToRegion</span><span class="p">(</span><span class="nx">parameters</span><span class="p">.</span><span class="nx">region</span><span class="p">);</span>
+<span class="p">});</span>
+</code></pre></div>
 <p>Configure the Action tile with <strong>Send command to App</strong>, choose the App tile,
 enter the command name, and optionally provide a JSON object. Commands stay
 inside the existing app sandbox and are also supported by exported webpages.</p>
@@ -3547,7 +3804,7 @@ behavior and support future workflows. Initial action types are:</p>
 </ul>
 <p>The host owns confirmations, progress, cancellation, error handling, dirty state,
 and permission checks. Apps receive structured progress events and final status.</p>
-<h3 id="table-writeback-embedded-and-manual-local-tables">Table writeback (embedded and Manual local tables)</h3>
+<h3 id="table-writeback-embedded-and-manual-local-tables">Table writeback (embedded and Manual local tables)<a class="headerlink" href="#table-writeback-embedded-and-manual-local-tables" title="Permanent link">&para;</a></h3>
 <p>Writeback is restricted to explicitly permitted embedded tables and Manual local
 tables (local tables stored on this machine, as a file or in the SQLite database).
 Query, API, Excel/CSV-imported, generated, linked read-only, and external database
@@ -3563,46 +3820,46 @@ up to the tile's Maximum rows (5 000 unless changed) and at most 200 000 per cal
 part (<code>{ offset, totalRows, truncated, nextOffset }</code> tell the app where it is).
 For totals and other aggregates, prefer <code>qanvas.measures.evaluate</code> so the
 host computes them without sending every row to the app.</p>
-<pre><code class="language-javascript">const current = await qanvas.tables.read(&quot;tasks&quot;, { limit: 5000 });
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">current</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">tables</span><span class="p">.</span><span class="nx">read</span><span class="p">(</span><span class="s2">"tasks"</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">limit</span><span class="o">:</span><span class="w"> </span><span class="mf">5000</span><span class="w"> </span><span class="p">});</span>
 
-// Large tables: read in pages until nextOffset is null
-let offset = 0, all = [];
-do {
-  const page = await qanvas.tables.read(&quot;ledger&quot;, { offset, limit: 50000 });
-  all.push(...page.rows);
-  offset = page.nextOffset;
-} while (offset != null);
+<span class="c1">// Large tables: read in pages until nextOffset is null</span>
+<span class="kd">let</span><span class="w"> </span><span class="nx">offset</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="nx">all</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[];</span>
+<span class="k">do</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">page</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">tables</span><span class="p">.</span><span class="nx">read</span><span class="p">(</span><span class="s2">"ledger"</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">offset</span><span class="p">,</span><span class="w"> </span><span class="nx">limit</span><span class="o">:</span><span class="w"> </span><span class="mf">50000</span><span class="w"> </span><span class="p">});</span>
+<span class="w">  </span><span class="nx">all</span><span class="p">.</span><span class="nx">push</span><span class="p">(...</span><span class="nx">page</span><span class="p">.</span><span class="nx">rows</span><span class="p">);</span>
+<span class="w">  </span><span class="nx">offset</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">page</span><span class="p">.</span><span class="nx">nextOffset</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="nx">offset</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">null</span><span class="p">);</span>
 
-await qanvas.tables.insert(&quot;tasks&quot;, {
-  taskId: &quot;task-42&quot;,
-  title: &quot;Review exceptions&quot;,
-  completed: false
-});
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">tables</span><span class="p">.</span><span class="nx">insert</span><span class="p">(</span><span class="s2">"tasks"</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">taskId</span><span class="o">:</span><span class="w"> </span><span class="s2">"task-42"</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">title</span><span class="o">:</span><span class="w"> </span><span class="s2">"Review exceptions"</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">completed</span><span class="o">:</span><span class="w"> </span><span class="kc">false</span>
+<span class="p">});</span>
 
-await qanvas.tables.update(
-  &quot;tasks&quot;,
-  { taskId: &quot;task-42&quot; },
-  { completed: true },
-  { expectedRevision: current.revision }
-);
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">tables</span><span class="p">.</span><span class="nx">update</span><span class="p">(</span>
+<span class="w">  </span><span class="s2">"tasks"</span><span class="p">,</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nx">taskId</span><span class="o">:</span><span class="w"> </span><span class="s2">"task-42"</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nx">completed</span><span class="o">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nx">expectedRevision</span><span class="o">:</span><span class="w"> </span><span class="nx">current</span><span class="p">.</span><span class="nx">revision</span><span class="w"> </span><span class="p">}</span>
+<span class="p">);</span>
 
-await qanvas.tables.upsert(
-  &quot;tasks&quot;,
-  { taskId: &quot;task-43&quot;, title: &quot;Publish result&quot;, completed: false },
-  { key: &quot;taskId&quot; }
-);
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">tables</span><span class="p">.</span><span class="nx">upsert</span><span class="p">(</span>
+<span class="w">  </span><span class="s2">"tasks"</span><span class="p">,</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nx">taskId</span><span class="o">:</span><span class="w"> </span><span class="s2">"task-43"</span><span class="p">,</span><span class="w"> </span><span class="nx">title</span><span class="o">:</span><span class="w"> </span><span class="s2">"Publish result"</span><span class="p">,</span><span class="w"> </span><span class="nx">completed</span><span class="o">:</span><span class="w"> </span><span class="kc">false</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nx">key</span><span class="o">:</span><span class="w"> </span><span class="s2">"taskId"</span><span class="w"> </span><span class="p">}</span>
+<span class="p">);</span>
 
-await qanvas.tables.delete(&quot;tasks&quot;, { taskId: &quot;task-42&quot; });
-</code></pre>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">tables</span><span class="p">.</span><span class="ow">delete</span><span class="p">(</span><span class="s2">"tasks"</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">taskId</span><span class="o">:</span><span class="w"> </span><span class="s2">"task-42"</span><span class="w"> </span><span class="p">});</span>
+</code></pre></div>
 <p>Bulk writes: <code>insert</code> and <code>upsert</code> also accept a list of rows (objects, or arrays
 in column order) and <code>delete</code> accepts a list of selectors. Use them for imports –
 one call per chunk (for example 2 000–10 000 rows) instead of one call per row.
 Upsert matches rows on the key through an index, so large tables stay fast.</p>
-<pre><code class="language-javascript">const result = await qanvas.tables.upsert(&quot;ledger&quot;, rows, { key: &quot;id&quot; });
-// { rowsAffected, inserted, updated, totalRows, revision }
-await qanvas.tables.insert(&quot;ledger&quot;, newRows);
-await qanvas.tables.delete(&quot;ledger&quot;, oldIds.map(id =&gt; ({ id })));
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">tables</span><span class="p">.</span><span class="nx">upsert</span><span class="p">(</span><span class="s2">"ledger"</span><span class="p">,</span><span class="w"> </span><span class="nx">rows</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">key</span><span class="o">:</span><span class="w"> </span><span class="s2">"id"</span><span class="w"> </span><span class="p">});</span>
+<span class="c1">// { rowsAffected, inserted, updated, totalRows, revision }</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">tables</span><span class="p">.</span><span class="nx">insert</span><span class="p">(</span><span class="s2">"ledger"</span><span class="p">,</span><span class="w"> </span><span class="nx">newRows</span><span class="p">);</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">tables</span><span class="p">.</span><span class="ow">delete</span><span class="p">(</span><span class="s2">"ledger"</span><span class="p">,</span><span class="w"> </span><span class="nx">oldIds</span><span class="p">.</span><span class="nx">map</span><span class="p">(</span><span class="nx">id</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">({</span><span class="w"> </span><span class="nx">id</span><span class="w"> </span><span class="p">})));</span>
+</code></pre></div>
 <p>The host runs the expensive follow-up work (dirty state,
 rerender) once when writes pause, so even row-by-row apps no longer redraw the
 report after every row.</p>
@@ -3613,46 +3870,46 @@ document dirty, and rerender dependent objects (the rows are stored once, in the
 source). Changes work in edit and desktop presentation views and are persisted
 when the <code>.qanvas</code> document is saved. Standalone exported webpages remain
 read-only because they have no document host to save back to.</p>
-<h3 id="source-refresh">Source refresh</h3>
+<h3 id="source-refresh">Source refresh<a class="headerlink" href="#source-refresh" title="Permanent link">&para;</a></h3>
 <p>When <code>permissions.sourceRefresh</code> lists a source id that is selected for the app,
 the app can ask Qanvas to refresh that query or grid-linked source:</p>
-<pre><code class="language-javascript">const result = await qanvas.sources.refresh(&quot;sales&quot;); // { accepted, sourceId, sourceName }
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">sources</span><span class="p">.</span><span class="nx">refresh</span><span class="p">(</span><span class="s2">"sales"</span><span class="p">);</span><span class="w"> </span><span class="c1">// { accepted, sourceId, sourceName }</span>
+</code></pre></div>
 <p>The call starts the refresh; the new rows arrive later in a normal <code>qanvas.update</code>
 payload. Sources that are not listed or not selected are refused.</p>
-<h3 id="local-outlook-qanvasoutlook-test-feature">Local Outlook (qanvas.outlook) – test feature</h3>
+<h3 id="local-outlook-qanvasoutlook-test-feature">Local Outlook (qanvas.outlook) – test feature<a class="headerlink" href="#local-outlook-qanvasoutlook-test-feature" title="Permanent link">&para;</a></h3>
 <p>Desktop app only, with classic Outlook set up on the PC (the new Outlook for Windows has no automation interface).
 Set <strong>Local Outlook</strong> in the App designer's External resources to <em>Read email</em> or <em>Read and organize email</em>
 (<code>permissions.outlook</code>: <code>"none"</code>, <code>"read"</code> or <code>"organize"</code>). Each reader is asked once per app before it gets access.
 Apps can never send email; <code>openDraft</code> and <code>openReply</code> only open a draft in Outlook for the reader to check and send,
 and <code>saveReply</code> only saves a reply in Drafts.
 A draft can carry up to 10 attachments the app made (20 MB together), each <code>{ name, text }</code> (saved as UTF-8) or <code>{ name, base64 }</code>.</p>
-<pre><code class="language-javascript">const status = await qanvas.outlook.status();            // { available, account, address, stores, message }
-const folders = await qanvas.outlook.folders({ depth: 3 }); // [{ id, name, path, store, level, unread, count }]
-const { messages } = await qanvas.outlook.messages({ folderId: &quot;inbox&quot;, max: 50, unreadOnly: true, previewLength: 600 });
-// each message: id, subject, from, fromAddress, to, cc, received, unread, flagged, categories, importance,
-// hasAttachments, conversationId, preview, lastAction (&quot;replied&quot;, &quot;repliedAll&quot;, &quot;forwarded&quot; or &quot;&quot;)
-const full = await qanvas.outlook.message(messages[0].id);  // + body, attachments [{ index, name, size }]
-await qanvas.outlook.open(id);                              // shows the message in Outlook
-await qanvas.outlook.openDraft({                            // a new email, opened in Outlook – never sent
-  to: &quot;kunde@example.com&quot;, subject: &quot;Status uke 50&quot;, body: &quot;Hei,
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">status</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">outlook</span><span class="p">.</span><span class="nx">status</span><span class="p">();</span><span class="w">            </span><span class="c1">// { available, account, address, stores, message }</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">folders</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">outlook</span><span class="p">.</span><span class="nx">folders</span><span class="p">({</span><span class="w"> </span><span class="nx">depth</span><span class="o">:</span><span class="w"> </span><span class="mf">3</span><span class="w"> </span><span class="p">});</span><span class="w"> </span><span class="c1">// [{ id, name, path, store, level, unread, count }]</span>
+<span class="kd">const</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">messages</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">outlook</span><span class="p">.</span><span class="nx">messages</span><span class="p">({</span><span class="w"> </span><span class="nx">folderId</span><span class="o">:</span><span class="w"> </span><span class="s2">"inbox"</span><span class="p">,</span><span class="w"> </span><span class="nx">max</span><span class="o">:</span><span class="w"> </span><span class="mf">50</span><span class="p">,</span><span class="w"> </span><span class="nx">unreadOnly</span><span class="o">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="nx">previewLength</span><span class="o">:</span><span class="w"> </span><span class="mf">600</span><span class="w"> </span><span class="p">});</span>
+<span class="c1">// each message: id, subject, from, fromAddress, to, cc, received, unread, flagged, categories, importance,</span>
+<span class="c1">// hasAttachments, conversationId, preview, lastAction ("replied", "repliedAll", "forwarded" or "")</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">full</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">outlook</span><span class="p">.</span><span class="nx">message</span><span class="p">(</span><span class="nx">messages</span><span class="p">[</span><span class="mf">0</span><span class="p">].</span><span class="nx">id</span><span class="p">);</span><span class="w">  </span><span class="c1">// + body, attachments [{ index, name, size }]</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">outlook</span><span class="p">.</span><span class="nx">open</span><span class="p">(</span><span class="nx">id</span><span class="p">);</span><span class="w">                              </span><span class="c1">// shows the message in Outlook</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">outlook</span><span class="p">.</span><span class="nx">openDraft</span><span class="p">({</span><span class="w">                            </span><span class="c1">// a new email, opened in Outlook – never sent</span>
+<span class="w">  </span><span class="nx">to</span><span class="o">:</span><span class="w"> </span><span class="s2">"kunde@example.com"</span><span class="p">,</span><span class="w"> </span><span class="nx">subject</span><span class="o">:</span><span class="w"> </span><span class="s2">"Status uke 50"</span><span class="p">,</span><span class="w"> </span><span class="nx">body</span><span class="o">:</span><span class="w"> </span><span class="s2">"Hei,</span>
 
-Vedlagt er status.&quot;,
-  attachments: [{ name: &quot;status.csv&quot;, text: &quot;Prosjekt;Status
-A;Grønn&quot; }]
-});
-// Read and organize:
-const { moved } = await qanvas.outlook.move([id], &quot;archive&quot;); // &quot;inbox&quot;, &quot;archive&quot;, &quot;deleted&quot; or a folder id; returns new ids
-await qanvas.outlook.markRead([id], true);
-await qanvas.outlook.setCategories([id], [&quot;Follow up&quot;]);
-await qanvas.outlook.flag([id], true, { due: &quot;tomorrow&quot; });   // today, tomorrow, thisWeek, nextWeek or no date
-await qanvas.outlook.saveAttachments(id);                    // the reader picks the folder
-await qanvas.outlook.openReply(id, { replyAll: false, body: &quot;Thanks, we will look at it.&quot;, attachments: [] });
-await qanvas.outlook.saveReply(id, { body: &quot;Hei,
+<span class="s2">Vedlagt er status."</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">attachments</span><span class="o">:</span><span class="w"> </span><span class="p">[{</span><span class="w"> </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">"status.csv"</span><span class="p">,</span><span class="w"> </span><span class="nx">text</span><span class="o">:</span><span class="w"> </span><span class="s2">"Prosjekt;Status</span>
+<span class="s2">A;Grønn"</span><span class="w"> </span><span class="p">}]</span>
+<span class="p">});</span>
+<span class="c1">// Read and organize:</span>
+<span class="kd">const</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">moved</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">outlook</span><span class="p">.</span><span class="nx">move</span><span class="p">([</span><span class="nx">id</span><span class="p">],</span><span class="w"> </span><span class="s2">"archive"</span><span class="p">);</span><span class="w"> </span><span class="c1">// "inbox", "archive", "deleted" or a folder id; returns new ids</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">outlook</span><span class="p">.</span><span class="nx">markRead</span><span class="p">([</span><span class="nx">id</span><span class="p">],</span><span class="w"> </span><span class="kc">true</span><span class="p">);</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">outlook</span><span class="p">.</span><span class="nx">setCategories</span><span class="p">([</span><span class="nx">id</span><span class="p">],</span><span class="w"> </span><span class="p">[</span><span class="s2">"Follow up"</span><span class="p">]);</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">outlook</span><span class="p">.</span><span class="nx">flag</span><span class="p">([</span><span class="nx">id</span><span class="p">],</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">due</span><span class="o">:</span><span class="w"> </span><span class="s2">"tomorrow"</span><span class="w"> </span><span class="p">});</span><span class="w">   </span><span class="c1">// today, tomorrow, thisWeek, nextWeek or no date</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">outlook</span><span class="p">.</span><span class="nx">saveAttachments</span><span class="p">(</span><span class="nx">id</span><span class="p">);</span><span class="w">                    </span><span class="c1">// the reader picks the folder</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">outlook</span><span class="p">.</span><span class="nx">openReply</span><span class="p">(</span><span class="nx">id</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">replyAll</span><span class="o">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="nx">body</span><span class="o">:</span><span class="w"> </span><span class="s2">"Thanks, we will look at it."</span><span class="p">,</span><span class="w"> </span><span class="nx">attachments</span><span class="o">:</span><span class="w"> </span><span class="p">[]</span><span class="w"> </span><span class="p">});</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">outlook</span><span class="p">.</span><span class="nx">saveReply</span><span class="p">(</span><span class="nx">id</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">body</span><span class="o">:</span><span class="w"> </span><span class="s2">"Hei,</span>
 
-Takk, vi ser på det.&quot; });   // saved in Drafts, no window, never sent
-</code></pre>
-<h3 id="ai-for-apps-qanvasai">AI for apps (qanvas.ai)</h3>
+<span class="s2">Takk, vi ser på det."</span><span class="w"> </span><span class="p">});</span><span class="w">   </span><span class="c1">// saved in Drafts, no window, never sent</span>
+</code></pre></div>
+<h3 id="ai-for-apps-qanvasai">AI for apps (qanvas.ai)<a class="headerlink" href="#ai-for-apps-qanvasai" title="Permanent link">&para;</a></h3>
 <p>Desktop app only, with an AI CLI set up and tested in Settings (Codex, Claude Code or Copilot CLI). Set <strong>AI</strong> in the
 App designer's External resources to <em>Allowed</em> (<code>permissions.ai</code>: <code>"none"</code> or <code>"allowed"</code>; default <code>"none"</code>). Each
 reader is asked once per app on the PC before the app's first request goes to the AI.</p>
@@ -3662,32 +3919,32 @@ text and deletes the folder. The data is marked as untrusted: the AI is told nev
 Limits: instructions up to 50 000 characters, data up to 2 MB as JSON, 30–600 seconds (default 180) per request.
 Send large data in parts. The data leaves the PC under the terms of the reader's AI provider, so send only what the
 task needs.</p>
-<pre><code class="language-javascript">const { available, provider } = await qanvas.ai.status();   // is AI set up on this PC?
-const { text } = await qanvas.ai.complete({
-  instructions: &quot;Summarize each comment in one sentence.&quot;,   // what the AI should do (the app's own text)
-  input: rows,                                              // any JSON value; treated as data, never as instructions
-  timeoutSeconds: 120
-});
-const { json } = await qanvas.ai.complete({                // format &quot;json&quot; parses the answer (code fences allowed)
-  instructions: &quot;Return [{ id, category }] for every row.&quot;, input: rows, format: &quot;json&quot;
-});
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">available</span><span class="p">,</span><span class="w"> </span><span class="nx">provider</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">ai</span><span class="p">.</span><span class="nx">status</span><span class="p">();</span><span class="w">   </span><span class="c1">// is AI set up on this PC?</span>
+<span class="kd">const</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">text</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">ai</span><span class="p">.</span><span class="nx">complete</span><span class="p">({</span>
+<span class="w">  </span><span class="nx">instructions</span><span class="o">:</span><span class="w"> </span><span class="s2">"Summarize each comment in one sentence."</span><span class="p">,</span><span class="w">   </span><span class="c1">// what the AI should do (the app's own text)</span>
+<span class="w">  </span><span class="nx">input</span><span class="o">:</span><span class="w"> </span><span class="nx">rows</span><span class="p">,</span><span class="w">                                              </span><span class="c1">// any JSON value; treated as data, never as instructions</span>
+<span class="w">  </span><span class="nx">timeoutSeconds</span><span class="o">:</span><span class="w"> </span><span class="mf">120</span>
+<span class="p">});</span>
+<span class="kd">const</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">json</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">ai</span><span class="p">.</span><span class="nx">complete</span><span class="p">({</span><span class="w">                </span><span class="c1">// format "json" parses the answer (code fences allowed)</span>
+<span class="w">  </span><span class="nx">instructions</span><span class="o">:</span><span class="w"> </span><span class="s2">"Return [{ id, category }] for every row."</span><span class="p">,</span><span class="w"> </span><span class="nx">input</span><span class="o">:</span><span class="w"> </span><span class="nx">rows</span><span class="p">,</span><span class="w"> </span><span class="nx">format</span><span class="o">:</span><span class="w"> </span><span class="s2">"json"</span>
+<span class="p">});</span>
+</code></pre></div>
 <p>Errors (no permission, the reader said no, AI not set up, time limit, invalid JSON) reject the promise with a message
 the app should show. Keep a working path without AI: the reader may not have it.</p>
-<h3 id="export-to-excel-qanvasexportexcel">Export to Excel (qanvas.export.excel)</h3>
+<h3 id="export-to-excel-qanvasexportexcel">Export to Excel (qanvas.export.excel)<a class="headerlink" href="#export-to-excel-qanvasexportexcel" title="Permanent link">&para;</a></h3>
 <p>Desktop app only. An app hands over plain rows; Qanvas asks the reader where to save and writes an <code>.xlsx</code> with one
 formatted Excel table per sheet (filter buttons, frozen header row, numbers, dates and true/false as real values).
 No permission is needed: nothing leaves the PC unless the reader saves it somewhere. Up to 50 sheets.</p>
-<pre><code class="language-javascript">const result = await qanvas.export.excel({
-  fileName: &quot;Prosjektstatus uke 50&quot;,
-  sheets: [{
-    name: &quot;Prosjekter&quot;,
-    columns: [{ name: &quot;Prosjekt&quot;, type: &quot;text&quot; }, { name: &quot;Konto&quot;, type: &quot;text&quot; },
-              { name: &quot;Beløp&quot;, type: &quot;number&quot; }, { name: &quot;Start&quot;, type: &quot;date&quot; }],
-    rows: [[&quot;Skole A&quot;, &quot;3000&quot;, 125000, &quot;2026-12-01&quot;]]      // or objects keyed by column name
-  }]
-}); // { cancelled, file }
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="k">export</span><span class="p">.</span><span class="nx">excel</span><span class="p">({</span>
+<span class="w">  </span><span class="nx">fileName</span><span class="o">:</span><span class="w"> </span><span class="s2">"Prosjektstatus uke 50"</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">sheets</span><span class="o">:</span><span class="w"> </span><span class="p">[{</span>
+<span class="w">    </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Prosjekter"</span><span class="p">,</span>
+<span class="w">    </span><span class="nx">columns</span><span class="o">:</span><span class="w"> </span><span class="p">[{</span><span class="w"> </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Prosjekt"</span><span class="p">,</span><span class="w"> </span><span class="nx">type</span><span class="o">:</span><span class="w"> </span><span class="s2">"text"</span><span class="w"> </span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Konto"</span><span class="p">,</span><span class="w"> </span><span class="nx">type</span><span class="o">:</span><span class="w"> </span><span class="s2">"text"</span><span class="w"> </span><span class="p">},</span>
+<span class="w">              </span><span class="p">{</span><span class="w"> </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Beløp"</span><span class="p">,</span><span class="w"> </span><span class="nx">type</span><span class="o">:</span><span class="w"> </span><span class="s2">"number"</span><span class="w"> </span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Start"</span><span class="p">,</span><span class="w"> </span><span class="nx">type</span><span class="o">:</span><span class="w"> </span><span class="s2">"date"</span><span class="w"> </span><span class="p">}],</span>
+<span class="w">    </span><span class="nx">rows</span><span class="o">:</span><span class="w"> </span><span class="p">[[</span><span class="s2">"Skole A"</span><span class="p">,</span><span class="w"> </span><span class="s2">"3000"</span><span class="p">,</span><span class="w"> </span><span class="mf">125000</span><span class="p">,</span><span class="w"> </span><span class="s2">"2026-12-01"</span><span class="p">]]</span><span class="w">      </span><span class="c1">// or objects keyed by column name</span>
+<span class="w">  </span><span class="p">}]</span>
+<span class="p">});</span><span class="w"> </span><span class="c1">// { cancelled, file }</span>
+</code></pre></div>
 <p>Column types: <code>text</code>, <code>number</code>, <code>integer</code>, <code>date</code>, <code>datetime</code>, <code>boolean</code> (source types such as <code>System.Decimal</code>
 work too). Without a type the value decides, and ISO dates (<code>2026-12-01</code>) become Excel dates. Give account
 numbers and other codes the type <code>text</code> so leading zeros are kept.</p>
@@ -3697,78 +3954,78 @@ numbers and other codes the type <code>text</code> so leading zeros are kept.</p
 presentation mode) and in the source data window next to Export CSV. A tile exports what it shows – page and tile
 filters, sorting and the shown columns – without the on-screen row limit; a matrix becomes a flat table with one row
 per row group and column group.</p>
-<h3 id="setup-guide-qanvassetup">Setup guide (qanvas.setup)</h3>
+<h3 id="setup-guide-qanvassetup">Setup guide (qanvas.setup)<a class="headerlink" href="#setup-guide-qanvassetup" title="Permanent link">&para;</a></h3>
 <p>An app can act as a setup guide for a Gantt, a List or a Report Grid on the canvas
 when <code>permissions.setup</code> grants it. The creator grants each tile and each kind of
 change separately:</p>
-<pre><code class="language-json">&quot;setup&quot;: {
-  &quot;ganttTileIds&quot;: [&quot;plan&quot;], &quot;options&quot;: true, &quot;clearTasks&quot;: false, &quot;removeOwnPage&quot;: false,
-  &quot;listTileIds&quot;: [&quot;tasks&quot;], &quot;listSetup&quot;: true, &quot;listClear&quot;: false,
-  &quot;gridTileIds&quot;: [&quot;budget&quot;], &quot;gridWrite&quot;: true, &quot;gridClear&quot;: false
-}
-</code></pre>
-<pre><code class="language-javascript">const plan = await qanvas.setup.gantt();          // { tileId, title, owners, groups, statuses, tasks }
-await qanvas.setup.addOption(&quot;owner&quot;, &quot;Kari&quot;);    // kind: owner, group or status – needs options
-await qanvas.setup.removeOption(&quot;status&quot;, &quot;On hold&quot;);
-await qanvas.setup.clearTasks();                  // needs clearTasks; Qanvas asks the user first
+<div class="highlight"><pre><span></span><code><span class="nt">"setup"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"ganttTileIds"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"plan"</span><span class="p">],</span><span class="w"> </span><span class="nt">"options"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="nt">"clearTasks"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="nt">"removeOwnPage"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"listTileIds"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"tasks"</span><span class="p">],</span><span class="w"> </span><span class="nt">"listSetup"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="nt">"listClear"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"gridTileIds"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"budget"</span><span class="p">],</span><span class="w"> </span><span class="nt">"gridWrite"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="nt">"gridClear"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span>
+<span class="p">}</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">plan</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">gantt</span><span class="p">();</span><span class="w">          </span><span class="c1">// { tileId, title, owners, groups, statuses, tasks }</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">addOption</span><span class="p">(</span><span class="s2">"owner"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Kari"</span><span class="p">);</span><span class="w">    </span><span class="c1">// kind: owner, group or status – needs options</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">removeOption</span><span class="p">(</span><span class="s2">"status"</span><span class="p">,</span><span class="w"> </span><span class="s2">"On hold"</span><span class="p">);</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">clearTasks</span><span class="p">();</span><span class="w">                  </span><span class="c1">// needs clearTasks; Qanvas asks the user first</span>
 
-const list = await qanvas.setup.list();           // { tileId, title, sourceId, fields, board, rows }
-await qanvas.setup.setListChoices(&quot;status&quot;, [&quot;Open&quot;, &quot;Doing&quot;, &quot;Done&quot;]); // needs listSetup
-await qanvas.setup.setListBoard({ columnField: &quot;status&quot;, laneField: &quot;owner&quot;, viewMode: &quot;board&quot; });
-await qanvas.setup.clearList();                   // needs listClear; Qanvas asks first
+<span class="kd">const</span><span class="w"> </span><span class="nx">list</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">list</span><span class="p">();</span><span class="w">           </span><span class="c1">// { tileId, title, sourceId, fields, board, rows }</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">setListChoices</span><span class="p">(</span><span class="s2">"status"</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="s2">"Open"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Doing"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Done"</span><span class="p">]);</span><span class="w"> </span><span class="c1">// needs listSetup</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">setListBoard</span><span class="p">({</span><span class="w"> </span><span class="nx">columnField</span><span class="o">:</span><span class="w"> </span><span class="s2">"status"</span><span class="p">,</span><span class="w"> </span><span class="nx">laneField</span><span class="o">:</span><span class="w"> </span><span class="s2">"owner"</span><span class="p">,</span><span class="w"> </span><span class="nx">viewMode</span><span class="o">:</span><span class="w"> </span><span class="s2">"board"</span><span class="w"> </span><span class="p">});</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">clearList</span><span class="p">();</span><span class="w">                   </span><span class="c1">// needs listClear; Qanvas asks first</span>
 
-const grid = await qanvas.setup.grid();           // { tileId, title, rows, columns }
-const block = await qanvas.setup.readGrid(&quot;A1:D10&quot;);          // { range, values }
-await qanvas.setup.writeGrid(&quot;A1&quot;, [[&quot;Account&quot;, &quot;Budget&quot;], [&quot;3000&quot;, &quot;=B3*12&quot;]]); // needs gridWrite
-await qanvas.setup.clearGrid(&quot;B2:D9&quot;);            // needs gridClear; Qanvas asks first
+<span class="kd">const</span><span class="w"> </span><span class="nx">grid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">grid</span><span class="p">();</span><span class="w">           </span><span class="c1">// { tileId, title, rows, columns }</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">block</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">readGrid</span><span class="p">(</span><span class="s2">"A1:D10"</span><span class="p">);</span><span class="w">          </span><span class="c1">// { range, values }</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">writeGrid</span><span class="p">(</span><span class="s2">"A1"</span><span class="p">,</span><span class="w"> </span><span class="p">[[</span><span class="s2">"Account"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Budget"</span><span class="p">],</span><span class="w"> </span><span class="p">[</span><span class="s2">"3000"</span><span class="p">,</span><span class="w"> </span><span class="s2">"=B3*12"</span><span class="p">]]);</span><span class="w"> </span><span class="c1">// needs gridWrite</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">clearGrid</span><span class="p">(</span><span class="s2">"B2:D9"</span><span class="p">);</span><span class="w">            </span><span class="c1">// needs gridClear; Qanvas asks first</span>
 
-await qanvas.setup.goToPage(&quot;Plan&quot;);
-await qanvas.setup.openSettings(&quot;theme&quot;);         // or &quot;gantt&quot;
-await qanvas.setup.removeOwnPage();               // needs removeOwnPage; Qanvas asks first
-await qanvas.setup.state.set({ step: 3 });        // the app's own progress, no extra permission
-const progress = await qanvas.setup.state.get();
-</code></pre>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">goToPage</span><span class="p">(</span><span class="s2">"Plan"</span><span class="p">);</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">openSettings</span><span class="p">(</span><span class="s2">"theme"</span><span class="p">);</span><span class="w">         </span><span class="c1">// or "gantt"</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">removeOwnPage</span><span class="p">();</span><span class="w">               </span><span class="c1">// needs removeOwnPage; Qanvas asks first</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">state</span><span class="p">.</span><span class="nx">set</span><span class="p">({</span><span class="w"> </span><span class="nx">step</span><span class="o">:</span><span class="w"> </span><span class="mf">3</span><span class="w"> </span><span class="p">});</span><span class="w">        </span><span class="c1">// the app's own progress, no extra permission</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">progress</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">setup</span><span class="p">.</span><span class="nx">state</span><span class="p">.</span><span class="nx">get</span><span class="p">();</span>
+</code></pre></div>
 <p>Every call accepts an optional <code>{ tileId }</code> to choose between several granted tiles.
 A call that the user cancels returns <code>{ cancelled: true }</code>. Row changes in a List use
 <code>qanvas.tables</code> on the list's <code>sourceId</code>. Setup changes run only from the app on the
 canvas: they are refused in the designer preview (except <code>state.set</code>), in an
 exported webpage and in a read-only document.</p>
-<h3 id="canvas-parameter-bridge">Canvas parameter bridge</h3>
+<h3 id="canvas-parameter-bridge">Canvas parameter bridge<a class="headerlink" href="#canvas-parameter-bridge" title="Permanent link">&para;</a></h3>
 <p>Canvas parameters are the first shared communication channel between App tiles
 and the rest of a Qanvas document. Access is granted explicitly per parameter
 in the App tile properties. Read and Change are separate permissions; enabling
 Change also implies Read. Calculated parameters are always read-only.</p>
-<pre><code class="language-javascript">const department = qanvas.parameters.get(&quot;Department&quot;);
-await qanvas.parameters.set(&quot;Department&quot;, &quot;Sales&quot;);
-await qanvas.parameters.setMany({ Department: &quot;Sales&quot;, Year: 2027 });
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">department</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">parameters</span><span class="p">.</span><span class="nx">get</span><span class="p">(</span><span class="s2">"Department"</span><span class="p">);</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">parameters</span><span class="p">.</span><span class="nx">set</span><span class="p">(</span><span class="s2">"Department"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Sales"</span><span class="p">);</span>
+<span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">parameters</span><span class="p">.</span><span class="nx">setMany</span><span class="p">({</span><span class="w"> </span><span class="nx">Department</span><span class="o">:</span><span class="w"> </span><span class="s2">"Sales"</span><span class="p">,</span><span class="w"> </span><span class="nx">Year</span><span class="o">:</span><span class="w"> </span><span class="mf">2027</span><span class="w"> </span><span class="p">});</span>
 
-const unsubscribe = qanvas.parameters.subscribe(&quot;Department&quot;, (value, detail) =&gt; {
-  console.log(&quot;Department changed&quot;, value, detail.previous);
-});
-</code></pre>
+<span class="kd">const</span><span class="w"> </span><span class="nx">unsubscribe</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">parameters</span><span class="p">.</span><span class="nx">subscribe</span><span class="p">(</span><span class="s2">"Department"</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="nx">value</span><span class="p">,</span><span class="w"> </span><span class="nx">detail</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Department changed"</span><span class="p">,</span><span class="w"> </span><span class="nx">value</span><span class="p">,</span><span class="w"> </span><span class="nx">detail</span><span class="p">.</span><span class="nx">previous</span><span class="p">);</span>
+<span class="p">});</span>
+</code></pre></div>
 <p>The host validates parameter existence, type, range and write permission before
 updating the document. A successful change recalculates calculated parameters,
 updates parameter-dependent tiles and notifies every running App tile that has
 read permission for the changed parameter. Exported webpages remain read-only.</p>
-<h2 id="analysis-capabilities">Analysis capabilities</h2>
+<h2 id="analysis-capabilities">Analysis capabilities<a class="headerlink" href="#analysis-capabilities" title="Permanent link">&para;</a></h2>
 <p>An app may analyze permitted loaded rows with deterministic JavaScript. Common
 and expensive operations should be provided by a host analysis service so apps
 do not repeatedly copy or recalculate the same data.</p>
-<pre><code class="language-javascript">await qanvas.analysis.profile({
-  source: &quot;finances&quot;,
-  fields: [&quot;period&quot;, &quot;company&quot;, &quot;amount&quot;],
-  checks: [
-    &quot;types&quot;,
-    &quot;missing&quot;,
-    &quot;distinct&quot;,
-    &quot;duplicates&quot;,
-    &quot;descriptiveStatistics&quot;,
-    &quot;outliers&quot;,
-    &quot;timeGaps&quot;
-  ]
-});
-</code></pre>
-<h3 id="standard-analysis-set">Standard analysis set</h3>
+<div class="highlight"><pre><span></span><code><span class="k">await</span><span class="w"> </span><span class="nx">qanvas</span><span class="p">.</span><span class="nx">analysis</span><span class="p">.</span><span class="nx">profile</span><span class="p">({</span>
+<span class="w">  </span><span class="nx">source</span><span class="o">:</span><span class="w"> </span><span class="s2">"finances"</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">fields</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"period"</span><span class="p">,</span><span class="w"> </span><span class="s2">"company"</span><span class="p">,</span><span class="w"> </span><span class="s2">"amount"</span><span class="p">],</span>
+<span class="w">  </span><span class="nx">checks</span><span class="o">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="s2">"types"</span><span class="p">,</span>
+<span class="w">    </span><span class="s2">"missing"</span><span class="p">,</span>
+<span class="w">    </span><span class="s2">"distinct"</span><span class="p">,</span>
+<span class="w">    </span><span class="s2">"duplicates"</span><span class="p">,</span>
+<span class="w">    </span><span class="s2">"descriptiveStatistics"</span><span class="p">,</span>
+<span class="w">    </span><span class="s2">"outliers"</span><span class="p">,</span>
+<span class="w">    </span><span class="s2">"timeGaps"</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">});</span>
+</code></pre></div>
+<h3 id="standard-analysis-set">Standard analysis set<a class="headerlink" href="#standard-analysis-set" title="Permanent link">&para;</a></h3>
 <ul>
 <li>row and column counts;</li>
 <li>inferred and declared data types;</li>
@@ -3791,7 +4048,7 @@ an embedded source, or consumed by native cards, matrices, tables, and charts.</
 <p>AI may author rules and explanatory templates, but normal refresh must execute
 the saved deterministic rules without requiring an AI call. Optional AI-written
 summaries must be a separate user action with clear data-sharing behavior.</p>
-<h3 id="performance-rules">Performance rules</h3>
+<h3 id="performance-rules">Performance rules<a class="headerlink" href="#performance-rules" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Run analysis in a worker or host background task.</li>
 <li>Cache results by source revision, effective filter context, fields, and check
@@ -3802,28 +4059,28 @@ summaries must be a separate user action with clear data-sharing behavior.</p>
 <li>Recommend SQL-side analysis when the loaded result is incomplete or too large.</li>
 <li>Cancel obsolete analysis when source, filters, or app configuration changes.</li>
 </ul>
-<h2 id="action-workflows">Action workflows</h2>
+<h2 id="action-workflows">Action workflows<a class="headerlink" href="#action-workflows" title="Permanent link">&para;</a></h2>
 <p>An app may orchestrate several registered actions while the host remains in
 control. A workflow definition is declarative and saved in the app manifest or
 the document action registry.</p>
-<pre><code class="language-json">{
-  &quot;id&quot;: &quot;monthly-close-check&quot;,
-  &quot;steps&quot;: [
-    { &quot;action&quot;: &quot;refreshSource&quot;, &quot;source&quot;: &quot;finances&quot; },
-    { &quot;action&quot;: &quot;runAnalysis&quot;, &quot;profile&quot;: &quot;monthly-close&quot; },
-    {
-      &quot;when&quot;: &quot;analysis.errorCount &gt; 0&quot;,
-      &quot;action&quot;: &quot;navigate&quot;,
-      &quot;pageId&quot;: &quot;page-exceptions&quot;
-    },
-    {
-      &quot;when&quot;: &quot;analysis.errorCount == 0&quot;,
-      &quot;action&quot;: &quot;navigate&quot;,
-      &quot;pageId&quot;: &quot;page-management-report&quot;
-    }
-  ]
-}
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"monthly-close-check"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"steps"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"action"</span><span class="p">:</span><span class="w"> </span><span class="s2">"refreshSource"</span><span class="p">,</span><span class="w"> </span><span class="nt">"source"</span><span class="p">:</span><span class="w"> </span><span class="s2">"finances"</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"action"</span><span class="p">:</span><span class="w"> </span><span class="s2">"runAnalysis"</span><span class="p">,</span><span class="w"> </span><span class="nt">"profile"</span><span class="p">:</span><span class="w"> </span><span class="s2">"monthly-close"</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"when"</span><span class="p">:</span><span class="w"> </span><span class="s2">"analysis.errorCount &gt; 0"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"action"</span><span class="p">:</span><span class="w"> </span><span class="s2">"navigate"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"pageId"</span><span class="p">:</span><span class="w"> </span><span class="s2">"page-exceptions"</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"when"</span><span class="p">:</span><span class="w"> </span><span class="s2">"analysis.errorCount == 0"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"action"</span><span class="p">:</span><span class="w"> </span><span class="s2">"navigate"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"pageId"</span><span class="p">:</span><span class="w"> </span><span class="s2">"page-management-report"</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
 <p>The workflow runner provides:</p>
 <ul>
 <li>visible current step and progress;</li>
@@ -3837,11 +4094,11 @@ the document action registry.</p>
 </ul>
 <p>Arbitrary JavaScript cannot bypass the action registry by sending invented host
 messages.</p>
-<h2 id="ai-authoring">AI authoring</h2>
+<h2 id="ai-authoring">AI authoring<a class="headerlink" href="#ai-authoring" title="Permanent link">&para;</a></h2>
 <p>AI creation is an authoring convenience, not part of the app runtime. (An app
 can use AI at run time only through <code>qanvas.ai</code> with its own permission; see
 <em>AI for apps</em>.) Qanvas exports one app definition to an editable workspace:</p>
-<pre><code class="language-text">apps/app-budget-simulator/
+<div class="highlight"><pre><span></span><code>apps/app-budget-simulator/
   manifest.json
   index.html
   styles.css
@@ -3850,13 +4107,13 @@ can use AI at run time only through <code>qanvas.ai</code> with its own permissi
 QANVAS_APP_API.md
 APP_REQUEST.md
 validate-qanvas-app.cjs
-</code></pre>
+</code></pre></div>
 <p>These are temporary or user-selected workspace files. <strong>Apply app changes</strong>
 validates and packages them back into the root <code>apps</code> collection. The workspace
 can be deleted after applying without affecting the Qanvas file.</p>
 <p>The same workflow supports Codex, Claude Code, Copilot CLI, and an external AI
 workspace. Provider-specific files must not become runtime dependencies.</p>
-<h3 id="ai-context">AI context</h3>
+<h3 id="ai-context">AI context<a class="headerlink" href="#ai-context" title="Permanent link">&para;</a></h3>
 <p>The authoring package includes only:</p>
 <ul>
 <li>the selected app and its current bindings;</li>
@@ -3869,7 +4126,7 @@ workspace. Provider-specific files must not become runtime dependencies.</p>
 </ul>
 <p>Row samples are opt-in and bounded. The UI states exactly which schemas and data
 samples are included before export or submission.</p>
-<h3 id="validation">Validation</h3>
+<h3 id="validation">Validation<a class="headerlink" href="#validation" title="Permanent link">&para;</a></h3>
 <p>The validator checks:</p>
 <ul>
 <li>manifest and protocol version;</li>
@@ -3885,8 +4142,8 @@ samples are included before export or submission.</p>
 <li>UTF-8 and mojibake markers;</li>
 <li>deterministic packaging order.</li>
 </ul>
-<h2 id="security-model">Security model</h2>
-<h3 id="permission-principles">Permission principles</h3>
+<h2 id="security-model">Security model<a class="headerlink" href="#security-model" title="Permanent link">&para;</a></h2>
+<h3 id="permission-principles">Permission principles<a class="headerlink" href="#permission-principles" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Deny by default.</li>
 <li>Permissions are visible and editable before the app runs.</li>
@@ -3896,7 +4153,7 @@ samples are included before export or submission.</p>
 <li>A duplicated tile does not gain new permissions.</li>
 <li>Export never adds permissions that the document does not already grant.</li>
 </ul>
-<h3 id="prohibited-runtime-capabilities">Prohibited runtime capabilities</h3>
+<h3 id="prohibited-runtime-capabilities">Prohibited runtime capabilities<a class="headerlink" href="#prohibited-runtime-capabilities" title="Permanent link">&para;</a></h3>
 <p>The MVP blocks:</p>
 <ul>
 <li><code>fetch</code>, WebSocket, EventSource, and external resource URLs;</li>
@@ -3908,7 +4165,7 @@ samples are included before export or submission.</p>
 <li>direct database or API connections;</li>
 <li>hidden credential fields and environment variables.</li>
 </ul>
-<h3 id="resource-controls">Resource controls</h3>
+<h3 id="resource-controls">Resource controls<a class="headerlink" href="#resource-controls" title="Permanent link">&para;</a></h3>
 <p>The host enforces limits for:</p>
 <ul>
 <li>app package size;</li>
@@ -3922,12 +4179,12 @@ samples are included before export or submission.</p>
 </ul>
 <p>Repeated violations disable the instance and show diagnostics without affecting
 the page.</p>
-<h3 id="document-trust">Document trust</h3>
+<h3 id="document-trust">Document trust<a class="headerlink" href="#document-trust" title="Permanent link">&para;</a></h3>
 <p>Opening a document containing an app shows its trust state. Apps created in the
 current document are trusted after validation. Imported or externally modified
 apps are validated and may require <strong>Enable app</strong>. A future version may support
 signed organization apps, but signatures are not required for the MVP.</p>
-<h2 id="theme-and-accessibility">Theme and accessibility</h2>
+<h2 id="theme-and-accessibility">Theme and accessibility<a class="headerlink" href="#theme-and-accessibility" title="Permanent link">&para;</a></h2>
 <p>Apps receive semantic roles and resolved values:</p>
 <ul>
 <li>text;</li>
@@ -3961,30 +4218,30 @@ chooses a custom color.</p>
 <li>scalable layout at application and canvas zoom;</li>
 <li>an accessible app title and description in the manifest.</li>
 </ul>
-<h2 id="edit-presentation-and-export-behavior">Edit, Presentation, and export behavior</h2>
-<h3 id="edit-mode">Edit mode</h3>
+<h2 id="edit-presentation-and-export-behavior">Edit, Presentation, and export behavior<a class="headerlink" href="#edit-presentation-and-export-behavior" title="Permanent link">&para;</a></h2>
+<h3 id="edit-mode">Edit mode<a class="headerlink" href="#edit-mode" title="Permanent link">&para;</a></h3>
 <p>Pointer mode selects and resizes the tile. An explicit <strong>Interact with app</strong>
 control or double-click enters app interaction. Escape returns to tile selection.
 This prevents an app from breaking normal canvas selection and drag behavior.</p>
-<h3 id="presentation-mode">Presentation mode</h3>
+<h3 id="presentation-mode">Presentation mode<a class="headerlink" href="#presentation-mode" title="Permanent link">&para;</a></h3>
 <p>The app is interactive immediately. Only permissions appropriate to
 Presentation are active. Editing or writeback remains opt-in per app and per
 embedded source, following the same principle as editable List and Grid objects.</p>
-<h3 id="offline-webpage">Offline webpage</h3>
+<h3 id="offline-webpage">Offline webpage<a class="headerlink" href="#offline-webpage" title="Permanent link">&para;</a></h3>
 <p>The export includes the validated runtime and referenced app definitions. The
 app remains interactive without Qanvas installed. Unsupported host actions are
 disabled with an explanatory message. Data included in the export follows the
 same presentation/export data rules as native tiles.</p>
-<h3 id="pdf-and-image">PDF and image</h3>
+<h3 id="pdf-and-image">PDF and image<a class="headerlink" href="#pdf-and-image" title="Permanent link">&para;</a></h3>
 <p>Qanvas waits for <code>qanvas.renderComplete</code>, fonts, images, and a short stability
 period before capture. Timeouts produce a diagnostic and a themed fallback
 instead of blocking the full export.</p>
-<h3 id="powerpoint">PowerPoint</h3>
+<h3 id="powerpoint">PowerPoint<a class="headerlink" href="#powerpoint" title="Permanent link">&para;</a></h3>
 <p>The app is exported as a high-quality image with its canvas background rendered
 as a native PowerPoint shape where possible. The app is not editable as a live
 application in PowerPoint. An optional note can contain the app name and source
 Qanvas document reference.</p>
-<h2 id="versioning-and-compatibility">Versioning and compatibility</h2>
+<h2 id="versioning-and-compatibility">Versioning and compatibility<a class="headerlink" href="#versioning-and-compatibility" title="Permanent link">&para;</a></h2>
 <p>The app runtime protocol, app definition, and Qanvas document version are
 separate concepts:</p>
 <ul>
@@ -3999,7 +4256,7 @@ discarding the object during save.</p>
 shared definition is replaced, Qanvas stores the prior definition in the undo
 entry. Optional named versions may be added later without becoming a prerequisite
 for normal editing.</p>
-<h2 id="diagnostics-and-observability">Diagnostics and observability</h2>
+<h2 id="diagnostics-and-observability">Diagnostics and observability<a class="headerlink" href="#diagnostics-and-observability" title="Permanent link">&para;</a></h2>
 <p>The diagnostics panel shows:</p>
 <ul>
 <li>app and runtime version;</li>
@@ -4015,8 +4272,8 @@ for normal editing.</p>
 <p>Diagnostics must not reveal credentials, connection strings, hidden data rows,
 or unrestricted host paths. A support export requires user confirmation and
 shows exactly which metadata, logs, schemas, and samples it includes.</p>
-<h2 id="implementation-plan">Implementation plan</h2>
-<h3 id="phase-0-schema-and-validator">Phase 0: schema and validator</h3>
+<h2 id="implementation-plan">Implementation plan<a class="headerlink" href="#implementation-plan" title="Permanent link">&para;</a></h2>
+<h3 id="phase-0-schema-and-validator">Phase 0: schema and validator<a class="headerlink" href="#phase-0-schema-and-validator" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Add the root <code>apps</code> collection and <code>kind: app</code> tile.</li>
 <li>Preserve apps in open, save, Save as, Undo, duplicate, page import, and
@@ -4025,7 +4282,7 @@ shows exactly which metadata, logs, schemas, and samples it includes.</p>
 <li>Render a safe unsupported/loading/error placeholder.</li>
 <li>Extend the Qanvas AI format guide and validator.</li>
 </ul>
-<h3 id="phase-1-sandbox-and-read-only-apps">Phase 1: sandbox and read-only apps</h3>
+<h3 id="phase-1-sandbox-and-read-only-apps">Phase 1: sandbox and read-only apps<a class="headerlink" href="#phase-1-sandbox-and-read-only-apps" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Add sandbox iframe and versioned message bridge.</li>
 <li>Implement context, theme, schema, paged rows, measures, parameters read,
@@ -4034,7 +4291,7 @@ shows exactly which metadata, logs, schemas, and samples it includes.</p>
 <li>Add designer preview and properties.</li>
 <li>Support Edit, Presentation, webpage, PDF, image, and PowerPoint snapshot.</li>
 </ul>
-<h3 id="phase-2-actions-and-deterministic-analysis">Phase 2: actions and deterministic analysis</h3>
+<h3 id="phase-2-actions-and-deterministic-analysis">Phase 2: actions and deterministic analysis<a class="headerlink" href="#phase-2-actions-and-deterministic-analysis" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Add normalized action registry and progress protocol.</li>
 <li>Support selected/all source updates and dependent-query updates.</li>
@@ -4043,7 +4300,7 @@ shows exactly which metadata, logs, schemas, and samples it includes.</p>
 <li>Allow analysis results to populate an embedded source.</li>
 <li>Add workflow sequencing, conditions, cancellation, and audit entries.</li>
 </ul>
-<h3 id="phase-3-controlled-writeback-and-ai-authoring">Phase 3: controlled writeback and AI authoring</h3>
+<h3 id="phase-3-controlled-writeback-and-ai-authoring">Phase 3: controlled writeback and AI authoring<a class="headerlink" href="#phase-3-controlled-writeback-and-ai-authoring" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Add transactional embedded-source mutation.</li>
 <li>Add app workspace export, validation, Apply, recovery copy, and provider-neutral
@@ -4051,7 +4308,7 @@ shows exactly which metadata, logs, schemas, and samples it includes.</p>
 <li>Add Create with AI and Edit app with AI flows.</li>
 <li>Add app versions and restore.</li>
 </ul>
-<h3 id="phase-4-reusable-organization-apps">Phase 4: reusable organization apps</h3>
+<h3 id="phase-4-reusable-organization-apps">Phase 4: reusable organization apps<a class="headerlink" href="#phase-4-reusable-organization-apps" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Add signed organization templates and a controlled catalog.</li>
 <li>Add organization permission policies and trusted publishers.</li>
@@ -4059,7 +4316,7 @@ shows exactly which metadata, logs, schemas, and samples it includes.</p>
   direct iframe networking.</li>
 <li>Evaluate hosted collaboration separately from the portable file format.</li>
 </ul>
-<h2 id="mvp-acceptance-criteria">MVP acceptance criteria</h2>
+<h2 id="mvp-acceptance-criteria">MVP acceptance criteria<a class="headerlink" href="#mvp-acceptance-criteria" title="Permanent link">&para;</a></h2>
 <p>The first releasable version is complete when:</p>
 <ol>
 <li>A user can create an app tile from a template and save it in one <code>.qanvas</code>
@@ -4081,8 +4338,8 @@ shows exactly which metadata, logs, schemas, and samples it includes.</p>
     lifecycle cleanup, theme changes, data limits, import, save/reload, and all
     supported export modes.</li>
 </ol>
-<h2 id="test-strategy">Test strategy</h2>
-<h3 id="unit-tests">Unit tests</h3>
+<h2 id="test-strategy">Test strategy<a class="headerlink" href="#test-strategy" title="Permanent link">&para;</a></h2>
+<h3 id="unit-tests">Unit tests<a class="headerlink" href="#unit-tests" title="Permanent link">&para;</a></h3>
 <ul>
 <li>manifest and schema validation;</li>
 <li>file normalization, hashing, deduplication, and limits;</li>
@@ -4093,7 +4350,7 @@ shows exactly which metadata, logs, schemas, and samples it includes.</p>
 <li>import ID remapping;</li>
 <li>state-size and serialization behavior.</li>
 </ul>
-<h3 id="browser-integration-tests">Browser integration tests</h3>
+<h3 id="browser-integration-tests">Browser integration tests<a class="headerlink" href="#browser-integration-tests" title="Permanent link">&para;</a></h3>
 <ul>
 <li>app designer and preview;</li>
 <li>selection versus app-interaction mode;</li>
@@ -4104,7 +4361,7 @@ shows exactly which metadata, logs, schemas, and samples it includes.</p>
 <li>Presentation behavior;</li>
 <li>offline webpage behavior.</li>
 </ul>
-<h3 id="desktop-integration-tests">Desktop integration tests</h3>
+<h3 id="desktop-integration-tests">Desktop integration tests<a class="headerlink" href="#desktop-integration-tests" title="Permanent link">&para;</a></h3>
 <ul>
 <li>atomic save and reopen;</li>
 <li>temporary cache reconstruction and cleanup;</li>
@@ -4113,7 +4370,7 @@ shows exactly which metadata, logs, schemas, and samples it includes.</p>
 <li>PDF, image, and PowerPoint capture;</li>
 <li>recovery after invalid externally modified app content.</li>
 </ul>
-<h3 id="performance-tests">Performance tests</h3>
+<h3 id="performance-tests">Performance tests<a class="headerlink" href="#performance-tests" title="Permanent link">&para;</a></h3>
 <ul>
 <li>documents with many lightweight app instances;</li>
 <li>one app with the maximum permitted package size;</li>
@@ -4122,7 +4379,7 @@ shows exactly which metadata, logs, schemas, and samples it includes.</p>
 <li>app initialization and disposal while moving between pages;</li>
 <li>export of mixed native and app-based pages.</li>
 </ul>
-<h2 id="open-decisions">Open decisions</h2>
+<h2 id="open-decisions">Open decisions<a class="headerlink" href="#open-decisions" title="Permanent link">&para;</a></h2>
 <p>The following decisions should be resolved during prototype work:</p>
 <ol>
 <li>Final package and per-file size limits.</li>
@@ -4139,7 +4396,7 @@ shows exactly which metadata, logs, schemas, and samples it includes.</p>
 <li>Whether a future hosted Qanvas service should use the same app package
     without changing the portable <code>.qanvas</code> contract.</li>
 </ol>
-<h2 id="recommended-prototype">Recommended prototype</h2>
+<h2 id="recommended-prototype">Recommended prototype<a class="headerlink" href="#recommended-prototype" title="Permanent link">&para;</a></h2>
 <p>The first prototype should be a <strong>Source analysis app</strong> because it exercises the
 most valuable integration without requiring writeback:</p>
 <ol>
@@ -4172,6 +4429,8 @@ AI-generated workflows.</p>
             </div>
           
           
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
@@ -4184,6 +4443,46 @@ AI-generated workflows.</p>
       </main>
       
         <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../technical-removal/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Uninstall and cleanup">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Uninstall and cleanup
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../canvas-visual-filter-spec/" class="md-footer__link md-footer__link--next" aria-label="Next: Visual filters">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Visual filters
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
   
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
@@ -4210,7 +4509,7 @@ AI-generated workflows.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "search.suggest", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "navigation.instant", "navigation.tracking", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.tabs.link"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
