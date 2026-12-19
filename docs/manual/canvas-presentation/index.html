@@ -964,6 +964,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#user-roles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        User roles
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#webpage-reports" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2001,6 +2012,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#user-roles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        User roles
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#webpage-reports" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2121,6 +2143,39 @@ are not lost accidentally.</p>
 <h2 id="inheriting-and-locking-filters">Inheriting and locking filters<a class="headerlink" href="#inheriting-and-locking-filters" title="Permanent link">&para;</a></h2>
 <p>Presentation profiles and web exports use <strong>Inherit filters from editor</strong> by default. With this option enabled, configured source and page filters become viewer controls and open with the same values and filter type used in the canvas editor. Page filters retain their page scope instead of being promoted to report-wide filters. Separate filters that use the same datasource column retain their own stable IDs instead of being merged. This lets a visual filter configured to <strong>Follow filter type</strong> remain single-select when its linked filter is a Dropdown or another single-selection type. Changing a viewer control replaces that inherited value for the presentation session; returning to edit restores the saved editor value.</p>
 <p>Use <strong>Lock filter</strong> on a source, page, or tile filter when it is an authored report constraint. Locked filters remain active, but their columns are omitted from presentation and exported-web filter controls. Turn inheritance off to use the existing advanced manual filter-column setup for that profile instead.</p>
+<h2 id="user-roles">User roles<a class="headerlink" href="#user-roles" title="Permanent link">&para;</a></h2>
+<p><strong>Share › User roles…</strong> lists Windows users with a role for this report:</p>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>What the person can do in Qanvas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Viewer</strong></td>
+<td>Look at the report, use filters and presentation mode.</td>
+</tr>
+<tr>
+<td><strong>Editor</strong></td>
+<td>Also change data (lists, cards, Gantt tasks) and save, but not the design.</td>
+</tr>
+<tr>
+<td><strong>Contributor</strong></td>
+<td>Everything, including the design.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Everyone else</strong> sets the role for people who are not on the list. Without a list everyone is a Contributor. You
+stay a Contributor yourself, so you cannot lock yourself out.</p>
+<div class="admonition warning">
+<p class="admonition-title">Roles are not security</p>
+<p>Roles guide people: Qanvas shows each person the tools for their role. They do not protect data. Anyone who
+can open or copy the <code>.qanvas</code> file can see all of its data, and can turn the roles off. To keep data from
+someone, use folder, SharePoint or database permissions, and share a report only with the people who may see
+its data.</p>
+</div>
 <h2 id="webpage-reports">Webpage reports<a class="headerlink" href="#webpage-reports" title="Permanent link">&para;</a></h2>
 <p>Web exports preserve the same compact page overflow menu, collapsible zoom and
 annotation controls, auto-hide overlay behavior, fit and zoom behavior, tile

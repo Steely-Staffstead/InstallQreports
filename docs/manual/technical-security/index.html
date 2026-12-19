@@ -1715,6 +1715,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#user-roles-in-reports" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        User roles in reports
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#security-checklist" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1970,6 +1981,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#user-roles-in-reports" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        User roles in reports
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#security-checklist" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2085,6 +2107,11 @@
 </tbody>
 </table>
 <p>The current code does not implement a separate telemetry or analytics upload service. Logs remain in application memory unless a user saves or copies them. Database/API use can still transmit workbook-derived values to configured sources, so review those endpoints and queries separately.</p>
+<h2 id="user-roles-in-reports">User roles in reports<a class="headerlink" href="#user-roles-in-reports" title="Permanent link">&para;</a></h2>
+<p>The roles under <strong>Share › User roles…</strong> (Viewer, Editor, Contributor) are matched on the Windows user name stored
+in the <code>.qanvas</code> file. They decide which tools Qanvas shows; they are not access control. The data is in the file,
+and anyone who can read the file can read the data and remove the roles. Control access with file system,
+SharePoint or database permissions.</p>
 <h2 id="security-checklist">Security checklist<a class="headerlink" href="#security-checklist" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Verify release signature and publication URL.</li>
