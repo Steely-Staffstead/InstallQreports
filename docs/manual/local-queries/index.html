@@ -803,6 +803,62 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../filters-panel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filters panel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qanvas-apps-and-ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Qanvas Apps and AI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1002,6 +1058,34 @@
       
     </span>
   </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#backup-of-the-tables-on-this-machine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Backup of the tables on this machine
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Backup of the tables on this machine">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#restore-a-backup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Restore a backup
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1816,6 +1900,34 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#backup-of-the-tables-on-this-machine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Backup of the tables on this machine
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Backup of the tables on this machine">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#restore-a-backup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Restore a backup
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#when-local-tables-update" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1937,6 +2049,37 @@ is told which tables are missing.</p>
 <p>To send one complete file, use <strong>Share › Save portable copy…</strong>. It saves a copy
 with all local tables inside (<strong>In the report file</strong>). The open report and its
 folder stay as they are.</p>
+<h2 id="backup-of-the-tables-on-this-machine">Backup of the tables on this machine<a class="headerlink" href="#backup-of-the-tables-on-this-machine" title="Permanent link">&para;</a></h2>
+<p>Tables kept <strong>On this machine</strong> exist only on your PC. Qanvas backs them up once
+a day, a little while after it starts, and keeps the 7 newest backups. Tables
+kept <strong>In the report file</strong> or <strong>Next to the report</strong> are not included: they
+are already files you keep.</p>
+<p>Find it in <strong>Settings › Local tables</strong>:</p>
+<p><img src="../assets/images/help/settings-local-tables-backup.png" alt="Settings › Local tables with daily backup, backup folder, backups to keep, Back up now and Restore" style="max-width: 700px; width: 100%;"></p>
+<ul>
+<li><strong>Back up once a day when Qanvas starts</strong>: switch the daily backup on or off.</li>
+<li><strong>Backup folder</strong>: empty means <code>QReports\LocalDataBackups</code> in your user folder
+  on this PC. That protects against a damaged database or a table deleted by
+  mistake, but not against losing the PC. Choose a folder in OneDrive or on a
+  network drive if the tables must survive that.</li>
+<li><strong>Backups to keep</strong>: how many backups are kept. Older ones are deleted.</li>
+<li><strong>Back up now</strong> makes a backup at once, and <strong>Open folder</strong> shows the backups.</li>
+</ul>
+<p>Each backup is checked before it counts. A backup that was interrupted is never
+used.</p>
+<blockquote>
+<p><strong>Personal data:</strong> Manual tables can hold customer or employee data. Choose a
+backup folder that only the right people can open.</p>
+</blockquote>
+<h3 id="restore-a-backup">Restore a backup<a class="headerlink" href="#restore-a-backup" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Close Excel reports that use local tables.</li>
+<li>Open <strong>Settings › Local tables</strong>, pick the backup under <strong>Restore from</strong> and
+   click <strong>Restore…</strong>.</li>
+<li>Confirm. Update or reopen open reports to see the restored tables.</li>
+</ol>
+<p>Before it restores, Qanvas backs up the tables you have now. That backup is
+marked <strong>before a restore</strong> in the list, so you can go back to it the same way.</p>
 <h2 id="when-local-tables-update">When local tables update<a class="headerlink" href="#when-local-tables-update" title="Permanent link">&para;</a></h2>
 <p>Each local table has its own refresh rule, set under <strong>Updates</strong> in the
 <strong>Local tables</strong> window:</p>

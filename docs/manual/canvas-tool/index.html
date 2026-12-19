@@ -1209,6 +1209,62 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../filters-panel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filters panel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qanvas-apps-and-ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Qanvas Apps and AI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2447,7 +2503,7 @@
 </blockquote>
 <p>Canvas Web creates multi-page visual reports from queries, tables, measures, parameters, charts, and formatted tiles. The current ribbon button opens the WebView report designer; the old Qanvas tool is available under <strong>Legacy tools</strong>. The same web designer is used from Excel and PowerPoint, so a visual definition follows the same query and parameter rules in both hosts.</p>
 <p>The report structure pane is on the left, the page canvas is in the centre, and <strong>Properties</strong> and <strong>Filters</strong> are on the right. Both side panes are resizable and collapsible from their edge buttons. Select a tile to edit it; click the page background to clear the selection. Drag a tile by its header and resize it from any corner. Alignment guides appear while moving or resizing objects.</p>
-<p><img src="../assets/images/canvas/canvas-overview.png" alt="Placeholder showing a multi-tile QReports Canvas report" style="max-width: 940px; width: 100%;"></p>
+<p><img src="../assets/images/help/canvas-overview.png" alt="The Qanvas editor: pages and data sources on the left, the canvas in the middle, Properties and Filters on the right" style="max-width: 940px; width: 100%;"></p>
 <h2 id="open-canvas">Open Canvas<a class="headerlink" href="#open-canvas" title="Permanent link">&para;</a></h2>
 <p>From Excel, choose <strong>QRep &gt; Canvas Web</strong>. You can also right-click a supported QReports shape or picture and open its stored Canvas definition.</p>
 <p>From PowerPoint, choose <strong>QReports &gt; CanvasWeb</strong> to create or edit a source file, then <strong>Get from CanvasWeb</strong> to import its pages or tiles. See <a href="../powerpoint-addin/">PowerPoint add-in</a>.</p>
@@ -2485,7 +2541,7 @@ standalone webpages cannot write back to the original document.</p>
 <p>A Report Grid selection can be saved as an embedded source. Keep the optional <strong>Refresh from Grid</strong> link to retain its page, Grid tile, range and first-row-header setting. <strong>Edit Grid link</strong> accepts an Excel-style range or lets you select the range directly in the Grid. Enable <strong>Update on manual Grid changes</strong> to update the embedded rows whenever values in that linked range actually change; selection, formatting and layout-only changes do not rewrite the source. Manual <strong>Refresh from Grid</strong> remains available. <strong>Update all sources</strong> includes embedded Grid-linked sources, and Action graphics can update one selected source with or without its underlying queries.</p>
 <p>Excel, CSV and text imports remember their file, worksheet/table and preparation steps. <strong>Reimport</strong> loads the file again with the current setup without changing an existing table name. Opening an existing local table for editing allows <strong>Save local table</strong> to update that same table. The current file and Excel worksheet/table are shown above the applied steps; choose <strong>Import Excel…</strong> or the matching text-file command to select a different file. Filter steps can be reordered, and Equals/Does not equal filters can choose from the unique values already in the imported data. The dialog keeps its main commands and Save button visible while the data area scrolls.</p>
 <h2 id="tile-types">Tile types<a class="headerlink" href="#tile-types" title="Permanent link">&para;</a></h2>
-<p><img src="../assets/images/canvas/canvas-tile-types.png" alt="Placeholder showing Canvas table, chart, matrix, card, text, picture, and parameter tiles" style="max-width: 920px; width: 100%;"></p>
+<p><img src="../assets/images/help/add-tile-menu.png" alt="Add tile: text, picture, card, multi-card, table, matrix, chart, list, grid, Gantt, interactive app and HTML" style="max-width: 410px; width: 100%;"></p>
 <table>
 <thead>
 <tr>
@@ -2545,7 +2601,7 @@ standalone webpages cannot write back to the original document.</p>
 <h2 id="tables-and-matrices">Tables and matrices<a class="headerlink" href="#tables-and-matrices" title="Permanent link">&para;</a></h2>
 <p>Select a table or matrix and choose <strong>Design</strong> to open the web visual builder. Its layout is consistent for both visuals: available Fields on the left, selected objects and formatting in the middle, and the live preview on the right. Drag source fields and calculated columns into table columns or Matrix Rows/Columns; measures belong in Matrix Values. Valid drop areas are highlighted and invalid roles show a blocked pointer. In the preview, resize or reorder columns directly, double-click a heading to rename it, drag a heading out to remove it, or right-click for alignment, sorting, automatic sizing, display, data bars and conditional formatting. Text starts left-aligned and numeric values right-aligned.</p>
 <p>Matrix rows form an ordered hierarchy. <strong>Tabular</strong> layout keeps a separate column for each row level, while <strong>Outline</strong> uses one indented hierarchy column. Parent levels can show formatted subtotals at the top or bottom, optional blank lines, and expandable <code>+/-</code> controls. When bottom subtotals are used, <strong>Subtotal only</strong> is the default: the total row also acts as the group heading and expands or collapses the values above it. Choose <strong>Header + subtotal</strong> when a separate group heading is preferred. Global row and subtotal controls appear before the settings for an individual row level. The lowest row level remains detail and follows the normal Table/Matrix formatting. Value headers follow their value-column alignment.</p>
-<p><img src="../assets/images/canvas/canvas-matrix-outline-subtotals.png" alt="Placeholder showing an outline matrix with expandable groups and formatted subtotals" style="max-width: 900px; width: 100%;"></p>
+<p><img src="../assets/images/help/matrix-designer-interaction.png" alt="The matrix designer with the Data, Format, Layout and Interaction tabs and a live preview" style="max-width: 940px; width: 100%;"></p>
 <h3 id="designer-tabs-and-table-settings">Designer tabs and table settings<a class="headerlink" href="#designer-tabs-and-table-settings" title="Permanent link">&para;</a></h3>
 <p>The table and matrix designers split their options into four tabs: <strong>Data</strong>, <strong>Format</strong>, <strong>Layout</strong> and <strong>Interaction</strong> (Ctrl+1 to Ctrl+4). Click an area in the preview to open the tab with its settings; the Format tab shows the settings for the value, column, area or group you clicked. <strong>Apply</strong> keeps the designer open so you can keep working, <strong>Apply and close</strong> (Ctrl+Enter) closes it, and <strong>Undo</strong> / <strong>Redo</strong> (Ctrl+Z / Ctrl+Y) work inside the designer.</p>
 <p>You can also change most settings without opening the designer. Select the tile and use <strong>Matrix settings</strong> or <strong>Table settings</strong> in Properties. <strong>Edit</strong> chooses which group to show: design preset, rows and hierarchy, totals, values or columns, areas, or interaction. A change there shows on the tile at once and can be undone. <strong>Open in the designer ›</strong> opens the designer on the same tab.</p>
@@ -2594,6 +2650,8 @@ standalone webpages cannot write back to the original document.</p>
 <p><strong>Drilldown modes</strong>: <strong>Expand</strong> opens rows in place (as before), <strong>Focus</strong> shows one level at a time, and <strong>Both</strong> lets the arrow expand and the name drill. The drill path is saved with the report. Arrow keys move between rows, Enter drills, and Backspace or Alt+Up goes up one level.</p>
 <p><strong>Filter the page</strong>: a tile filtered this way shows a small filter icon. Point at it to see what filters the tile. The Filters pane lists the selections under <strong>From tiles on this page</strong>, with × to clear each one. Click the selected row again to clear it. The publish check warns if a report is saved with a row selected, so readers do not get a filtered page by mistake.</p>
 <p><strong>Tooltip pages</strong>: add a page and set <strong>Page type</strong> to <strong>Tooltip</strong> in the page settings. Tooltip pages have their own sizes (360×240, 480×320, 640×400) and small layouts. <strong>Used by</strong> shows which tiles use the page, and <strong>Preview with example row</strong> shows the page filtered as for one row. Then choose the page for the row button on the Interaction tab, and choose whether it opens on click or on hover. Tooltip pages are not shown as normal pages to readers.</p>
+<p><img src="../assets/images/help/page-filtered-by-matrix.png" alt="West chosen in the matrix filters the cards, chart and table; the Filters panel lists the selection under From tiles on this page" style="max-width: 940px; width: 100%;"></p>
+<p><img src="../assets/images/help/row-tooltip.png" alt="A tooltip page opened from the Bergen row of the matrix, filtered by that row" style="max-width: 940px; width: 100%;"></p>
 <h2 id="charts">Charts<a class="headerlink" href="#charts" title="Permanent link">&para;</a></h2>
 <p>Chart tiles use the shared <a href="../chart-tool/">Chart tool</a>. Select categories and series, then configure labels, axes, gridlines, colors, markers, lines, and chart-specific options.</p>
 <p>When a chart is saved back to Canvas, both its visible rendering and JSON definition are stored. Reopening <strong>Design Chart</strong> should restore the editor from that definition.</p>
@@ -2623,7 +2681,8 @@ standalone webpages cannot write back to the original document.</p>
 <li>Tile filters apply only to their referenced tile and remain listed with the tile name.</li>
 <li>Relative-date presets such as <strong>Last 7 days</strong> apply immediately when selected; changing the accompanying day, month, or year count refreshes the same filter.</li>
 </ul>
-<p><img src="../assets/images/canvas/canvas-source-tile-filters.png" alt="Placeholder showing separate source and tile filters in Canvas Web" style="max-width: 760px; width: 100%;"></p>
+<p>See <a href="../filters-panel/">Filters panel</a> for source, page and tile filters, switching a filter off, locking it, and the selections from matrix and table tiles.</p>
+<p><img src="../assets/images/help/filters-panel.png" alt="The Filters panel with source, page and tile filters" style="max-width: 340px; width: 100%;"></p>
 <p>Use the same <code>{{parameter}}</code> syntax in SQL, Mini SQL, text, and supported visual definitions.</p>
 <h2 id="graphics-and-connectors">Graphics and connectors<a class="headerlink" href="#graphics-and-connectors" title="Permanent link">&para;</a></h2>
 <p>Canvas graphics include formatted text, action tiles, lines, rectangles, and connectors. Action tiles can open another page, refresh sources, or open parameters; their action also runs when clicked in edit mode, while right-click continues to open their design menu. To select a linked action without following it, press and hold the control. Formatted text and text tiles share headings, font styling, bullets, checklists, tables, frames, code/diagram blocks, links, compressed inline pictures, and the same Command Deck. Its <strong>Insert</strong> menu groups Link, Image, Table, and Frame under Content, with Date countdown, Parameter, Measure, and Field under Expressions. Type <code>-</code> followed by Space for a bullet, or <code>--</code> followed by Space for a checkbox; existing text on that line is retained. New text boxes clip cleanly at their edge by default; choose <strong>Scroll inside box</strong> for longer page-like content. Lines and rectangles support color, thickness, solid/dotted/dashed styles, shading, transparent fill, rounding, movement, and resizing. Connectors attach to defined points on tile edges and follow tiles as they move. Their route, endpoints, arrow size, line style, and layer order can be configured. Layer commands use compact <strong>Bring to front</strong> and <strong>Send to back</strong> menus; open the submenu for a one-step forward or backward move.</p>
@@ -2654,7 +2713,8 @@ standalone webpages cannot write back to the original document.</p>
 <p>Query Workspace and Measures now include <strong>Ask AI</strong>. These focused assistants use the current SQL or selected measure together with the available schema/fields, but do not create a document workspace. A suggestion is always shown before <strong>Replace SQL</strong>, <strong>Insert at cursor</strong>, or <strong>Use expression</strong> changes the editor. Shared reusable guidance is stored under <code>%LocalAppData%\QReports\CanvasWeb\AI\instructions</code> in separate general, canvas, SQL and measure files; use <strong>Shared instructions…</strong> in either focused assistant to open that folder.</p>
 <p>Qanvas validates the returned JSON before applying it. The exported AI guidance describes native tiles, Gantt, rich text, theme bindings, hyperlinks, embedded images and purpose-built SVGs. It explicitly checks that requested features exist in the document rather than accepting a written claim. A custom SVG created from scratch must be stored as <code>kind: "svgGraphic"</code> with lowercase nested <code>svgGraphic.template: "manual"</code>; the standalone element belongs only in nested <code>svgGraphic.svgCode</code>. This rule is sent to Codex, Claude, and Copilot on every turn, including resumed conversations. GitHub Copilot can run additional feature-audit/repair turns; disable <strong>Run automatic feature audit and repair turns</strong> in Settings for faster small edits while retaining the structural validation pass.</p>
 <p>AI-generated changes should still be reviewed visually. Validation proves the document is structurally usable, not that every image, layout choice or factual statement is correct.</p>
-<p><img src="../assets/images/canvas/canvas-card-caption-formatting.png" alt="Placeholder showing a transparent Card tile with formatted value and caption" style="max-width: 760px; width: 100%;"></p>
+<p>A step-by-step guide for Qanvas AI and Interactive apps is in <a href="../qanvas-apps-and-ai/">Qanvas Apps and AI</a>.</p>
+<p><img src="../assets/images/help/ai-panel.png" alt="The Qanvas AI panel next to the canvas with a request and the answer" style="max-width: 940px; width: 100%;"></p>
 <p>The header can create or open a standalone Canvas document, maintain recent files, and save changes. When hosted by Excel or PowerPoint, returning to the host captures the page and stores both the rendered image and editable definition.</p>
 <h2 id="return-to-excel">Return to Excel<a class="headerlink" href="#return-to-excel" title="Permanent link">&para;</a></h2>
 <p>When hosted by Excel, <strong>Return to Excel</strong> stores the Canvas specification with the workbook shape and replaces or inserts its rendered image. Loading the worksheet refreshes stored Canvas shapes through an off-screen render-only process, so the editor does not open or flash during a normal report refresh.</p>
