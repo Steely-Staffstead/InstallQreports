@@ -2206,7 +2206,7 @@
 <p>API Web builds, tests, previews, and saves reusable API connections and endpoint definitions. The current ribbon button opens the WebView workspace; the previous API Explorer remains under <strong>Legacy tools</strong> for comparison. Its return route goes through Query Web so the definition can use the same parameters and Excel output logic as other QReports sources.</p>
 <p>Saved connections and APIs are grouped in the collapsible left pane. The centre contains the request method, connection, path, request tabs, and a vertically resizable response area. The right details pane contains connection-level settings. Both side panes can be collapsed and resized.</p>
 <p>The workspace, request controls, menus and output states follow the selected QReports application theme.</p>
-<p><img src="../assets/images/api/api-explorer-overview.png" alt="Placeholder showing the main API Explorer window" style="max-width: 900px; width: 100%;"></p>
+<p><img src="../assets/images/help/api-explorer-overview.png" alt="API Workspace with saved APIs on the left, the request in the centre and the configuration on the right" style="max-width: 900px; width: 100%;"></p>
 <h2 id="normal-workflow">Normal workflow<a class="headerlink" href="#normal-workflow" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Open <strong>QRep &gt; API tool</strong> or open API Explorer from Query Tool or Canvas.</li>
@@ -2266,7 +2266,7 @@ POST verify-login-code   { "email": "user@example.com", "code": "123456" }
 <p>For the first version, select either <strong>Email code session</strong> or <strong>Microsoft Entra SSO</strong> on a connection. Email remains the general/default method. A second SSO-configured connection can point at the same API for frequent same-tenant users. Once the server accepts both token issuers, a later hybrid profile can attempt silent SSO first and offer email code when no tenant session exists. It must not change identity after an authorization failure such as HTTP 403.</p>
 <p>Do not include real tokens, passwords, or production URLs in screenshots or shared example workbooks. Use the connection and authentication settings approved by your organization. Submitted-request previews mask authorization, key, token, secret and cookie headers.</p>
 <h2 id="request-tabs">Request tabs<a class="headerlink" href="#request-tabs" title="Permanent link">&para;</a></h2>
-<p><img src="../assets/images/api/api-request-tabs.png" alt="Placeholder showing headers, query, body, settings, pagination, and loop tabs" style="max-width: 860px; width: 100%;"></p>
+<p><img src="../assets/images/help/api-request-tabs.png" alt="The request tabs Parameters, Body, Connection auth, Pagination & loop and Response shape, with Pagination & loop open" style="max-width: 860px; width: 100%;"></p>
 <table>
 <thead>
 <tr>
@@ -2321,7 +2321,7 @@ POST verify-login-code   { "email": "user@example.com", "code": "123456" }
 <p>This model is useful when several APIs share tenant, company, environment, or date defaults. It also keeps a saved API runnable from a workbook or Canvas that does not define every optional parameter.</p>
 <h2 id="submit-and-inspect-the-response">Submit and inspect the response<a class="headerlink" href="#submit-and-inspect-the-response" title="Permanent link">&para;</a></h2>
 <p>Select <strong>Submit</strong> to execute the current request.</p>
-<p><img src="../assets/images/api/api-response-tabs.png" alt="Placeholder showing raw API response and tabular preview" style="max-width: 860px; width: 100%;"></p>
+<p><img src="../assets/images/help/api-response-tabs.png" alt="The response area with the Data, Raw response, Submitted request and JSON request tabs, showing rows from the API" style="max-width: 860px; width: 100%;"></p>
 <table>
 <thead>
 <tr>
