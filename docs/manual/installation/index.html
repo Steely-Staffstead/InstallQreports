@@ -2105,7 +2105,14 @@ Microsoft's shared runtime is still a machine-level administrator operation.</p>
 <li>Excel: <strong>QRep &gt; Settings &gt; Check for updates</strong>;</li>
 <li>PowerPoint: <strong>QReports &gt; Help &gt; Check for updates</strong>.</li>
 </ul>
-<p>Qvitris compares the installed Qanvas file version with the latest release manifest. When a newer release exists, it asks before downloading. User Setup downloads the current-user MSI and launches it without elevation; Enterprise downloads the machine-wide setup and requests administrator approval. Each download is checked against its own SHA-256 hash and must contain an Authenticode signature before Windows setup is opened. Close Qanvas, Excel and PowerPoint before confirming the installation so their installed files are not locked.</p>
+<p>Qvitris compares the installed Qanvas file version with the latest release manifest. When a newer release exists, it asks before downloading. User Setup downloads the current-user MSI and launches it without elevation; Enterprise downloads the machine-wide setup and requests administrator approval. Each download is checked against its own SHA-256 hash and must contain an Authenticode signature before Windows setup is opened.</p>
+<p>You can go on working while the update downloads. When it is ready, Qanvas:</p>
+<ol>
+<li>asks you to save and close Excel and PowerPoint if they are open, because Setup replaces files they use. Qanvas never closes them for you;</li>
+<li>asks about unsaved changes in every open Qanvas window. Choose <strong>Cancel</strong> to stop; nothing is installed;</li>
+<li>starts Setup and then <strong>closes by itself</strong>. If you do not approve the installation in Windows, Qanvas stays open.</li>
+</ol>
+<p>Open Qanvas again when Setup is finished.</p>
 <p>In <strong>Settings &gt; General</strong>, enable <strong>Check for updates when Qanvas starts</strong> to
 perform a quiet startup check. Qanvas opens the update proposal only when a newer
 signed release is available; it never downloads or installs without confirmation.</p>

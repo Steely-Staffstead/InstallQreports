@@ -2278,6 +2278,19 @@
 <h2 id="week-51">Drilldown, tooltip pages and a new matrix and table designer<a class="headerlink" href="#week-51" title="Permanent link">&para;</a></h2>
 </div>
 </div>
+<p><strong>New in 12.0.46</strong> (22 December)</p>
+<ul>
+<li><strong>SQL Server connections work again</strong> in the Enterprise installer and the user installer without the .NET runtime. In 12.0.42 to 12.0.45 they failed with "The type initializer for 'Microsoft.Data.SqlClient.LocalAppContextSwitches' threw an exception", because Setup left out files that the connection helper needs. The release check now stops a package with missing files.</li>
+<li><strong>New Qanvas logo</strong>: an open blue and teal Q in the app, the installers, exported web apps and the help pages. The theme icons are unchanged.</li>
+</ul>
+<p><strong>New in 12.0.45</strong> (22 December)</p>
+<ul>
+<li><strong>Updates close Qanvas by themselves</strong>: Qanvas asks about unsaved changes in every open window, starts Setup and closes, instead of staying open while Setup runs. It names Excel and PowerPoint if they must be closed, and stays open if you cancel. The first update that works this way is the one after this version.</li>
+</ul>
+<p><strong>New in 12.0.44</strong> (22 December)</p>
+<ul>
+<li><strong>Page filters in Present</strong>: a <strong>Basic</strong> filter without a chosen value no longer empties the page, an excluded value stays excluded, and <strong>Reset</strong> shows all rows again. The same applies to exported webpages.</li>
+</ul>
 <p><strong>New in 12.0.43</strong> (22 December)</p>
 <ul>
 <li><strong>Ribbon menu</strong> (optional): the commands on the tabs Home, Insert, Data and View, and a tab for the selected tile. Choose it under <strong>Settings › Canvas › Menu</strong>; the toolbar is still the default.</li>
