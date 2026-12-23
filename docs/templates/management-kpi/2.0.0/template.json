@@ -1,0 +1,20 @@
+{
+  "id": "management-kpi",
+  "version": "2.0.0",
+  "name": "Management KPI Dashboard",
+  "description": "An interactive management dashboard: EBIT, revenue, margin, orders and backlog against budget and last year, what needs attention, results per business unit and region, and cash and people against limits. With two years of fictional data and a guide to using your own.",
+  "category": "Reporting",
+  "tags": [
+    "dashboard",
+    "kpi",
+    "management",
+    "budget",
+    "ebit"
+  ],
+  "locale": "en",
+  "minimumQvitrVersion": "2026.12.16.0",
+  "templateFile": "template.qanvas",
+  "previewFile": "preview.png",
+  "dataMode": "Embedded sample data",
+  "featured": true
+}

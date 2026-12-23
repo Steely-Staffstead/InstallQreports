@@ -1,0 +1,21 @@
+{
+  "id": "training-courses",
+  "version": "1.0.0",
+  "name": "Training with quiz and approval",
+  "description": "Lessons with pictures, video and exercises, a quiz that must be passed, links back to what to read again, and a training log. Includes a course on creating a matrix and an editor to replace it with your own training.",
+  "category": "Learning",
+  "tags": [
+    "training",
+    "course",
+    "quiz",
+    "matrix",
+    "approval"
+  ],
+  "locale": "en",
+  "minimumQvitrVersion": "2026.12.23.0",
+  "templateFile": "template.qanvas",
+  "previewFile": "preview.png",
+  "dataMode": "Embedded sample data",
+  "featured": false,
+  "startup": "none"
+}

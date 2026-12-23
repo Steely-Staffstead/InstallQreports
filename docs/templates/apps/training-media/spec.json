@@ -1,0 +1,55 @@
+{
+ "matrixSpec": {
+  "rows": [
+   "Region",
+   "City"
+  ],
+  "columns": [
+   "Quarter"
+  ],
+  "values": [
+   {
+    "field": "Sales",
+    "caption": "Sales",
+    "aggregation": "Sum",
+    "format": "Auto",
+    "align": "Auto",
+    "includeInTotalRow": true,
+    "renderer": {},
+    "bar": {
+     "type": "None",
+     "alignment": "Left",
+     "scope": "GroupsAndDetail",
+     "color": "#4f8bd6",
+     "negativeColor": "#d95c5c",
+     "useThemeColors": true,
+     "comparisonField": "",
+     "backgroundField": "",
+     "backgroundColor": "#d8e0eb",
+     "targetColor": "#111827",
+     "targetThickness": 3,
+     "displayMode": "Value",
+     "compactWidth": 70,
+     "compactThickness": 8
+    }
+   }
+  ],
+  "rowCaptions": {
+   "Region": "Region",
+   "City": "City",
+   "Quarter": "Quarter"
+  },
+  "rowOptions": {},
+  "rowWidths": {},
+  "layout": "tabular",
+  "repeatLabels": true,
+  "blankLineAfterGroup": false,
+  "groupControlMode": "levels",
+  "groupControlPlacement": "rowHeader",
+  "sorts": [],
+  "bottomSubtotalAsHeader": true,
+  "drill": {},
+  "collapsedGroups": {}
+ },
+ "gridHover": {}
+}

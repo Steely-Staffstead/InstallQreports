@@ -3761,7 +3761,9 @@ state:</p>
 <li>SVG;</li>
 <li>PNG, JPEG, WebP, and GIF.</li>
 </ul>
-<p>Text is stored as UTF-8. Binary assets use base64 encoding. Each entry stores a
+<p>Text is stored as UTF-8. Binary assets use base64 encoding. An app can play
+video and sound that is embedded in the document (<code>data:</code> or <code>blob:</code> URLs, for example from an embedded table);
+media from the web stays blocked, so link to it with <code>qanvas.navigation.openExternal</code>. Each entry stores a
 hash for validation and deduplication. File paths are normalized relative paths;
 absolute paths, parent traversal, device paths, and URL-shaped paths are
 rejected.</p>

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-22T22:39:17.088Z",
+  "generatedUtc": "2026-12-23T21:43:33.264Z",
   "templates": [
     {
       "id": "project-board-app",
@@ -113,21 +113,23 @@
     },
     {
       "id": "management-kpi",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "name": "Management KPI Dashboard",
-      "description": "A polished executive KPI starting point with fictional monthly figures.",
+      "description": "An interactive management dashboard: EBIT, revenue, margin, orders and backlog against budget and last year, what needs attention, results per business unit and region, and cash and people against limits. With two years of fictional data and a guide to using your own.",
       "category": "Reporting",
       "tags": [
         "dashboard",
         "kpi",
-        "management"
+        "management",
+        "budget",
+        "ebit"
       ],
       "locale": "en",
-      "minimumQvitrVersion": "2026.11.15.0",
-      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/management-kpi/1.0.0/template.qanvas",
-      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/management-kpi/1.0.0/preview.svg",
-      "sha256": "b43ba70289c41643f6a6dfc309cbcbc2526f4d9894d5c63cffb6b282ac9e0d8b",
-      "size": 6319,
+      "minimumQvitrVersion": "2026.12.16.0",
+      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/management-kpi/2.0.0/template.qanvas",
+      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/management-kpi/2.0.0/preview.png",
+      "sha256": "8821e6bfb72921bbe051ae280df8a47cd29ade31df92b2aab2bf28c2b7ba5a25",
+      "size": 73392,
       "dataMode": "Embedded sample data",
       "featured": true,
       "startup": "auto"
@@ -175,6 +177,29 @@
       "dataMode": "Embedded sample data",
       "featured": false,
       "startup": "auto"
+    },
+    {
+      "id": "training-courses",
+      "version": "1.0.0",
+      "name": "Training with quiz and approval",
+      "description": "Lessons with pictures, video and exercises, a quiz that must be passed, links back to what to read again, and a training log. Includes a course on creating a matrix and an editor to replace it with your own training.",
+      "category": "Learning",
+      "tags": [
+        "training",
+        "course",
+        "quiz",
+        "matrix",
+        "approval"
+      ],
+      "locale": "en",
+      "minimumQvitrVersion": "2026.12.23.0",
+      "templateUrl": "https://steely-staffstead.github.io/InstallQreports/templates/training-courses/1.0.0/template.qanvas",
+      "previewUrl": "https://steely-staffstead.github.io/InstallQreports/templates/training-courses/1.0.0/preview.png",
+      "sha256": "f15e31ae8b7d25d7b49ad434f24bbe615ee0c7d5aa3177ebf0272c117457ed4f",
+      "size": 1817162,
+      "dataMode": "Embedded sample data",
+      "featured": false,
+      "startup": "none"
     }
   ]
 }
