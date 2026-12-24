@@ -2183,6 +2183,12 @@
 <p>Changes made by your own Qanvas AI session to the open file are not treated as someone else's change.</p>
 <h2 id="webpage-exports">Webpage exports<a class="headerlink" href="#webpage-exports" title="Permanent link">&para;</a></h2>
 <p>Choose <strong>Export webpage…</strong> and create a named export definition. Settings and last successful export date are stored in the Canvas document: save the Canvas file to persist them. <strong>Save settings</strong> does not export; <strong>Export / update</strong> writes the report.</p>
+<p>A webpage exported with <strong>Allow editing</strong> is saved with <strong>Save</strong> at the top of the page. The browser only writes to a
+file you have chosen, so the first time it asks which one: choose the webpage you have open (<code>index.html</code>
+in a folder export), and allow the change. The page asks once each time you open it from disk;
+on a web server it remembers the file. <strong>··· › Download a copy</strong> makes a separate file instead. Browsers that cannot write to files, such as
+Firefox, download an updated copy. Charts built on a grid with <strong>Refresh from Grid</strong> follow the grid when it is
+edited in the webpage. Exporting again to the same place replaces changes readers have saved.</p>
 <p>The export dialog follows the active application theme. SVG tiles are packaged with the SVG runtime in both folder and single-file exports.</p>
 <ul>
 <li><strong>File settings</strong>: Folder website or Single HTML file, target folder, and filename for single-file exports. The default single filename is the report name; <code>.html</code> is added automatically. Change the filename to keep a historic copy in the same folder. Re-exporting the same Qanvas filename replaces that export, but unrelated HTML files are protected.</li>
@@ -2235,7 +2241,8 @@ viewer is needed to open the resulting file.</p>
 layout and save tools. Without that entitlement it opens as the free <strong>Qvitris
 Viewer</strong>. Viewer can open recent or local Qanvas files, navigate, filter and run
 interactive Apps, but it cannot change or refresh the Canvas definition. An
-opened file starts directly in presentation mode.</p>
+opened file starts directly in presentation mode. Tables can be exported to Excel, and
+filters can fetch their choices from a source when the reader has the connection.</p>
 <p>App API and stored-procedure actions can be enabled individually with <strong>Allow
 this action in Qvitris Viewer</strong>. The native host accepts only actions declared in
 the opened Qanvas file and asks for confirmation before execution. The recipient
