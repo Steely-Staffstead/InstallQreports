@@ -1,9 +1,9 @@
 {
   "id": "markets-and-stock-simulator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Markets and stock simulator",
   "description": "View live data, perform advanced technical analysis and simulate buying and selling stocks",
-  "category": "Reporting",
+  "category": "Stock and finance",
   "tags": [
     "stock",
     "shares",
