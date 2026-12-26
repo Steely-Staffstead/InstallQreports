@@ -2125,7 +2125,10 @@ percent/Auto for presentation layouts that must resize, and use fixed pixels
 only for compact columns such as dates, icons, or status labels.</p>
 <p>Each value also has a <strong>Placement</strong> section. Leave <strong>Column</strong> on <strong>Auto flow</strong>
 for the normal left-to-right layout, or pin an image, data bar, or other value
-to a numbered column. <strong>Height</strong> can occupy one to six rows or the <strong>Full
+to a numbered column. <strong>Width</strong> lets a value span several columns or the <strong>Full
+width</strong>: with two value columns, two values share the first row and a value with
+Full width fills the row below, which suits a sparkline. In <strong>Edit value
+layout</strong>, <strong>− W</strong> and <strong>+ W</strong> do the same. <strong>Height</strong> can occupy one to six rows or the <strong>Full
 column</strong>; the remaining values flow densely through the other available cells.
 For example, use two value columns, pin an image to column 1 with Full column
 height, and leave three text values on Auto flow to stack them in column 2.</p>
@@ -2133,7 +2136,7 @@ height, and leave three text values on Auto flow to stack them in column 2.</p>
 <strong>Cell display</strong> on a value to render it as a number/text value, image, badge,
 icon, or data bar. Badge and icon colors can follow a theme role, indicate
 positive/negative status, or use a custom color. Each value also exposes the
-same <strong>Data bar / bullet graph</strong> and <strong>Conditional formatting</strong> controls used by
+same <strong>Data bar / bullet graph / sparkline</strong> and <strong>Conditional formatting</strong> controls used by
 table and matrix columns, including comparison fields/measures, value-strength
 colors, negative-value color, emphasis and threshold icons. <strong>Format using</strong>
 can point to a different numeric field or measure while the displayed value
@@ -2141,6 +2144,8 @@ remains text; for example, show <code>date_diff</code> while colors are calculat
 <code>date_diff_days</code>. A value can also drive a thin card <strong>Color band</strong> on the
 left, right, top, or bottom edge. The band can use the conditional result or a
 separate field/measure that returns a hex color or theme role.</p>
+<p>Under <strong>Bar type</strong>, <strong>Column sparkline</strong> and <strong>Line sparkline</strong> draw a small chart
+of the value in each card. See <a href="../canvas-tables-matrices/#sparklines-in-cells">Sparklines in cells</a>.</p>
 <p>Heading and supporting-text templates support <code>{{group}}</code>,
 <code>{{field:Amount|Sum}}</code>, <code>{{measure:Sales}}</code>, and <code>{{parameter:Year}}</code>. Card
 captions support the same tokens. Right-click a heading, supporting-text, or

@@ -840,6 +840,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#sparklines-in-cells" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sparklines in cells
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1956,6 +1967,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#sparklines-in-cells" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sparklines in cells
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2035,6 +2057,15 @@
 <p><strong>Ctrl+C</strong> or <strong>Copy all</strong> copies both cell content and formatting; right-click the destination to choose <strong>Paste all</strong>, <strong>Paste formulas / values</strong>, or <strong>Paste formats</strong>. <strong>Ctrl+V</strong> continues to paste everything. The compact right-click menu groups Copy, Paste, Insert row, Insert column and Move commands into submenus; clicking a Copy/Paste/Insert parent also runs its displayed default action. <strong>Repeat last action (F4)</strong> is shown in the same menu. F4 repeats the last cell or range action on the current selection, including theme or manual formatting, number formats, alignment, borders, conditional formatting, dimensions, clearing, field/measure selection, formulas, and supported row/column operations; repeated formulas adjust relative references for each destination. While editing a formula, F4 retains its spreadsheet convention of cycling relative and absolute references. Top and bottom spacing can be reduced for layouts that need the grid close to surrounding content.</p>
 <p>The compact toolbar can show or hide <strong>Format and formula bar</strong> as one unit. When a cell uses canvas-theme colors, the text and background controls become theme-role selectors with a circular preview of the resolved color. Border controls support None, Outline, Inside and individual outer/inner edges for a selected range. Theme color previews are also shown beside the Background and Text role selectors in Grid properties.</p>
 <p>Right-click a value cell and choose <strong>Add note</strong> or <strong>Edit note</strong> to store a short explanation with the cell. A theme-colored corner marker identifies noted cells. Hover or focus the cell to show a left-aligned, content-sized note bubble that is kept above the Grid so table or tile clipping cannot hide it. The movable editor follows the canvas theme and keeps <strong>Delete note</strong>, Cancel and Save note together in its footer.</p>
+<h2 id="sparklines-in-cells">Sparklines in cells<a class="headerlink" href="#sparklines-in-cells" title="Permanent link">&para;</a></h2>
+<p>Choose <strong>Column sparkline</strong> or <strong>Line sparkline</strong> under <strong>Visualization</strong>, or as <strong>Bar type</strong> under <strong>Data bar / bullet graph / sparkline</strong>. Tables, matrices, cards, Multi-cards and visual filters have the same settings.</p>
+<ul>
+<li><strong>Category</strong> decides the points: one for each value of the field, from the rows behind the cell. <strong>Automatic</strong> uses the first date field.</li>
+<li><strong>First point</strong>, <strong>Last point</strong>, <strong>Highest point</strong> and <strong>Lowest point</strong> can each be turned on with a theme color or a color of your own. Highest and lowest are on from the start.</li>
+<li><strong>Order</strong>, <strong>Value text</strong>, <strong>Height</strong>, <strong>Width</strong> and <strong>Line thickness</strong> adjust the chart. Each cell has its own scale.</li>
+<li><strong>Hide points without a value</strong> leaves out points that are empty or 0. Use it with a year-to-date measure, for example, so that only the months with values are drawn. A month that is really 0 is also left out.</li>
+<li>A cell needs several rows behind it. A table must therefore be grouped; without groups, only the totals row shows a sparkline.</li>
+</ul>
 
 
 
