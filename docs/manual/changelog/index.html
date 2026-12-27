@@ -1420,6 +1420,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interface-languages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Languages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2278,6 +2306,28 @@
 <h2 id="week-51">Drilldown, tooltip pages and a new matrix and table designer<a class="headerlink" href="#week-51" title="Permanent link">&para;</a></h2>
 </div>
 </div>
+<p><strong>New in 12.0.57</strong></p>
+<ul>
+<li><strong>Qanvas no longer hangs while the AI is working</strong>: the way the window is moved with the menu bar could stop the whole program when the AI panel was open. The menu bar looks and works as before.</li>
+<li><strong>The same guide and checks for ChatGPT, Copilot and Claude</strong>: every AI now gets the full authoring guide. After an edit, Qanvas validates the report, lets the AI fix errors and shows it the finished pages. Before, only Claude got all of this. An edit with ChatGPT or Copilot can take longer, but needs less correction. See <a href="../qanvas-apps-and-ai/#ai-assisted-editing">AI-assisted editing</a>.</li>
+<li><strong>Norwegian or English</strong>: choose the language under <strong>Settings › General › Language</strong>. The start page, menus, properties, designers, source and query windows, measures, the AI panel, publishing and settings are in Norwegian. The help pages, templates and the Excel and PowerPoint add-ins are still in English. Reports, column names and saved values are never translated.</li>
+<li><strong>Language of exported webpages</strong>: choose it under <strong>Webpage exports › Presentation &amp; viewer › Webpage language</strong>, or let it follow Qanvas.</li>
+<li><strong>More languages later</strong>: a language is now one file that Qanvas finds by itself. See <a href="../interface-languages/">Languages of the interface</a>.</li>
+<li><strong>Arrow keys and swipes in games and other apps</strong>: under <strong>Presentation settings › Presentation &amp; viewer</strong> you can turn off changing page with the arrow keys or with swipe gestures. The same choices are in the properties of each app tile, for reports that mix games and ordinary pages. Page Up and Page Down always change page.</li>
+<li><strong>Annotations turned off</strong>: when a profile has pointer and annotation tools turned off, presentation mode no longer shows them in the right-click menu, and their shortcut keys do nothing.</li>
+<li><strong>Profiles that are not used when you present</strong>: Presentation settings now says so, and names the profile that is used.</li>
+</ul>
+<p><strong>New in 12.0.56</strong></p>
+<ul>
+<li><strong>Typed numbers in Report Grid</strong>: numbers typed with a decimal comma, a thousands space or a percent sign, such as <code>10,5</code>, <code>1 000</code> and <code>12 %</code>, now count in formulas. Before, <code>SUM</code> left them out without a message and <code>=A1+A2</code> gave <code>#VALUE!</code>. <strong>Check reports where such numbers are used in totals: the totals change to the correct value.</strong></li>
+<li><strong>Damaged files</strong>: a file that cannot be opened now gives a message. The report you had open stays open, and <strong>Save</strong> writes to its own file. Before, Save could write it into the damaged file.</li>
+<li><strong>Files from a newer version</strong>: Qanvas tells you when a report was saved in a newer version, so you can update before you edit it.</li>
+<li><strong>Page Up and Page Down in presentation mode and exported webpages</strong>: change page, so presentation clickers work. In presentation mode, a tall page scrolls to the end first.</li>
+<li><strong>Exported webpages on a phone</strong>: the tiles are shown below each other at full width, so the text can be read. Small cards share a row. <strong>Whole page</strong> in the ··· menu shows the page as it was designed.</li>
+<li><strong>New tiles get a free place</strong>: a new tile is placed where there is room on the page, instead of on top of the previous one.</li>
+<li><strong>Easier to read</strong>: zeros in tables and matrices are darker, the arrows for opening matrix rows are clearer in light themes, and the source buttons show their full text.</li>
+<li><strong>Screen readers</strong>: dialogs are read out with their title.</li>
+</ul>
 <p><strong>New in 12.0.55</strong></p>
 <ul>
 <li><strong>Sparklines in cells</strong>: a value can show a small column or line chart, with colors of their own for the first, last, highest and lowest point. Available in tables, matrices, cards, Multi-cards and visual filters. <strong>Hide points without a value</strong> leaves out months outside a year-to-date measure.</li>

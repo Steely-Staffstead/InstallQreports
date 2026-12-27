@@ -1305,6 +1305,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interface-languages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Languages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2198,7 +2226,14 @@ change it.</p>
 <p>The header <strong>AI</strong> button is a toggle: select it to open the panel, then select it again to close the panel without reaching for the panel's × button. Connection details stay compact and can be expanded when needed. Hover the open-report, working-copy or workspace path to copy its address. <strong>Update local file</strong> validates the completed working copy and writes it back to the originally opened report; use normal Save/backup practice before replacing important files.</p>
 <p>AI has its own top-level Settings page. It selects Codex, Claude Code, or GitHub Copilot, shows provider setup and feature-audit choices, and leaves room for future AI assistance in Query and Measures workspaces. The AI panel identifies the active engine, open report, workspace folder, and working copy. Workspace identity is stored per report, so opening or renaming a report does not silently reconnect an unrelated older workspace.</p>
 <p>Query Workspace and Measures now include <strong>Ask AI</strong>. These focused assistants use the current SQL or selected measure together with the available schema/fields, but do not create a document workspace. A suggestion is always shown before <strong>Replace SQL</strong>, <strong>Insert at cursor</strong>, or <strong>Use expression</strong> changes the editor. Shared reusable guidance is stored under <code>%LocalAppData%\QReports\CanvasWeb\AI\instructions</code> in separate general, canvas, SQL and measure files; use <strong>Shared instructions…</strong> in either focused assistant to open that folder.</p>
-<p>Qanvas validates the returned JSON before applying it. The exported AI guidance describes native tiles, Gantt, rich text, theme bindings, hyperlinks, embedded images and purpose-built SVGs. It explicitly checks that requested features exist in the document rather than accepting a written claim. A custom SVG created from scratch must be stored as <code>kind: "svgGraphic"</code> with lowercase nested <code>svgGraphic.template: "manual"</code>; the standalone element belongs only in nested <code>svgGraphic.svgCode</code>. This rule is sent to Codex, Claude, and Copilot on every turn, including resumed conversations. GitHub Copilot can run additional feature-audit/repair turns; disable <strong>Run automatic feature audit and repair turns</strong> in Settings for faster small edits while retaining the structural validation pass.</p>
+<p>Qanvas validates the returned JSON before applying it. The exported AI guidance describes native tiles, Gantt, rich text, theme bindings, hyperlinks, embedded images and purpose-built SVGs. It explicitly checks that requested features exist in the document rather than accepting a written claim. A custom SVG created from scratch must be stored as <code>kind: "svgGraphic"</code> with lowercase nested <code>svgGraphic.template: "manual"</code>; the standalone element belongs only in nested <code>svgGraphic.svgCode</code>. This rule is sent to Codex, Claude, and Copilot on every turn, including resumed conversations.</p>
+<p>Codex, Claude Code and GitHub Copilot get the same guide (<code>SKILL.md</code> and <code>CANVAS_FORMAT.md</code> in the document workspace) and the same checks after every request that changes the report:</p>
+<ol>
+<li>Qanvas validates the file and lets the AI fix errors, at most twice. A report that still has errors is not updated.</li>
+<li>Qanvas checks that requested pictures, links, timelines and SVG exist, and lets the AI correct what is missing, at most twice. Anything still missing is listed under <strong>Please check</strong> in the answer. Turn this step off with <strong>Check that requested features exist</strong> under <strong>Settings › AI › Model and performance</strong>.</li>
+<li>Qanvas draws the pages and lets the AI look for clipped text, overlap and poor contrast. Changes made here are validated again. If this step breaks off, the validated edit is kept and the answer says so.</li>
+</ol>
+<p>These steps use extra AI turns, so an edit takes longer than the first answer alone. A question that changes nothing gets no extra turns. The validation needs Node.js; without it, the answer says that the file could not be checked.</p>
 <p>AI-generated changes should still be reviewed visually. Validation proves the document is structurally usable, not that every image, layout choice or factual statement is correct.</p>
 <p>A step-by-step guide for Qanvas AI and Interactive apps is in <a href="./">Qanvas Apps and AI</a>.</p>
 <p><img src="../assets/images/help/ai-panel.png" alt="The Qanvas AI panel next to the canvas with a request and the answer" style="max-width: 940px; width: 100%;"></p>
