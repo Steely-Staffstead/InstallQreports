@@ -1322,7 +1322,7 @@
   <span class="md-ellipsis">
     
   
-    Mini DAX and measures
+    Qanvas formulas and measures
   
 
     
@@ -1350,7 +1350,7 @@
   <span class="md-ellipsis">
     
   
-    Mini SQL
+    Qanvas SQL
   
 
     
@@ -2306,6 +2306,36 @@
 <h2 id="week-51">Drilldown, tooltip pages and a new matrix and table designer<a class="headerlink" href="#week-51" title="Permanent link">&para;</a></h2>
 </div>
 </div>
+<p><strong>New in 12.0.61</strong></p>
+<ul>
+<li><strong>New names: Qanvas formulas and Qanvas SQL</strong> (before: Mini DAX and Mini SQL) on the screen, in messages and in this handbook. Formulas, queries and files you already have work as before. See <a href="../dax-measures/">Qanvas formulas and measures</a> and <a href="../mini-sql/">Qanvas SQL</a>.</li>
+<li><strong>Save while presenting</strong>: <strong>···</strong> in the bar of a presentation has <strong>Save</strong> (Ctrl+S), for everyone who may save the report. A short message shows that it is saved. See <a href="../canvas-presentation/">Presentation mode</a>.</li>
+<li><strong>The whole report is saved from a presentation</strong>: <em>Save as</em>, and <em>Save</em> when you closed the window while presenting, saved the presentation's own copy, and hidden pages were left out of the file.</li>
+<li><strong>Text typed while presenting</strong> counts as an unsaved change at once, so Qanvas asks before the window closes.</li>
+</ul>
+<p><strong>New in 12.0.60</strong></p>
+<ul>
+<li><strong>Pages opened from an app in presentation mode</strong>: when an app opens another page, for example a game from a front page, the page menu follows, and the editor's ruler no longer appears around the page.</li>
+<li><strong>No white title bar while Qanvas starts</strong>: the window opens in the theme's colours from the first moment, with its own buttons to minimize, maximize and close while it loads.</li>
+<li><strong>The window can always be closed</strong>: if the page has crashed or hangs while there are unsaved changes, Qanvas asks whether to close without saving. Before, the window could not be closed, or closed without asking.</li>
+</ul>
+<p><strong>New in 12.0.59</strong></p>
+<ul>
+<li><strong>A filter can limit another filter across linked sources</strong>: when you choose a region in the figures, a company filter on a linked company table lists only the companies in that region. Before, this worked only when both filters used the same source. See <a href="../filters-panel/#let-one-filter-limit-another">Filters panel</a>.</li>
+</ul>
+<p><strong>New in 12.0.58</strong></p>
+<ul>
+<li><strong>Measures give the right answer</strong>: every function is now tested with at least five examples. Fixed: calculations that start with a minus or have a minus after another sign (<code>-2 + 5</code>, <code>2 * -3</code>), <code>RANK</code> in tiles grouped by any column, <code>FORMAT</code> with <code>#,##0</code> and percent, <code>ROUND</code> and <code>ROUNDDOWN</code> with some decimals, weeks in <code>DATEOFFSET</code>, <code>CAST</code> to a date, <code>RIGHT</code> with 0 characters, <code>REVERSE_SIGN</code> and <code>//</code> comments. Amounts that cancel out are zero, so they no longer give huge percentages.</li>
+<li><strong>REMOVEFILTERS and CALCULATE</strong>: <code>REMOVEFILTERS(column)</code> now also removes page, source and tile filters on that column, and a measure stays within the other groups of its tile. Use <code>ALL()</code> for the total of the whole tile. Filters in <code>CALCULATE</code> can use variables, calculations and <code>AND</code>, <code>OR</code> and <code>NOT</code>.</li>
+<li><strong>AND, OR and NOT</strong> also work in <code>IF</code>, <code>SWITCH</code> and other conditions.</li>
+<li><strong>A filter on a column that is not in the data gives a blank result.</strong> Before, the filter was left out without a message and the full total was shown. <strong>Validate</strong> in the Measures window tells which filter it is. See <a href="../dax-measures/">Measures</a>.</li>
+<li><strong>The Measures window calculates like the canvas</strong>: the test matrix and the result under a formula use the same engine as the tiles.</li>
+<li><strong>Matrix</strong>: <strong>Start this level collapsed</strong> decides how each level starts, and data bars on <strong>Detail only</strong> are drawn on the lowest level.</li>
+<li><strong>Text with line breaks</strong> can be read in embedded tables, and the line breaks are kept.</li>
+<li><strong>AI panel</strong>: live activity is part of the chat, and the top of the panel takes less space.</li>
+<li><strong>Presentation mode</strong>: a list of pages that does not fit on the screen scrolls with the mouse wheel.</li>
+<li><strong>The filter button on a tile</strong> follows the colors of the theme.</li>
+</ul>
 <p><strong>New in 12.0.57</strong></p>
 <ul>
 <li><strong>Qanvas no longer hangs while the AI is working</strong>: the way the window is moved with the menu bar could stop the whole program when the AI panel was open. The menu bar looks and works as before.</li>
@@ -2487,7 +2517,7 @@
 <p>Fixed: source query filters apply at once, also through relationships; filters from related sources show on the page; Excel export from the Grid writes numbers as numbers; and rows that Qanvas Apps write while presenting are kept.</p>
 </li>
 <li>
-<p><strong>Local tables</strong>: local tables can be stored in SQLite (now the default), and views are live SQLite views. Choose where a table is kept: in the report file, next to the report, or on this machine. A new <strong>Local tables</strong> window lets you see, change and refresh them, with folders you can create, pick or drag tables onto. Query Workspace shows local tables in collapsible folders with MAN and VIEW badges, can edit a view or SQL table, and tells you whether a query ran in SQLite or MiniSQL. <strong>Edit import</strong> opens a movable, redesigned import window, and a table can be converted between embedded and local from the source menu.</p>
+<p><strong>Local tables</strong>: local tables can be stored in SQLite (now the default), and views are live SQLite views. Choose where a table is kept: in the report file, next to the report, or on this machine. A new <strong>Local tables</strong> window lets you see, change and refresh them, with folders you can create, pick or drag tables onto. Query Workspace shows local tables in collapsible folders with MAN and VIEW badges, can edit a view or SQL table, and tells you whether a query ran in SQLite or Qanvas SQL. <strong>Edit import</strong> opens a movable, redesigned import window, and a table can be converted between embedded and local from the source menu.</p>
 </li>
 <li><strong>Apps</strong> can write to Manual local tables stored on this machine.</li>
 <li><strong>Data profile</strong>: a data quality monitor for a source.</li>
@@ -2722,7 +2752,7 @@
 <li>Refined HTML authoring with a draggable preview/code divider, collapsible guidance and safe source search that highlights the exact match and line without moving the editing caret while a search term is entered. HTML Designer now uses <strong>Apply design</strong> as its single save action.</li>
 <li>Improved App authoring with separate <code>index.html</code>, <code>styles.css</code> and <code>app.js</code> views, safer code formatting, internal code search, resizable preview/code panes, clearer CLI activity and a stronger app-specific AI contract that preserves existing behavior during small changes.</li>
 <li>Added explicit query-column type overrides with detected types, input formats and invalid-value handling. The resolved types now flow into table previews, Measures, calculated columns, relationships and visual field/value handling.</li>
-<li>Expanded calculated columns and MiniDAX with stored output types and fixed formats, stricter type-aware quick creation, date/week helpers, improved previous-year filter context and calculated columns as finished table fields in previews and relationships.</li>
+<li>Expanded calculated columns and Qanvas formulas with stored output types and fixed formats, stricter type-aware quick creation, date/week helpers, improved previous-year filter context and calculated columns as finished table fields in previews and relationships.</li>
 <li>Expanded chart reference lines and bands with consistent navigation, label typography and appearances, line-graph stroke styles, and a larger set of working band patterns and effects.</li>
 <li>Added Qvitris Viewer and Creator modes, saved-source policies, viewer-safe declared App actions, the optional Qvitris experience vocabulary, simplified theme-aware icons and the brighter Aurora Ring application icon.</li>
 <li>Viewer mode now keeps report actions, hyperlinks and internal tile scrolling interactive while object selection and editing remain locked. Saved sources can refresh when the viewer machine can authenticate through an open API, stored connection or SSO.</li>
@@ -2832,11 +2862,11 @@
 <li>Added a secure, user-initiated <strong>Check for updates</strong> flow to Qanvas, Excel and PowerPoint, with release information, confirmation, download progress and a guided installer launch. Enterprise installations never check automatically.</li>
 <li>Added direct Qanvas source relationships with multi-field keys and explicit Dimension or Measure lookup roles. Linked dimension fields can group tables, form matrix axes, and drive chart categories/groups without physically expanding the primary detail table. Source and page filters on a Dimension master propagate to directly linked fact sources. Tables, matrices, charts, and the full Chart Designer can use measures from a linked, pre-aggregated source. The relationship editor reports loaded-data cardinality and requires a unique Dimension key.</li>
 <li>Fixed folder and single-file webpage exports so source relationships remain in the offline snapshot. Exported visuals now calculate linked fields/measures and propagate filters from Dimension master tables in the same way as Presentation mode.</li>
-<li>Fixed native Mini DAX source-field parsing so physical names containing underscores, including <code>accounts_receivable</code>, are aggregated correctly instead of being truncated at the first underscore.</li>
+<li>Fixed native formula source-field parsing so physical names containing underscores, including <code>accounts_receivable</code>, are aggregated correctly instead of being truncated at the first underscore.</li>
 <li>Added measure-driven Report Grid crossfilters. Row and column filters can use <code>{{measure:name}}</code> to resolve a scalar from the effective cell source before filtering the displayed measure; explicit and legacy parameter tokens remain supported.</li>
-<li>Corrected the MiniDAX function reference so <code>CAST</code> target types and <code>DATEPART</code> part names use quoted text, with working numeric-conversion and week-number examples in both native and web Measure workspaces.</li>
+<li>Corrected the function reference so <code>CAST</code> target types and <code>DATEPART</code> part names use quoted text, with working numeric-conversion and week-number examples in both native and web Measure workspaces.</li>
 <li>Added <strong>Find unused</strong> to Measure workspace Tools. It marks measures with neither formula dependants nor references in the current Qanvas document, opens each candidate for review, and deliberately leaves deletion manual; calculated columns are excluded from the cleanup scan.</li>
-<li>Canvas parameters now resolve inside MiniDAX measures during validation, matrix testing, charts, Presentation and webpage output. The Measures function reference lists parameters, and typing <code>{{</code> opens parameter autocomplete.</li>
+<li>Canvas parameters now resolve inside measures during validation, matrix testing, charts, Presentation and webpage output. The Measures function reference lists parameters, and typing <code>{{</code> opens parameter autocomplete.</li>
 <li>Replaced free-text chart format fields with the same preset/custom format selector in both Chart Designer and the chart Properties pane.</li>
 <li>Added Claude Code as a Qanvas AI CLI provider. Codex and Claude sessions are now provider-specific, Qanvas verifies workspace write access before every turn, and the built-in setup guidance distinguishes Windows folder permissions from ChatGPT Work access.</li>
 <li>Report Grid cells now keep text on one clipped line by default so content cannot unexpectedly enlarge rows. Wrapping can be enabled per cell or multi-cell selection, and vertical alignment supports top, middle, or bottom with middle as the default.</li>
@@ -2970,7 +3000,7 @@
 <ul>
 <li>Improved Chart Designer field selection, automatic categories, validation messages, waterfall layouts, scatter behavior, treemaps, doughnuts, Sankey validation, and responsive settings.</li>
 <li>Expanded hierarchical parameters, list formatting and ordering, <code>_control</code> persistence, and shared Excel/Canvas/PowerPoint behavior.</li>
-<li>Added structured connection editing and file-based CSV/text sources for Mini SQL.</li>
+<li>Added structured connection editing and file-based CSV/text sources for Qanvas SQL.</li>
 <li>Simplified legacy Canvas property editors and improved page backgrounds, chart-setting persistence, filters, and PowerPoint help.</li>
 </ul>
 <div class="weekly-change">

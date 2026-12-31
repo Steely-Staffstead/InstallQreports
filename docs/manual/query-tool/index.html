@@ -1473,7 +1473,7 @@
   <span class="md-ellipsis">
     
   
-    Mini DAX and measures
+    Qanvas formulas and measures
   
 
     
@@ -1501,7 +1501,7 @@
   <span class="md-ellipsis">
     
   
-    Mini SQL
+    Qanvas SQL
   
 
     
@@ -2645,7 +2645,7 @@ independently when there are many parameters.</p>
 <p>The <strong>Design</strong> dropdown groups Edit query, Join designer, API designer and Format SQL. <strong>Edit query</strong> turns a supported single-table <code>SELECT</code> into an editable grid. SQL Server tables must have a primary key included in the selected columns; calculated/aliased columns, joins, aggregation, subqueries and write statements are rejected. Local manual tables support plain selected columns, <code>WHERE</code> and <code>ORDER BY</code>; imported tables and generated sources are not editable in this mode. The table context-menu Edit action remains useful for opening a table directly, while Edit query is better when you need a filtered or ordered subset.</p>
 <p>Right-click an editable result column to configure a lookup from another table on the same connection. Choose its ID and name columns, display ID, ID–name or name, and order the list by ID or name. The saved cell value is always the ID. Lookup settings, hidden editable columns, and expanded source tables are remembered by this web workspace on this machine. Lookups load at most 5,000 options. The <strong>Open</strong> menu separates <strong>Open SQL file…</strong> from <strong>Open workspace…</strong> and lists recent items; selecting a recent item opens it directly rather than showing another file picker. After a <code>.sql</code> file has been opened or saved, <strong>Save</strong> quick-saves to that same path; use <strong>Save SQL as…</strong> to choose another file. The query-editor context menu includes Run selected, Run all, Copy to clipboard, Select all and Clear query window. Table context menus are constrained to the available window area so actions remain reachable at the bottom of the table list.</p>
 <p>Date columns use a responsive calendar dialog. It opens at a compact size, can be resized, and changes between one- and two-month layouts as space permits without covering the editable grid controls.</p>
-<p>Mini SQL supports elapsed-day age calculations such as <code>datediff('d', t.date, today()) AS age</code>; quoted interval aliases include <code>d</code>/<code>dd</code>/<code>day</code>. Parameters use <code>{{name}}</code>; inspect Parsed SQL when a numeric column is compared to an unresolved or quoted string token.</p>
+<p>Qanvas SQL supports elapsed-day age calculations such as <code>datediff('d', t.date, today()) AS age</code>; quoted interval aliases include <code>d</code>/<code>dd</code>/<code>day</code>. Parameters use <code>{{name}}</code>; inspect Parsed SQL when a numeric column is compared to an unresolved or quoted string token.</p>
 <h2 id="select-or-configure-a-connection">Select or configure a connection<a class="headerlink" href="#select-or-configure-a-connection" title="Permanent link">&para;</a></h2>
 <p>The <strong>Conn</strong> list controls how the query is interpreted and which tables, columns, functions, and execution engine are available.</p>
 <table>
@@ -2674,7 +2674,7 @@ independently when there are many parameters.</p>
 </tr>
 <tr>
 <td><code>local</code></td>
-<td>Query local JSONL tables, source views and combined sources using Mini SQL.</td>
+<td>Query local JSONL tables, source views and combined sources using Qanvas SQL.</td>
 </tr>
 <tr>
 <td>API</td>
@@ -2682,7 +2682,7 @@ independently when there are many parameters.</p>
 </tr>
 </tbody>
 </table>
-<p>The <code>table</code> connection is a core QReports feature. It runs <a href="../mini-sql/">Mini SQL for Excel tables</a>, including filters, joins, groups, calculations, and parameters directly over workbook tables.</p>
+<p>The <code>table</code> connection is a core QReports feature. It runs <a href="../mini-sql/">Qanvas SQL for Excel tables</a>, including filters, joins, groups, calculations, and parameters directly over workbook tables.</p>
 <p>To add or change a named connection:</p>
 <ol>
 <li>Open <strong>Settings &gt; Connections</strong>.</li>
@@ -2792,7 +2792,7 @@ independently when there are many parameters.</p>
 </tr>
 <tr>
 <td><code>table</code></td>
-<td>QReports' supported MiniSQL/table functions for querying Excel tables.</td>
+<td>QReports' supported Qanvas SQL/table functions for querying Excel tables.</td>
 </tr>
 <tr>
 <td><code>model</code></td>
@@ -2801,7 +2801,7 @@ independently when there are many parameters.</p>
 </tbody>
 </table>
 <p>Do not assume that a function shown for one mode is valid in another. Select the target connection before opening <strong>Function</strong>.</p>
-<p>See <a href="../mini-sql/">Mini SQL for Excel tables</a> for syntax, function groups, examples, the CSV roadmap, and differences from database SQL.</p>
+<p>See <a href="../mini-sql/">Qanvas SQL for Excel tables</a> for syntax, function groups, examples, the CSV roadmap, and differences from database SQL.</p>
 <h2 id="editable-query-mode">Editable query mode<a class="headerlink" href="#editable-query-mode" title="Permanent link">&para;</a></h2>
 <p>Use <strong>Query &gt; Editable query</strong> when the result should be edited and written back to a SQL table.</p>
 <ol>
@@ -2849,7 +2849,7 @@ independently when there are many parameters.</p>
 <p>See the <a href="../api-tool/">API tool</a> for the dedicated API workflow.</p>
 <h2 id="dax-measures">DAX measures<a class="headerlink" href="#dax-measures" title="Permanent link">&para;</a></h2>
 <p>Select <strong>Dax</strong> or <strong>Tools &gt; Define Measures</strong> to manage measures associated with the current query definition. Measures are a separate subject because they can include aggregation behavior, calculated columns, formatting, matrix visibility, and model-specific DAX.</p>
-<p>Continue to <a href="../dax-measures/">Mini DAX and measures</a>.</p>
+<p>Continue to <a href="../dax-measures/">Qanvas formulas and measures</a>.</p>
 <h2 id="power-pivot-menu">Power Pivot menu<a class="headerlink" href="#power-pivot-menu" title="Permanent link">&para;</a></h2>
 <p>The <strong>Power Pivot</strong> menu is relevant primarily when the selected connection is <code>model</code> and the workbook contains a Power Pivot model. Its commands link to Excel's model tools:</p>
 <ul>

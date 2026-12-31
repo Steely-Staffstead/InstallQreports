@@ -27,7 +27,7 @@
     
     
       
-        <title>Mini SQL - Qvitris Documentation</title>
+        <title>Qanvas SQL - Qvitris Documentation</title>
       
     
     
@@ -74,7 +74,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#mini-sql-for-excel-tables" class="md-skip">
+        <a href="#qanvas-sql-for-excel-tables" class="md-skip">
           Skip to content
         </a>
       
@@ -107,7 +107,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Mini SQL
+              Qanvas SQL
             
           </span>
         </div>
@@ -1077,7 +1077,7 @@
   <span class="md-ellipsis">
     
   
-    Mini DAX and measures
+    Qanvas formulas and measures
   
 
     
@@ -1114,7 +1114,7 @@
   <span class="md-ellipsis">
     
   
-    Mini SQL
+    Qanvas SQL
   
 
     
@@ -1132,7 +1132,7 @@
   <span class="md-ellipsis">
     
   
-    Mini SQL
+    Qanvas SQL
   
 
     
@@ -2143,11 +2143,11 @@
 
 
 
-<h1 id="mini-sql-for-excel-tables">Mini SQL for Excel tables<a class="headerlink" href="#mini-sql-for-excel-tables" title="Permanent link">&para;</a></h1>
-<p>Mini SQL is QReports' in-memory query language for Excel tables and delimited files. It provides a familiar SQL-shaped way to filter, join, group, calculate, and sort tabular data without first loading it into an external database.</p>
-<p>Mini SQL is used when <strong>Conn</strong> is set to <code>table</code> and for saved CSV/TEXT file connections. The same engine is also used for published Canvas tables.</p>
+<h1 id="qanvas-sql-for-excel-tables">Qanvas SQL for Excel tables<a class="headerlink" href="#qanvas-sql-for-excel-tables" title="Permanent link">&para;</a></h1>
+<p>Qanvas SQL is QReports' in-memory query language for Excel tables and delimited files. It provides a familiar SQL-shaped way to filter, join, group, calculate, and sort tabular data without first loading it into an external database.</p>
+<p>Qanvas SQL is used when <strong>Conn</strong> is set to <code>table</code> and for saved CSV/TEXT file connections. The same engine is also used for published Canvas tables.</p>
 <p>In Query Web, local manual/imported tables, saved source views and combined sources also use this SQL-shaped workflow. <strong>Update sources</strong> refreshes remote source views before dependent combined sources; manual tables are snapshots and are not refresh candidates.</p>
-<p><img src="../assets/images/help/mini-sql-query-tool.png" alt="Query Workspace running a Mini SQL query on an Excel table" style="max-width: 760px; width: 100%;"></p>
+<p><img src="../assets/images/help/mini-sql-query-tool.png" alt="Query Workspace running a Qanvas SQL query on an Excel table" style="max-width: 760px; width: 100%;"></p>
 <h2 id="first-query">First query<a class="headerlink" href="#first-query" title="Permanent link">&para;</a></h2>
 <p>Assume the workbook contains Excel tables named <code>country</code> and <code>continent</code>:</p>
 <div class="highlight"><pre><span></span><code><span class="k">SELECT</span>
@@ -2163,12 +2163,12 @@
 <li>Open <strong>Query Tool</strong>.</li>
 <li>Select <code>table</code> from <strong>Conn</strong>.</li>
 <li>Select <strong>Table</strong> to list workbook tables.</li>
-<li>Enter the Mini SQL statement.</li>
+<li>Enter the Qanvas SQL statement.</li>
 <li>Select <strong>Run</strong> or press <strong>F5</strong>.</li>
 </ol>
 <p>Table and column names come from Excel table names and headers, not worksheet names or cell addresses.</p>
 <h2 id="supported-statement-shape">Supported statement shape<a class="headerlink" href="#supported-statement-shape" title="Permanent link">&para;</a></h2>
-<p>Mini SQL supports one <code>SELECT</code> statement with the following general shape:</p>
+<p>Qanvas SQL supports one <code>SELECT</code> statement with the following general shape:</p>
 <div class="highlight"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="p">[</span><span class="n">TOP</span><span class="w"> </span><span class="nb">number</span><span class="p">]</span>
 <span class="w">    </span><span class="n">expression</span><span class="w"> </span><span class="p">[</span><span class="k">AS</span><span class="w"> </span><span class="k">alias</span><span class="p">],</span><span class="w"> </span><span class="p">...</span>
 <span class="k">FROM</span><span class="w"> </span><span class="k">table</span><span class="w"> </span><span class="p">[</span><span class="k">alias</span><span class="p">]</span>
@@ -2206,7 +2206,7 @@
 <span class="k">WHERE</span><span class="w"> </span><span class="k">c</span><span class="p">.</span><span class="n">population</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">1000000</span>
 <span class="k">ORDER</span><span class="w"> </span><span class="k">BY</span><span class="w"> </span><span class="k">c</span><span class="p">.</span><span class="n">population</span><span class="w"> </span><span class="k">DESC</span>
 </code></pre></div>
-<p>Join conditions should use column equality or other straightforward comparisons. Mini SQL is intended for table-shaped reporting logic; highly nested database join expressions should remain in the source database.</p>
+<p>Join conditions should use column equality or other straightforward comparisons. Qanvas SQL is intended for table-shaped reporting logic; highly nested database join expressions should remain in the source database.</p>
 <h2 id="filters-and-parameters">Filters and parameters<a class="headerlink" href="#filters-and-parameters" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">country_name</span><span class="p">,</span><span class="w"> </span><span class="k">year</span><span class="p">,</span><span class="w"> </span><span class="n">population</span>
 <span class="k">FROM</span><span class="w"> </span><span class="n">country</span>
@@ -2216,13 +2216,13 @@
 <span class="w">  </span><span class="k">AND</span><span class="w"> </span><span class="n">population</span><span class="w"> </span><span class="k">IS</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span>
 </code></pre></div>
 <p>String literals use single quotes. A single quote inside a value is doubled: <code>'O''Brien'</code>.</p>
-<p>Parameters are resolved before Mini SQL runs:</p>
+<p>Parameters are resolved before Qanvas SQL runs:</p>
 <div class="highlight"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">country_name</span><span class="p">,</span><span class="w"> </span><span class="n">population</span>
 <span class="k">FROM</span><span class="w"> </span><span class="n">country</span>
 <span class="k">WHERE</span><span class="w"> </span><span class="k">year</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="err">{{</span><span class="n">pyear</span><span class="err">}}</span>
 <span class="w">  </span><span class="k">AND</span><span class="w"> </span><span class="err">{{</span><span class="n">continent</span><span class="err">}}</span>
 </code></pre></div>
-<p>If <code>continent</code> produces <code>continent IN ('Europe','Asia')</code>, the parsed statement is valid Mini SQL. Use <strong>Query &gt; Parse query</strong> to inspect the exact result.</p>
+<p>If <code>continent</code> produces <code>continent IN ('Europe','Asia')</code>, the parsed statement is valid Qanvas SQL. Use <strong>Query &gt; Parse query</strong> to inspect the exact result.</p>
 <h2 id="aggregate-functions">Aggregate functions<a class="headerlink" href="#aggregate-functions" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2464,9 +2464,9 @@
 </tr>
 </tbody>
 </table>
-<p><code>DATEPART(week,date)</code> and <code>WEEK(date)</code> use Sunday-first weeks with January 1 in week 1. <code>DATEPART(weekday,date)</code> returns Sunday = 1 through Saturday = 7. MiniSQL does not support <code>SET DATEFIRST</code>. Use <code>DATEPART(iso_week,date)</code> for Monday-first ISO week numbering. This replaces the previous Monday/first-four-day behavior of <code>DATEPART(week,...)</code>.</p>
+<p><code>DATEPART(week,date)</code> and <code>WEEK(date)</code> use Sunday-first weeks with January 1 in week 1. <code>DATEPART(weekday,date)</code> returns Sunday = 1 through Saturday = 7. Qanvas SQL does not support <code>SET DATEFIRST</code>. Use <code>DATEPART(iso_week,date)</code> for Monday-first ISO week numbering. This replaces the previous Monday/first-four-day behavior of <code>DATEPART(week,...)</code>.</p>
 <p><code>DATEDIFF</code> counts boundaries: from 23:59:59 to midnight is 1 day, 1 hour, 1 minute and 1 second. Week differences count Sunday boundaries. Year, quarter and month differences count calendar boundaries, not complete elapsed periods. Results are signed 32-bit integers; overflow is an error. This replaces the previous elapsed-time day/hour/minute/second calculation. <code>DATEADD(weekday,...)</code> adds calendar days, not working days. This follows <a href="https://learn.microsoft.com/en-us/sql/t-sql/functions/datediff-transact-sql">SQL Server boundary semantics</a>.</p>
-<p>Compatibility aliases <code>y</code> (year), <code>h</code> (hour), <code>wd</code>/<code>w</code> (weekday) are retained. Unlike SQL Server's <code>y</code>, MiniSQL's legacy <code>y</code> means year; use <code>dy</code> or <code>dayofyear</code> for day of year. NULL arguments return NULL. Dates, date strings and numeric Excel serial dates are supported. <code>MONTH(date)</code> returns 1-12.</p>
+<p>Compatibility aliases <code>y</code> (year), <code>h</code> (hour), <code>wd</code>/<code>w</code> (weekday) are retained. Unlike SQL Server's <code>y</code>, Qanvas SQL's legacy <code>y</code> means year; use <code>dy</code> or <code>dayofyear</code> for day of year. NULL arguments return NULL. Dates, date strings and numeric Excel serial dates are supported. <code>MONTH(date)</code> returns 1-12.</p>
 <p><code>FORMAT(value,'pattern')</code> uses system culture and .NET numeric/date patterns. Prefer <code>yyyy-MM</code> for year/month. Excel-style lowercase month tokens are also accepted in date-only patterns: <code>FORMAT(t.date,'yyyy-mm')</code> returns, for example, <code>2026-09</code>. In a time pattern such as <code>yyyy-MM-dd HH:mm</code>, uppercase <code>MM</code> means month and lowercase <code>mm</code> means minutes. The query option to disable FORMAT returns the original value instead of text.</p>
 <div class="highlight"><pre><span></span><code><span class="k">SELECT</span>
 <span class="w">    </span><span class="n">invoice_date</span><span class="p">,</span>
@@ -2537,10 +2537,10 @@
 </tr>
 </tbody>
 </table>
-<p>Supported <code>CAST</code> targets include integer, long, double, decimal, text, date, datetime, and Boolean aliases. Mini SQL uses <code>CAST(value, 'INT')</code>, not SQL Server's <code>CAST(value AS INT)</code> syntax.</p>
-<p><code>CONVERT</code> may appear in function-help metadata in some builds, but the Mini SQL evaluator currently implements <code>CAST</code>. Prefer <code>CAST</code> for portable QReports definitions.</p>
+<p>Supported <code>CAST</code> targets include integer, long, double, decimal, text, date, datetime, and Boolean aliases. Qanvas SQL uses <code>CAST(value, 'INT')</code>, not SQL Server's <code>CAST(value AS INT)</code> syntax.</p>
+<p><code>CONVERT</code> may appear in function-help metadata in some builds, but the Qanvas SQL evaluator currently implements <code>CAST</code>. Prefer <code>CAST</code> for portable QReports definitions.</p>
 <h2 id="differences-from-database-sql">Differences from database SQL<a class="headerlink" href="#differences-from-database-sql" title="Permanent link">&para;</a></h2>
-<p>Mini SQL deliberately does not try to be a full database server:</p>
+<p>Qanvas SQL deliberately does not try to be a full database server:</p>
 <ul>
 <li>it operates on in-memory table data and has no database indexes or query optimizer;</li>
 <li>it supports one <code>SELECT</code>, not <code>INSERT</code>, <code>UPDATE</code>, <code>DELETE</code>, <code>MERGE</code>, or stored procedures;</li>
@@ -2552,10 +2552,10 @@
 <li>culture can affect text-to-number, date parsing, and <code>FORMAT</code> output;</li>
 <li>database permissions, transactions, indexes, and execution plans do not apply.</li>
 </ul>
-<p>Use Mini SQL when the source is already in Excel and the transformation is report-sized. Use a named database connection when the source is large, the SQL is complex, or filtering and aggregation should happen on the server.</p>
+<p>Use Qanvas SQL when the source is already in Excel and the transformation is report-sized. Use a named database connection when the source is large, the SQL is complex, or filtering and aggregation should happen on the server.</p>
 <h2 id="performance-and-limits">Performance and limits<a class="headerlink" href="#performance-and-limits" title="Permanent link">&para;</a></h2>
-<p>MiniSQL keeps the native types of source columns in simple projections and joins. A single-table query reads the original table without making an alias copy. For a simple <code>SELECT TOP n</code> without sorting, grouping, or <code>DISTINCT</code>, it stops producing rows when it reaches <code>n</code>. <code>SUM</code>, <code>AVG</code>, <code>MIN</code>, and <code>MAX</code> return NULL when a group has no non-null values; <code>COUNT</code> returns zero. NULL join keys do not match each other.</p>
-<p>Open <strong>Settings → MiniSQL limits</strong> to set maximum rows per source, maximum intermediate rows, maximum result rows, and a query timeout in seconds. A value of <code>0</code> disables each limit, which is the default for existing installations. These limits apply to local MiniSQL execution, not to queries executed by SQL Server. The source-row limit is checked after a source is loaded, so it does not prevent an oversized JSON file from being read into memory first. Timeouts are cooperative checks during MiniSQL execution, not a cancellation of source loading. Stage timings are written to the application log.</p>
+<p>Qanvas SQL keeps the native types of source columns in simple projections and joins. A single-table query reads the original table without making an alias copy. For a simple <code>SELECT TOP n</code> without sorting, grouping, or <code>DISTINCT</code>, it stops producing rows when it reaches <code>n</code>. <code>SUM</code>, <code>AVG</code>, <code>MIN</code>, and <code>MAX</code> return NULL when a group has no non-null values; <code>COUNT</code> returns zero. NULL join keys do not match each other.</p>
+<p>Open <strong>Settings → Qanvas SQL limits</strong> to set maximum rows per source, maximum intermediate rows, maximum result rows, and a query timeout in seconds. A value of <code>0</code> disables each limit, which is the default for existing installations. These limits apply to local Qanvas SQL execution, not to queries executed by SQL Server. The source-row limit is checked after a source is loaded, so it does not prevent an oversized JSON file from being read into memory first. Timeouts are cooperative checks during Qanvas SQL execution, not a cancellation of source loading. Stage timings are written to the application log.</p>
 <p>Developers can run <code>tests/mini-sql-performance.ps1</code> to compare 10k, 100k, 250k, 500k, and 1m-row synthetic tables. Those results measure in-memory execution and synthetic table construction separately; they are not a JSON-file loading benchmark.</p>
 <h2 id="csv-and-delimited-text-files">CSV and delimited text files<a class="headerlink" href="#csv-and-delimited-text-files" title="Permanent link">&para;</a></h2>
 <p>Create a <code>CSV</code> or <code>TEXT</code> connection in Connection Manager and select the source file. Configure separator, whether the first row contains headers, and encoding. Quoted fields are supported.</p>
@@ -2565,8 +2565,8 @@
 <span class="k">GROUP</span><span class="w"> </span><span class="k">BY</span><span class="w"> </span><span class="n">region</span>
 <span class="k">ORDER</span><span class="w"> </span><span class="k">BY</span><span class="w"> </span><span class="n">amount</span><span class="w"> </span><span class="k">DESC</span>
 </code></pre></div>
-<p>Delimited values are initially read as text. Use the Mini SQL conversion functions when numeric or date interpretation is required, and verify separators/encoding if the preview produces an unexpected number of columns.</p>
-<p>CSV/TXT, Excel and web imports can store a source comment and replayable preparation steps such as renamed/removed columns, data types and removed source rows. Reopening the local source restores the original location and reapplies the remaining steps. This preparation is separate from the Mini SQL query that consumes the finished local table.</p>
+<p>Delimited values are initially read as text. Use the Qanvas SQL conversion functions when numeric or date interpretation is required, and verify separators/encoding if the preview produces an unexpected number of columns.</p>
+<p>CSV/TXT, Excel and web imports can store a source comment and replayable preparation steps such as renamed/removed columns, data types and removed source rows. Reopening the local source restores the original location and reapplies the remaining steps. This preparation is separate from the Qanvas SQL query that consumes the finished local table.</p>
 <p>Return to the <a href="../query-tool/">Query Tool guide</a>.</p>
 
 
@@ -2605,7 +2605,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../dax-measures/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Mini DAX and measures">
+          <a href="../dax-measures/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Qanvas formulas and measures">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2615,7 +2615,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Mini DAX and measures
+                Qanvas formulas and measures
               </div>
             </div>
           </a>

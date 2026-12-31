@@ -27,7 +27,7 @@
     
     
       
-        <title>Mini DAX and measures - Qvitris Documentation</title>
+        <title>Qanvas formulas and measures - Qvitris Documentation</title>
       
     
     
@@ -74,7 +74,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#mini-dax-and-measures" class="md-skip">
+        <a href="#qanvas-formulas-and-measures" class="md-skip">
           Skip to content
         </a>
       
@@ -107,7 +107,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Mini DAX and measures
+              Qanvas formulas and measures
             
           </span>
         </div>
@@ -1086,7 +1086,7 @@
   <span class="md-ellipsis">
     
   
-    Mini DAX and measures
+    Qanvas formulas and measures
   
 
     
@@ -1104,7 +1104,7 @@
   <span class="md-ellipsis">
     
   
-    Mini DAX and measures
+    Qanvas formulas and measures
   
 
     
@@ -1323,7 +1323,7 @@
   <span class="md-ellipsis">
     
   
-    Mini SQL
+    Qanvas SQL
   
 
     
@@ -2243,17 +2243,17 @@
 
 
 
-<h1 id="mini-dax-and-measures">Mini DAX and measures<a class="headerlink" href="#mini-dax-and-measures" title="Permanent link">&para;</a></h1>
-<p>Mini DAX is QReports' focused expression engine for measures and calculated columns. The <strong>Measures</strong> ribbon command and the Canvas <strong>Measures</strong> command open the WebView Measure workspace. It is used by matrices, charts, Canvas visuals, and QReports table output. It is not the same thing as sending a full DAX query to the Excel Power Pivot model.</p>
+<h1 id="qanvas-formulas-and-measures">Qanvas formulas and measures<a class="headerlink" href="#qanvas-formulas-and-measures" title="Permanent link">&para;</a></h1>
+<p>Qanvas formulas are QReports' own focused expression engine for measures and calculated columns. The <strong>Measures</strong> ribbon command and the Canvas <strong>Measures</strong> command open the WebView Measure workspace. The formulas are used by matrices, charts, Canvas visuals, and QReports table output. This is not the same thing as sending a full DAX query to the Excel Power Pivot model.</p>
 <p>The workspace places source Fields on the left, saved measures/calculated columns beside them, and the name, expandable expression editor, validation status, matrix wells, and result preview in the main area. The two list panes and matrix result can be resized or collapsed. <strong>Load data</strong> runs the source query with its current QReports parameters; measures remain editable before data is loaded.</p>
 <p>The expression editor provides syntax highlighting, autocomplete, keyboard indentation and a function helper, with a docked, searchable and resizable function reference. Choosing a helper function inserts its syntax at the cursor. Drag fields into Rows, at most one Columns field, and Values to test the calculation as a crosstab. Number formats and matrix visibility are saved with each measure. The workspace follows the selected QReports application theme.</p>
-<p>The <strong>Code / AI</strong> workbench is grounded in the same MiniDAX function catalog shown by the editor rather than the larger Microsoft DAX language. It receives the selected item, typed source fields, existing measures and parameters, and generated drafts are checked by the native MiniDAX validator before they can be applied. The shared <code>measures.md</code> file remains available for organization-specific naming and business conventions; it does not replace the engine contract.</p>
+<p>The <strong>Code / AI</strong> workbench is grounded in the same function catalog shown by the editor rather than the larger Microsoft DAX language. It receives the selected item, typed source fields, existing measures and parameters, and generated drafts are checked by the native formula validator before they can be applied. The shared <code>measures.md</code> file remains available for organization-specific naming and business conventions; it does not replace the engine contract.</p>
 <p>Use brackets around field or measure names containing spaces, periods, or other punctuation. Autocomplete adds the brackets automatically when needed:</p>
 <div class="highlight"><pre><span></span><code><span class="nf">YEAR</span><span class="p">([</span>player.birthdate])
 <span class="nf">DATEDIFF</span><span class="p">(</span><span class="na">[Player birth date]</span><span class="p">,</span><span class="w"> </span><span class="nf">TODAY</span><span class="p">(),</span><span class="w"> </span><span class="nf">YEAR</span><span class="p">)</span>
 </code></pre></div>
-<p>When the Query Web connection is <code>model</code>, it can run normal model queries. The formulas on this page are the smaller Mini DAX formulas managed in Measure workspace.</p>
-<p><img src="../assets/images/help/mini-dax-editor.png" alt="The Measures workspace with fields, the measure list and a Mini DAX expression" style="max-width: 760px; width: 100%;"></p>
+<p>When the Query Web connection is <code>model</code>, it can run normal model queries. The formulas on this page are the smaller Qanvas formulas managed in Measure workspace.</p>
+<p><img src="../assets/images/help/mini-dax-editor.png" alt="The Measures workspace with fields, the measure list and a Qanvas formula" style="max-width: 760px; width: 100%;"></p>
 <h2 id="manage-rename-and-audit-measures">Manage, rename, and audit measures<a class="headerlink" href="#manage-rename-and-audit-measures" title="Permanent link">&para;</a></h2>
 <p>The header keeps the common actions visible: <strong>New</strong>, <strong>Rename</strong>, <strong>Functions</strong>, <strong>Validate</strong>, <strong>Save</strong>, <strong>Delete</strong>, and <strong>Return measures</strong>. Open <strong>New</strong> and choose <strong>Measure</strong> for a filter-context result or <strong>Calculated column</strong> for one result per source row. Less-frequent commands—<strong>Insert color value</strong>, <strong>Duplicate</strong>, <strong>Audit all</strong>, <strong>Find unused</strong>, and <strong>Load data</strong>—are grouped under <strong>Tools</strong>. Measures can be organized into folders and subfolders.</p>
 <p>Use <strong>Tools &gt; Insert color value</strong> to choose a theme role or a fixed manual color, preview it, and insert the quoted value at the current expression selection. Theme values such as <code>"theme:accent"</code> adapt with the Qanvas theme; a hex value such as <code>"#4f6ee8"</code> remains fixed. To create a reusable conditional-formatting color measure, right-click a source field and choose <strong>fields_pickcolor · Color switch</strong>. The generated text measure reads the field with <code>FIRST</code>, defines editable color variables, and returns the appropriate theme role or hex value through <code>SWITCH(TRUE(), ...)</code>.</p>
@@ -2291,13 +2291,13 @@
 <p>The editor stores the output name separately from the formula. For a measure named <code>Margin</code>, enter:</p>
 <div class="highlight"><pre><span></span><code><span class="nf">DIVIDE</span><span class="p">(</span><span class="nf">SUM</span><span class="p">(</span>Profit), SUM(Revenue))
 </code></pre></div>
-<p>Mini DAX supports arithmetic, comparisons, <code>AND</code>, <code>OR</code>, variables, and comments:</p>
+<p>Qanvas formulas support arithmetic, comparisons, <code>AND</code>, <code>OR</code>, variables, and comments:</p>
 <div class="highlight"><pre><span></span><code><span class="nb">VAR</span><span class="w"> </span>_revenue = SUM(Revenue)
 <span class="nb">VAR</span><span class="w"> </span>_profit = SUM(Profit)
 <span class="nb">RETURN</span>
 <span class="w">    </span><span class="nf">IF</span><span class="p">(</span>_revenue = 0, BLANK(), DIVIDE(_profit, _revenue))
 </code></pre></div>
-<p>Comments begin with <code>//</code>. Names are matched without case sensitivity. Use <strong>Ctrl+Space</strong> or begin typing to display available names.</p>
+<p>Comments begin with <code>//</code> and run to the end of the line. Names are matched without case sensitivity. Use <strong>Ctrl+Space</strong> or begin typing to display available names.</p>
 <h2 id="aggregate-functions">Aggregate functions<a class="headerlink" href="#aggregate-functions" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2444,6 +2444,21 @@
 <td><code>FALSE()</code></td>
 <td>Logical false.</td>
 </tr>
+<tr>
+<td><code>AND</code></td>
+<td><code>a AND b</code>, <code>a &amp;&amp; b</code>, <code>AND(a, b)</code></td>
+<td>True when every condition is true.</td>
+</tr>
+<tr>
+<td><code>OR</code></td>
+<td><code>a OR b</code>, <code>a &#124;&#124; b</code>, <code>OR(a, b)</code></td>
+<td>True when at least one condition is true.</td>
+</tr>
+<tr>
+<td><code>NOT</code></td>
+<td><code>NOT a</code>, <code>NOT(a)</code></td>
+<td>Turns a condition around.</td>
+</tr>
 </tbody>
 </table>
 <div class="highlight"><pre><span></span><code><span class="nf">SWITCH</span><span class="p">(</span>
@@ -2506,7 +2521,8 @@
 </tbody>
 </table>
 <p><code>MID</code> uses a one-based start. The <code>&amp;</code> operator can also concatenate text.
-<code>CAST</code> target types are quoted strings: <code>"DATE"</code>, <code>"DATETIME"</code>, <code>"TEXT"</code>, <code>"INTEGER"</code>, <code>"NUMBER"</code>, or <code>"BOOLEAN"</code>.</p>
+<code>FORMAT</code> takes <code>N0</code>, <code>N2</code>, <code>F1</code> or <code>P1</code> for numbers, or a pattern such as <code>"#,##0"</code>, <code>"#,##0.00"</code>, <code>"0.0%"</code> or <code>"0 kr"</code>. The decimal sign and thousands separator follow the computer's language: 1234.5 with <code>"#,##0.00"</code> is <code>1 234,50</code> in Norwegian. Dates use for example <code>"dd.MM.yyyy"</code>.</p>
+<p><code>CAST</code> target types are quoted strings: <code>"DATE"</code>, <code>"DATETIME"</code>, <code>"TEXT"</code>, <code>"INTEGER"</code>, <code>"NUMBER"</code>, or <code>"BOOLEAN"</code>.</p>
 <div class="highlight"><pre><span></span><code>CAST(_month, "INTEGER")
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="nf">CONCATENATE</span><span class="p">(</span><span class="nf">UPPER</span><span class="p">(</span>Region), " - ", FORMAT(SUM(Sales), "#,##0"))
@@ -2583,6 +2599,12 @@
 <p><code>CALCULATE</code> reevaluates a supported aggregate after changing simple column filters:</p>
 <div class="highlight"><pre><span></span><code><span class="nf">CALCULATE</span><span class="p">(</span><span class="nf">SUM</span><span class="p">(</span>Cost), Year = 2025)
 </code></pre></div>
+<p>A filter compares a column with a value, a variable, a calculation or another column. Separate filters with a comma, or combine conditions with <code>AND</code>, <code>OR</code> and <code>NOT</code> (see <a href="#logical-functions">Logical functions</a>):</p>
+<div class="highlight"><pre><span></span><code><span class="nb">VAR</span><span class="w"> </span>_to = MAX(Period)
+<span class="nb">VAR</span><span class="w"> </span>_from = _to - 11
+<span class="nb">RETURN</span><span class="w"> </span><span class="nf">CALCULATE</span><span class="p">(</span><span class="nf">SUM</span><span class="p">(</span>Cost), REMOVEFILTERS(Period), Period &gt;= _from AND Period &lt;= _to)
+</code></pre></div>
+<p>Totals in a filter, such as <code>MAX(Year) - 1</code>, are worked out before the filters are changed. Put text in quotes; a word without quotes is read as text only when it is not a variable, and not a measure or column (unless the filtered column contains that word). <code>IN</code> is not supported: use <code>OR</code>. A filter that names an unknown column gives a blank result, and <strong>Validate</strong> tells which filter it is.</p>
 <p>Use <code>REMOVEFILTERS</code> or <code>ALL</code> inside <code>CALCULATE</code> to remove selected dimension filters:</p>
 <div class="highlight"><pre><span></span><code><span class="nb">VAR</span><span class="w"> </span>_currentYear = MAX(Year)
 <span class="nb">RETURN</span>
@@ -2593,6 +2615,7 @@
 <span class="w">    </span><span class="p">)</span>
 </code></pre></div>
 <p>Here, <code>ALL(column)</code> and <code>REMOVEFILTERS(column)</code> only remove that column's current filter inside <code>CALCULATE</code>; they do not return general-purpose DAX table expressions.</p>
+<p>This includes filters set on the canvas: page, source and tile filters, filters from a linked source, and a selection in another tile. List every column that can carry the filter, for example both <code>company_name</code> and <code>company_id</code>. Filters on other columns still apply. <code>ALL()</code> without a column gives the rows of the tile as they are filtered now. In a tile with groups, such as a matrix, table or chart, the measure stays within its other groups: <code>REMOVEFILTERS(Year)</code> in a matrix by company gives the other year for the same company. Use <code>ALL()</code> for the total of the whole tile.</p>
 <h2 id="parameters-in-formulas">Parameters in formulas<a class="headerlink" href="#parameters-in-formulas" title="Permanent link">&para;</a></h2>
 <p>QReports patches parameter tokens before compiling a formula:</p>
 <div class="highlight"><pre><span></span><code><span class="nf">CALCULATE</span><span class="p">(</span>
@@ -2620,20 +2643,20 @@
 <div class="highlight"><pre><span></span><code><span class="nf">IF</span><span class="p">(</span>Amount &lt; 0, "Credit", "Debit")
 </code></pre></div>
 <h2 id="differences-from-full-dax">Differences from full DAX<a class="headerlink" href="#differences-from-full-dax" title="Permanent link">&para;</a></h2>
-<p>Mini DAX is intentionally smaller than Microsoft DAX:</p>
+<p>Qanvas formulas are written much like DAX, but are a smaller language of their own. Qanvas and QReports are not affiliated with or endorsed by Microsoft.</p>
 <ul>
-<li>it evaluates QReports visual data, not a single canvas-wide semantic model; Qanvas tables, matrices, and charts can resolve a measure from a directly linked source, while dimension relationships expose linked fields to table groups, matrix axes, and chart categories/groups;</li>
-<li>it is an expression engine, not the DAX query language—<code>EVALUATE</code> and <code>DEFINE</code> belong to model mode;</li>
+<li>they evaluate QReports visual data, not a single canvas-wide semantic model; Qanvas tables, matrices, and charts can resolve a measure from a directly linked source, while dimension relationships expose linked fields to table groups, matrix axes, and chart categories/groups;</li>
+<li>they are expressions, not the DAX query language—<code>EVALUATE</code> and <code>DEFINE</code> belong to model mode;</li>
 <li>iterator and table functions such as <code>SUMX</code>, <code>FILTER</code>, <code>ADDCOLUMNS</code>, <code>SUMMARIZE</code>, and <code>RELATED</code> are not implemented;</li>
 <li>there is no transitive relationship propagation, general-purpose cross-source DAX, or Power Pivot storage engine;</li>
-<li><code>CALCULATE</code> supports focused column comparisons plus <code>ALL</code>/<code>REMOVEFILTERS</code>, not every DAX filter expression;</li>
+<li><code>CALCULATE</code> supports column comparisons, <code>AND</code>/<code>OR</code>/<code>NOT</code> and <code>ALL</code>/<code>REMOVEFILTERS</code>, not every DAX filter expression;</li>
 <li>time-intelligence functions such as <code>SAMEPERIODLASTYEAR</code>, <code>DATESYTD</code>, and DAX <code>DATEADD</code> are not included; use <code>DATEOFFSET</code> and explicit filters;</li>
-<li><code>RANK</code> is a QReports post-aggregation operation, not <code>RANKX</code>;</li>
+<li><code>RANK</code> ranks a cell against the other cells of the same tile, one for each combination of the columns it is grouped by; it is not <code>RANKX</code>;</li>
 <li>blanks use an internal representation and may render as empty output;</li>
 <li>number, week, and date formatting can depend on the current Windows culture.</li>
 </ul>
 <p>Use a Qanvas source relationship when a matrix only needs a prepared measure from another source at a shared grain such as Company + Period. If a formula requires arbitrary model relationships, iterators, or advanced time intelligence, use a real Power Pivot measure instead. Query Tool's <strong>Power Pivot</strong> menu links to Excel's model tools.</p>
-<p>Physical source columns retain their exact names, including underscores. Names such as <code>accounts_receivable</code>, <code>work_in_progress</code>, and <code>budget_revenue</code> are valid Mini DAX field references; only recognized terminal aggregate aliases such as <code>_avg</code>, <code>_min</code>, and <code>_max</code> are reduced to their base field by legacy matrix mapping.</p>
+<p>Physical source columns retain their exact names, including underscores. Names such as <code>accounts_receivable</code>, <code>work_in_progress</code>, and <code>budget_revenue</code> are valid field references; only recognized terminal aggregate aliases such as <code>_avg</code>, <code>_min</code>, and <code>_max</code> are reduced to their base field by legacy matrix mapping.</p>
 <p>Return to the <a href="../query-tool/#dax-measures">Query Tool guide</a>.</p>
 
 
@@ -2689,13 +2712,13 @@
         
         
           
-          <a href="../mini-sql/" class="md-footer__link md-footer__link--next" aria-label="Next: Mini SQL">
+          <a href="../mini-sql/" class="md-footer__link md-footer__link--next" aria-label="Next: Qanvas SQL">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Mini SQL
+                Qanvas SQL
               </div>
             </div>
             <div class="md-footer__button md-icon">
