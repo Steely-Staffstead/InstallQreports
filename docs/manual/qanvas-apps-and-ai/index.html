@@ -1032,6 +1032,28 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#edit-the-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Edit the code yourself
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#undo-and-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Undo and history
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#what-an-app-may-do" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2013,6 +2035,28 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#edit-the-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Edit the code yourself
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#undo-and-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Undo and history
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#what-an-app-may-do" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2135,9 +2179,11 @@ walks a reader through a process.</p>
 <li>Under <strong>App data sources</strong> in Properties, tick the sources the app may read.</li>
 </ol>
 <h3 id="design-the-app-with-ai">Design the app with AI<a class="headerlink" href="#design-the-app-with-ai" title="Permanent link">&para;</a></h3>
-<p>The App designer has the <strong>Live preview</strong> on the left and <strong>Design with AI</strong> on
-the right.</p>
-<p><img alt="The App designer: live preview and Design with AI" src="../assets/images/help/app-designer.png" /></p>
+<p>The App designer has the code on the left, the <strong>Live preview</strong> in the middle and
+<strong>Design with AI</strong> on the right. Hide the code or the AI panel with <strong>Code</strong> and
+<strong>AI</strong> at the top, and drag the lines between them to change the width. Qanvas
+remembers your choice.</p>
+<p><img alt="The App designer: code, live preview and Design with AI" src="../assets/images/help/app-designer.png" /></p>
 <ol>
 <li>Write what the app should do under <strong>Describe changes to the app</strong>, for
    example <em>Rank the regions by sales, with bars, largest first</em>.</li>
@@ -2152,9 +2198,42 @@ the right.</p>
 </ol>
 <p>You can paste a screenshot or drop images and files into the request, for
 example a sketch of the layout you want.</p>
+<h3 id="edit-the-code">Edit the code yourself<a class="headerlink" href="#edit-the-code" title="Permanent link">&para;</a></h3>
+<p>You don't need to read this to make apps with AI. The same code pane is used in
+the App designer and in the <a href="../canvas-graphics/">HTML designer</a>.</p>
+<ul>
+<li><strong>Suggestions</strong>: type <code>qanvas.</code> to see what an app can do, or start a text with
+  <code>"</code> to get your own fields, measures and parameters. <strong>Ctrl+Space</strong> opens the
+  suggestions at any time.</li>
+<li><strong>Keys</strong>: Tab and Shift+Tab indent, Ctrl+/ turns lines into comments, Ctrl+F
+  finds text in all the files, and Shift+Alt+F formats the code. Ctrl+M lets the
+  Tab key move to the next button.</li>
+<li><strong>Console</strong>: errors and <code>console.log</code> from the preview, with the file and line.
+  Click a message to go to the line.</li>
+<li><strong>Data</strong>: the fields, measures and parameters the tile gets, with the first 20
+  rows. Click a name to put it in the code.</li>
+<li><strong>Help and examples</strong>: short examples and the full list of functions.</li>
+<li><strong>Tile size</strong>: the preview has the size the app has in the report. Click the
+  size to use the whole pane instead.</li>
+</ul>
+<p>If the code has an error when you click <strong>Apply</strong>, Qanvas asks first. <strong>Go to the
+error</strong> takes you to the line, and <strong>Apply anyway</strong> saves it as it is.</p>
+<h3 id="undo-and-history">Undo and history<a class="headerlink" href="#undo-and-history" title="Permanent link">&para;</a></h3>
+<p><strong>Ctrl+Z</strong> takes back what you typed, a paste, <strong>Format</strong> and changes from the AI,
+one step at a time in each file.</p>
+<p><strong>History</strong> lists the versions from this session: when you opened the designer,
+before and after each AI change, your own edits and each <strong>Apply</strong>. Choose a
+version to see which lines differ from the current draft, and click <strong>Restore
+this version</strong> to get it back. Ctrl+Z takes back a restore too.</p>
+<div class="admonition note">
+<p class="admonition-title">The history is not saved</p>
+<p>The versions are kept until you close Qanvas. They are never saved in the
+report, so readers don't get old code.</p>
+</div>
 <h3 id="what-an-app-may-do">What an app may do<a class="headerlink" href="#what-an-app-may-do" title="Permanent link">&para;</a></h3>
 <p>An app runs in a closed sandbox. It can't reach the internet, your files or
-other programs on its own. Everything else must be allowed in <strong>Advanced
+other programs on its own. An ordinary link to a web page is stopped with a
+message; use an approved address and <code>qanvas.navigation.openExternal</code>. Everything else must be allowed in <strong>Advanced
 settings › Permissions</strong>, one thing at a time:</p>
 <table>
 <thead>
@@ -2220,6 +2299,7 @@ change it.</p>
 <li><strong>External workspace</strong> creates a folder that an external ChatGPT Work task can monitor. Requests and activity are exchanged through that workspace; keep the external task active while it is processing.</li>
 <li><strong>Manual upload</strong> creates a support pack for an AI chat when no automated CLI/workspace connection is used.</li>
 </ul>
+<p>With <strong>Save valid AI changes directly to the Qanvas file</strong> turned on, the finished result comes into the open report by itself, with a recovery backup and an Undo step. Refreshing sources, using apps and saving while the AI works do not stop this, and the newest data is kept. If you changed the report yourself after sending the request, the panel shows <strong>AI changes are ready</strong> with an <strong>Apply now</strong> button instead: it replaces your changes with the AI version, and Undo brings yours back. During a presentation, the result waits until the presentation ends.</p>
 <p>Requests can include pasted screenshots and uploaded files. Attachments are copied into the AI workspace and referenced by the queued request. The conversation, request queue and live activity/status area are independently scrollable and resizable; automatic scrolling pauses when reviewing older messages. The panel can float or dock as a real resizable side pane that reduces the available Canvas area instead of covering it. Its colors follow the application theme, independently of the theme stored in the open report.</p>
 <p>The workspace has a diagnostic log, <code>AI_TRACE.jsonl</code>. It lists what the AI did, but not the contents of the files it read, so it stays small. To find an error you can turn on <strong>Full AI trace</strong> under <strong>Settings › AI › Setup and troubleshooting</strong>; the log then holds everything the AI reads, also the data in the report, and can grow by many MB per request. The log starts again with each request.</p>
 <p>While Codex or Claude Code is processing a CLI request, press <strong>Ctrl+Enter</strong> to steer the active turn with new information. A queued request also has <strong>Steer</strong>, which moves that complete request into the running session immediately instead of waiting for the current turn to finish. Steering preserves the provider session and resumes the interrupted work before the remaining queue.</p>

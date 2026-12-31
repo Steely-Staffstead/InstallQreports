@@ -2306,6 +2306,41 @@
 <h2 id="week-51">Drilldown, tooltip pages and a new matrix and table designer<a class="headerlink" href="#week-51" title="Permanent link">&para;</a></h2>
 </div>
 </div>
+<p><strong>New in 12.0.63</strong></p>
+<ul>
+<li><strong>Alignment in cards works</strong>: <em>Left</em> and <em>Right</em> under <strong>Card settings → Number &amp; text</strong> had no effect on a value on one line; it was always in the middle. Cards already set to left or right now move to that side.</li>
+<li><strong>Row lines and column lines in tables and matrices</strong> can be turned on and off separately, with two buttons next to <em>Grid</em> under <strong>Appearance</strong> and on the ribbon. They include headings and totals. They replace <em>Show cell grid</em>; existing reports look the same until you choose.</li>
+<li><strong>The marks for changing a column width</strong> in table headings show only when the pointer is over the headings, so they no longer look like column lines.</li>
+<li><strong>No light line around a tile without a border</strong>: when <em>Show border</em> was off, a chart with a light background color got a thin white line around it on a dark theme.</li>
+<li><strong>Document JSON is now a popup</strong>: choose <strong>Show document JSON…</strong> at the bottom of the Properties pane. When the old text field was open, Qanvas could use several gigabytes of memory and freeze at every change. The text is now made only when you open the popup, without long row lists and pictures. They are kept when you choose <strong>Apply</strong>.</li>
+<li><strong>A page filter reaches tiles on a linked source</strong>: when the filter column only repeats a field of the linked source, such as <code>RELATED(company[groupname])</code>, cards, tables and charts on that source follow the filter too. A KPI tile that lists the companies now shows those in the chosen region.</li>
+<li><strong>App and HTML tiles are fully closed off from the internet</strong>: a tile could open a web address by itself, with report data in the address, and the block on downloads was missing when the code had <code>&lt;head&gt;</code> in a comment or an app had no <code>&lt;head&gt;</code>. Tiles can't use WebRTC (video calls) either. If a tile tries to open an address, Qanvas stops it and says so in the tile. The same applies to exported webpages: export them again to include it.</li>
+<li><strong>Links inside a tile work</strong>: a link to a place in the tile, such as <code>#costs</code>, now scrolls there. A link to a web page shows a message. Apps can still open approved addresses with <code>qanvas.navigation.openExternal</code>.</li>
+<li><strong>A new code editor for app tiles and HTML tiles</strong>: line numbers, colors, search in all files, Tab to indent, and suggestions for the <code>qanvas</code> functions and your own fields and measures. Code, preview and AI are side by side, and the code or the AI panel can be hidden. See <a href="../qanvas-apps-and-ai/#edit-the-code">Edit the code yourself</a>.</li>
+<li><strong>A console with file and line</strong> shows errors and <code>console.log</code> from the preview. Click a message to go to the line. Qanvas asks before code with an error is applied.</li>
+<li><strong>Undo and history in both designers</strong>: Ctrl+Z also takes back <em>Format</em> and AI changes, and <strong>History</strong> compares and restores earlier versions from the session. The history is never saved in the report.</li>
+<li><strong>A Data tab</strong> in the designers shows the fields, measures and parameters the tile gets, with the first rows.</li>
+<li><strong>The app preview has the size of the tile</strong>, scaled down when it doesn't fit.</li>
+<li><strong>Dollar signs in apps are kept as written</strong>: <code>$&amp;</code>, <code>$'</code> and <code>$$</code> in app code or in the data could be replaced by other text in the app tile, and in code from the AI.</li>
+<li><strong>Reference lines and bands can be edited in the Properties pane</strong>: click a line or band in a chart, or choose <em>Reference lines &amp; bands</em> under <strong>Chart → Edit</strong>. Value, label, color, style, width and label can be changed there, and lines and bands added or removed. A value can be a number, a measure or a parameter, and the color can follow the theme.</li>
+<li><strong>More chart settings in the Properties pane</strong> that were only in Chart Designer: <em>Conditional formatting</em>, <em>Waterfall</em>, <em>Distribution</em> (histogram), <em>Boxplot</em> and <em>Scatter / plot</em>. <em>Show as multiples</em> can be turned on under <em>Multiple settings</em>.</li>
+<li><strong>Only groups the chart uses are listed</strong>: for example no <em>Legend</em> on a waterfall, treemap or gauge.</li>
+<li><strong>Clicks in a doughnut open the right settings</strong>: the label of a slice opens <em>Data labels</em>, and the text in the middle opens <em>Pie &amp; doughnut</em>.</li>
+<li><strong>All series in one chart tooltip</strong>: in bar, stacked, line, area and combo charts the tooltip lists every series of the category, with the one you point at in bold. Turn it off with <em>Show all series in the tooltip</em> under <em>Hover &amp; animation</em>.</li>
+<li><strong>Every series responds to the pointer</strong>: dots in a bar or combo chart had no tooltip, and the tooltip of the bars could disappear at once in a chart that also has a line.</li>
+<li><strong>See the corner rounding while you change it</strong>: pointing at the yellow handle shows the current value in percent and pixels, and the value follows while you drag. With several objects selected they all get the same rounding.</li>
+<li><strong>Tab moves to the next field</strong> after you have typed a number or a text in the chart settings. Before, the keyboard lost its place.</li>
+</ul>
+<p><strong>New in 12.0.62</strong></p>
+<ul>
+<li><strong>Qanvas opens faster</strong>: every start waited two seconds while Windows searched the network for an address that is only used inside the program. That search is now skipped. If an older version of Qanvas is open at the same time, the new one starts the slow way.</li>
+<li><strong>Two taller report headers for presentations and webpages</strong>: <em>Classic</em> has the title, a subheader and the tabs below. <em>Logo and facts</em> adds a logo, period, last update and owner, and each can be turned off. The slim bar is still the default. Choose under <strong>Presentation settings › Appearance › Top menu › Header layout</strong>. See <a href="../canvas-presentation/#report-header">Presentation mode</a>.</li>
+<li><strong>AI changes come into the open report by themselves more often</strong>: updated sources, new rows from an app and saving while the AI works no longer hold the result back. Only your own changes to the report do.</li>
+<li><strong>New data is kept</strong> when the AI version comes in: refreshed rows, rows added by an app and the selected parameter values follow into the new version, and are saved with it.</li>
+<li><strong>A clear notice with Apply now</strong> in the AI panel when a finished result waits for you, with the reason.</li>
+<li><strong>A new message while Qanvas checks the AI result</strong> no longer replaces that result.</li>
+<li><strong>AI changes wait until a presentation ends</strong> before they come into the report.</li>
+</ul>
 <p><strong>New in 12.0.61</strong></p>
 <ul>
 <li><strong>New names: Qanvas formulas and Qanvas SQL</strong> (before: Mini DAX and Mini SQL) on the screen, in messages and in this handbook. Formulas, queries and files you already have work as before. See <a href="../dax-measures/">Qanvas formulas and measures</a> and <a href="../mini-sql/">Qanvas SQL</a>.</li>

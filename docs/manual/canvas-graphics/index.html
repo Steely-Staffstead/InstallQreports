@@ -2049,6 +2049,7 @@ content alongside normal tiles.</p>
   contract can expose selected Qanvas sources, filters, parameters, canvas theme
   roles, and pre-evaluated field/measure bindings through <code>qanvas.init(payload)</code>.
   The sandbox keeps every dependency inline and cannot fetch network resources,
+  open web addresses (links to a place in the tile, such as <code>#costs</code>, work),
   write parameters/tables, run actions, or access the parent window. Use an App
   tile for dynamic Qanvas formulas, parameter communication, commands/actions, and
   permissioned embedded-table persistence.
@@ -2075,15 +2076,19 @@ content alongside normal tiles.</p>
   compact numeric and categorical overview. Structured API sources can also
   install the searchable <strong>Structured JSON reader</strong>.</li>
 <li>Open <strong>HTML designer</strong> from the tile's context menu for a sandboxed live
-  preview beside the complete document source. Drag the vertical divider to
-  give either preview or code more room, or float the Code / AI pane and move it
-  independently. The preview can use the current tile size, a temporary custom
-  width and height, or the measured content height.</li>
-<li>The source search at the top of the HTML document counts matches while you
-  type without moving the code caret. Press Enter or Tab, or use the arrow
-  buttons, to navigate; the matching text and its complete source line are
-  highlighted. <strong>Hide info</strong> collapses the AI guidance when more editing space
-  is needed. Source edits update the sandboxed preview as a draft. <strong>Apply
+  preview between the code and <strong>Design with AI</strong>. Hide the code or the AI panel
+  with <strong>Code</strong> and <strong>AI</strong> at the top, drag the dividers to change the width, or
+  float the AI panel and move it independently. The preview can use the current
+  tile size, a temporary custom width and height, or the measured content height.</li>
+<li>The code pane is the same as in the App designer, with suggestions, a console
+  that names the line of an error, your data, undo and history. In the HTML,
+  type <code>{{</code> to insert a field, a measure or a parameter. See
+  <a href="../qanvas-apps-and-ai/#edit-the-code">Edit the code yourself</a>.</li>
+<li>The search above the code counts matches while you type without moving the
+  code caret. Press Enter, or use the arrow buttons, to go to the next match.
+  <strong>Hide info</strong> collapses the AI guidance when more space is needed. Source edits
+  update the sandboxed preview as a draft, and Qanvas asks before HTML with an
+  error is applied. <strong>Apply
   design</strong> is the single action that writes the document and preview dimensions
   back to the tile; Cancel leaves the tile unchanged.</li>
 <li>Use <strong>Inspect preview</strong> in Properties to click an HTML element and jump to its

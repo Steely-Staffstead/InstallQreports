@@ -3632,17 +3632,22 @@ normal app tile sized to the page. A separate page type is not required for the
 MVP.</p>
 <h3 id="app-designer">App designer<a class="headerlink" href="#app-designer" title="Permanent link">&para;</a></h3>
 <p>The designer uses the application theme, while its preview uses the current
-canvas theme. Its primary workspace has two full-height resizable panes:</p>
+canvas theme. Its workspace has three full-height resizable panes. The code and
+the AI pane can be hidden, and the choice is remembered on the PC:</p>
 <ol>
+<li><strong>Code</strong>: the logical files with line numbers, colors, suggestions, search in
+   all files and undo per file. The panel below has <strong>Console</strong>, <strong>Data</strong> and
+   <strong>Help and examples</strong>.</li>
+<li><strong>Live preview</strong>: the running sandbox using the current canvas theme and
+   source context, in the size the app has in the report.</li>
 <li><strong>Design with AI</strong>: an editable, persistent Current spec; a bounded recent
    change history; and a resizable change composer.</li>
-<li><strong>Live preview</strong>: the running sandbox using the current canvas theme and
-   source context.</li>
 </ol>
-<p>Logical files, source contract, theme API, bridge actions and permissions are
-available in a collapsed <strong>Advanced code, connections and permissions</strong> drawer.
-This keeps the common AI iteration workflow prominent while retaining direct
-code access for advanced users.</p>
+<p>App name, source contract, theme API, bindings, bridge actions, images and
+permissions are in the <strong>Advanced settings</strong> panel.</p>
+<p>Errors in the preview are reported with the file and line. <strong>Apply</strong> asks before
+an app with an uncaught error is saved. <strong>History</strong> compares and restores the
+versions of the session; it is kept in memory and is never part of the document.</p>
 <p>The common workflow is:</p>
 <ol>
 <li>choose a template or describe the app to AI;</li>
@@ -3835,7 +3840,10 @@ not already include.</p>
 <p>The app does not receive <code>allow-same-origin</code>, <code>allow-top-navigation</code>, forms,
 popups, downloads, or storage permissions in the MVP. The host builds the
 iframe document from the saved logical files and applies a restrictive Content
-Security Policy.</p>
+Security Policy. The policy is always the first text of the document, <code>frame-src</code>
+on the page around the tile stops the app from opening another address, and
+WebRTC is removed. The browser can still make a bare connection to the host of a
+stopped address, without sending a request.</p>
 <p>The runtime uses <code>postMessage</code> with an unguessable per-instance channel token.
 Every message includes protocol version, app ID, tile ID, request ID, and
 channel token. The host validates origin context, message shape, permission,
